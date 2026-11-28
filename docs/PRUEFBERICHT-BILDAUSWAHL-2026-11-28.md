@@ -83,3 +83,7 @@ Kein realer iPhone-/Safari-Hardwaretest, keine Gruppenpartie und keine neue unab
 | SPO-0017 | ohne Bild | Bekannter Ball ohne Vergleich liefert keinen Nutzen für dessen Gewicht. |
 
 Referenzen zur Vergleichskonzeption: [San Diego Zoo – Strauß](https://animals.sandiegozoo.org/animals/ostrich), [Zoo – Eier](https://sandiegozoowildlifealliance.org/story-hub/zoonooz/avian-eggs), [ITF 2026](https://www.itftennis.com/media/7221/2026-rules-of-tennis-english.pdf), [USBC Equipment Specs](https://bowl.com/getmedia/08ef148d-c0e4-4e00-9e0d-855ba4729ad5/equipment-specs-manual.pdf). Karten: Natural Earth, Public Domain.
+
+## Veröffentlichung v0.2.5 beauftragt · 28.11.2026
+
+Testseite https://crosspoke-test.do-peter.chatgpt.site ; aktuelle Bilder https://crosspoke-test.do-peter.chatgpt.site/bilder-aktuell/ . Letzter Sites-Status pending/publishing, neuer Live-Erfolg noch nicht bestätigt. Deployment appgprj_6b088e014a708191901daa5359dc984d~appgdep_dfc195558bdc8191b4e757a610192daf. Sites-Quelle d6ff1a2ea6d8a681214a0513129fbb40e8943ac0; GitHub-Inhalt 8bc142a044879bc00f12b8f588830300bd55b040. 186 unveränderte Fragen, 20 Bilder: acht beibehalten, zwölf entfernt, zwölf ergänzt. 58 Notion-Bildmetadaten verifiziert. Bei Statusnachfrage dieses Deployment prüfen, nicht neu veröffentlichen. Render unverändert. Nachweis: docs/redaktion/2026-11-28-bildauswahl-veroeffentlichung.json.

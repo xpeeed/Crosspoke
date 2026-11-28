@@ -1,3 +1,7 @@
+## Veröffentlichung v0.2.5 beauftragt · 28.11.2026
+
+Testseite https://crosspoke-test.do-peter.chatgpt.site ; aktuelle Bilder https://crosspoke-test.do-peter.chatgpt.site/bilder-aktuell/ . Letzter Sites-Status pending/publishing, neuer Live-Erfolg noch nicht bestätigt. Deployment appgprj_6b088e014a708191901daa5359dc984d~appgdep_dfc195558bdc8191b4e757a610192daf. Sites-Quelle d6ff1a2ea6d8a681214a0513129fbb40e8943ac0; GitHub-Inhalt 8bc142a044879bc00f12b8f588830300bd55b040. 186 unveränderte Fragen, 20 Bilder: acht beibehalten, zwölf entfernt, zwölf ergänzt. 58 Notion-Bildmetadaten verifiziert. Bei Statusnachfrage dieses Deployment prüfen, nicht neu veröffentlichen. Render unverändert. Nachweis: docs/redaktion/2026-11-28-bildauswahl-veroeffentlichung.json.
+
 ## Gezielte Bildauswahl v0.2.5 · 28.11.2026
 
 58 Kandidaten geprüft: acht bisherige Bilder bleiben, zwölf entfallen, zwölf optionale neu aufgenommen. Insgesamt 20 Bilder bei unveränderten 186 Fragen (v0.9). Straußenei/Hühnerei und Bowlingkugel/Tennisball als qualitative Vergleiche, Ozeanien enger zugeschnitten. Aktuelle Bildgalerie: https://crosspoke-test.do-peter.chatgpt.site/bilder-aktuell/ ; frühere Vorschauen als Historie markiert. 58 Notion-Bildmetadaten gespeichert und verifiziert. Standardprüfungen und tatsächliche Browserchecks bestanden, keine reale Geräte-/Gruppenabnahme. Details: docs/PRUEFBERICHT-BILDAUSWAHL-2026-11-28.md. Veröffentlichung vorbereitet; neuer Live-Erfolg noch nicht bestätigt. Testseite: https://crosspoke-test.do-peter.chatgpt.site . Render unverändert.
