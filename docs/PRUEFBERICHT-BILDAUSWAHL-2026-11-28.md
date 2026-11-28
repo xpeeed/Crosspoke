@@ -87,3 +87,7 @@ Referenzen zur Vergleichskonzeption: [San Diego Zoo – Strauß](https://animals
 ## Veröffentlichung v0.2.5 beauftragt · 28.11.2026
 
 Testseite https://crosspoke-test.do-peter.chatgpt.site ; aktuelle Bilder https://crosspoke-test.do-peter.chatgpt.site/bilder-aktuell/ . Letzter Sites-Status pending/publishing, neuer Live-Erfolg noch nicht bestätigt. Deployment appgprj_6b088e014a708191901daa5359dc984d~appgdep_dfc195558bdc8191b4e757a610192daf. Sites-Quelle d6ff1a2ea6d8a681214a0513129fbb40e8943ac0; GitHub-Inhalt 8bc142a044879bc00f12b8f588830300bd55b040. 186 unveränderte Fragen, 20 Bilder: acht beibehalten, zwölf entfernt, zwölf ergänzt. 58 Notion-Bildmetadaten verifiziert. Bei Statusnachfrage dieses Deployment prüfen, nicht neu veröffentlichen. Render unverändert. Nachweis: docs/redaktion/2026-11-28-bildauswahl-veroeffentlichung.json.
+
+## Live-Bestätigung 28.11.2026
+
+Sites succeeded/ready; v0.2.5/186 Fragen/20 Bilder und Eiervergleich im Live-Browser bestätigt. Technischer Probelauf separat in docs/PRUEFBERICHT-PROBELAUF-2026-11-28.md.

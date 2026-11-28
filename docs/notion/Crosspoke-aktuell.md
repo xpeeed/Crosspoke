@@ -1,4 +1,4 @@
-Here is the result of "fetch" for the Page with URL https://app.notion.com/p/424f73ae951f8142944ff6f38e741eb7 as of 2026-11-28T19:11:13.380Z:
+Here is the result of "fetch" for the Page with URL https://app.notion.com/p/424f73ae951f8142944ff6f38e741eb7 as of 2026-11-28T20:52:12.793Z:
 <page url="https://app.notion.com/p/424f73ae951f8142944ff6f38e741eb7" icon="♠️">
 <ancestor-path>
 <parent-page url="https://app.notion.com/p/3e5f73ae951f808b91dcdfa9d3932ac0" title="Gamifications"/>
@@ -9,6 +9,12 @@ Here is the result of "fetch" for the Page with URL https://app.notion.com/p/424
 </properties>
 <iconMetadata>{"type":"emoji","emoji":"♠️"}</iconMetadata>
 <content>
+## v0.2.5 live bestätigt, Proberunde vorbereitet · <date start="2026-11-28" />
+
+Sites meldet succeeded/ready. Im Live-Browser bestätigt: v0.2.5, 186 Fragen, 20 Bilder; eine Hand von Frage über H1/H2 bis Antwort und nächste Hand durchgeführt. Aktuelle Galerie ebenfalls live bestätigt. Keine erneute Veröffentlichung ausgelöst.
+
+<mention url="https://app.notion.com/p/426f73ae951f819186fec99b0eca0ba3">Proberunde v0.2.5 – Prüfbericht und Testvorlage</mention>: zwölf Fragen aus allen zehn Kategorien redaktionell und im Fragebildschirm bei 390×844 geprüft; fünf vertiefte Phasenabläufe bei 1280×720 und Bowling vollständig am Handy einschließlich Erklärung/Scrollen. Kein blockierender Fehler in der Stichprobe. Zwei noch nicht übernommene Vorschläge: TEC-0011 konkreter Größenvergleich statt bloßer Zollumrechnung in H1; SPO-0011 eine statt zwei Nachkommastellen. FOD-0012 als Beobachtungsfall zum Hinweisnutzen. Keine aktiven Frageänderungen; Playtest-Status bleibt pending, echte Gruppenrunde und reale Geräteabnahme offen. Render unverändert.
+
 ## Bildauswahl für v0.2.5 umgesetzt · <date start="2026-11-28" />
 
 Nutzerauftrag: bisherige Bilder nach strengerem Bildnutzen prüfen und sinnvolle optionale Motive hinzufügen. 58 Kandidaten geprüft: acht bisherige Bilder beibehalten, zwölf aus dem Spiel entfernt und zwölf optionale Motive aufgenommen. Insgesamt weiterhin 20 bebilderte von 186 unveränderten Testfragen; Daten v0.9. Reine Tierporträts, bekannte Münze, Bodensee-Tiefe, Dom-Bauzeit und Concorde-Betriebsjahre ohne Bild. Straußenei/Hühnerei und Bowlingkugel/Tennisball als qualitative Vergleichsbilder neu erstellt; Ozeanien näher zugeschnitten ohne Amerika. Keine Maß-/Gewichtsangaben im Bild; Bilder keine Gewichtsrelationen.
@@ -236,5 +242,9 @@ Alle Motive wurden zusammen mit Frage und beiden Hinweisen auf offensichtliche L
 Die bestehenden 186 Spielrundenfragen, ihre Hinweise, Antworten und Revisionen bleiben unverändert. Bildentwürfe sind nur in der separaten Vorschau, noch nicht im Spiel. Die Bildprüfungsfelder der 20 Datensätze werden um Entwurfsstand und Vorschauverweis ergänzt. Originale Bildkonzepte bleiben als Verlauf erhalten.
 
 Prüfung: 20 von 20 Bilddateien im Browser geladen, Auswahl und Nur-Bilder-Modus sowie Wischen und Tastatur geprüft; Handyansicht 390×844 geprüft. Lokales ZIP zum Durchklicken vorhanden. Vollständige Prompts, Asset-Prüfsummen und Grenzen werden im Projekt dokumentiert. Render bleibt unverändert.
+
+<page url="https://app.notion.com/p/426f73ae951f819186fec99b0eca0ba3">
+Proberunde v0.2.5 – Prüfbericht und Testvorlage
+</page>
 </content>
 </page>

@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-28",
+  "method": "technical browser exercise and editorial sample; not a real group playtest",
+  "sampleCount": 12,
+  "categories": 10,
+  "desktopDeepCases": 5,
+  "notionPage": {
+    "id": "426f73ae-951f-8191-86fe-c99b0eca0ba3",
+    "url": "https://app.notion.com/p/426f73ae951f819186fec99b0eca0ba3?pvs=204",
+    "properties": {
+      "title": "Proberunde v0.2.5 – Prüfbericht und Testvorlage"
+    }
+  },
+  "gameCodeUnchanged": true,
+  "questionContentUnchanged": true,
+  "questionDatasetSha256": "c4dcc8ba354319352c76fee4fda6cf731289fb4386039f9aae29e3869cf50a2a",
+  "groupPlaytest": "pending",
+  "proposalsApplied": false,
+  "sources": [
+    "https://www.nintendo.com/eu/media/downloads/support_1/game_boy_advance_4/GBA_Manual_UK_DE_FR.pdf",
+    "https://bowl.com/getmedia/08ef148d-c0e4-4e00-9e0d-855ba4729ad5/equipment-specs-manual.pdf"
+  ]
+}

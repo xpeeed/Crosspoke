@@ -1,0 +1,313 @@
+{
+  "sample": [
+    {
+      "id": "CUR-0015",
+      "phase": "question",
+      "horizontalOverflow": false,
+      "images": 1,
+      "loaded": true,
+      "mainHeight": 750,
+      "unit": "Gesuchte Einheit: Karten"
+    },
+    {
+      "id": "ECO-0004",
+      "phase": "question",
+      "horizontalOverflow": false,
+      "images": 0,
+      "loaded": true,
+      "mainHeight": 750,
+      "unit": "Gesuchte Einheit: Restaurants"
+    },
+    {
+      "id": "ENT-0004",
+      "phase": "question",
+      "horizontalOverflow": false,
+      "images": 0,
+      "loaded": true,
+      "mainHeight": 750,
+      "unit": "Gesuchte Einheit: Oscars"
+    },
+    {
+      "id": "FOD-0012",
+      "phase": "question",
+      "horizontalOverflow": false,
+      "images": 1,
+      "loaded": true,
+      "mainHeight": 750,
+      "unit": "Gesuchte Einheit: Kilokalorien"
+    },
+    {
+      "id": "GEO-0016",
+      "phase": "question",
+      "horizontalOverflow": false,
+      "images": 1,
+      "loaded": true,
+      "mainHeight": 750,
+      "unit": "Gesuchte Einheit: Stunden"
+    },
+    {
+      "id": "GEO-0019",
+      "phase": "question",
+      "horizontalOverflow": false,
+      "images": 1,
+      "loaded": true,
+      "mainHeight": 750,
+      "unit": "Gesuchte Einheit: Staaten"
+    },
+    {
+      "id": "HIS-0004",
+      "phase": "question",
+      "horizontalOverflow": false,
+      "images": 0,
+      "loaded": true,
+      "mainHeight": 750,
+      "unit": "Gesuchte Einheit: Jahre"
+    },
+    {
+      "id": "HUM-0004",
+      "phase": "question",
+      "horizontalOverflow": false,
+      "images": 0,
+      "loaded": true,
+      "mainHeight": 750,
+      "unit": "Gesuchte Einheit: Tage"
+    },
+    {
+      "id": "SCI-0014",
+      "phase": "question",
+      "horizontalOverflow": false,
+      "images": 1,
+      "loaded": true,
+      "mainHeight": 750,
+      "unit": "Gesuchte Einheit: Kilogramm · 1 Nachkommastelle"
+    },
+    {
+      "id": "SPO-0011",
+      "phase": "question",
+      "horizontalOverflow": false,
+      "images": 1,
+      "loaded": true,
+      "mainHeight": 750,
+      "unit": "Gesuchte Einheit: Kilogramm · 2 Nachkommastellen"
+    },
+    {
+      "id": "TEC-0011",
+      "phase": "question",
+      "horizontalOverflow": false,
+      "images": 1,
+      "loaded": true,
+      "mainHeight": 750,
+      "unit": "Gesuchte Einheit: Zoll"
+    },
+    {
+      "id": "TEC-0017",
+      "phase": "question",
+      "horizontalOverflow": false,
+      "images": 1,
+      "loaded": true,
+      "mainHeight": 750,
+      "unit": "Gesuchte Einheit: Jahr"
+    }
+  ],
+  "desktopPhases": [
+    {
+      "id": "TEC-0011",
+      "phase": "hint1",
+      "hints": 1,
+      "horizontalOverflow": false,
+      "imageCount": 1,
+      "questionVisible": true,
+      "shown": "Hinweis 1",
+      "unit": "Gesuchte Einheit: Zoll"
+    },
+    {
+      "id": "SPO-0011",
+      "phase": "hint1",
+      "hints": 1,
+      "horizontalOverflow": false,
+      "imageCount": 1,
+      "questionVisible": true,
+      "shown": "Hinweis 1",
+      "unit": "Gesuchte Einheit: Kilogramm · 2 Nachkommastellen"
+    },
+    {
+      "id": "HUM-0004",
+      "phase": "hint1",
+      "hints": 1,
+      "horizontalOverflow": false,
+      "imageCount": 0,
+      "questionVisible": true,
+      "shown": "Hinweis 1",
+      "unit": "Gesuchte Einheit: Tage"
+    },
+    {
+      "id": "SCI-0014",
+      "phase": "hint1",
+      "hints": 1,
+      "horizontalOverflow": false,
+      "imageCount": 1,
+      "questionVisible": true,
+      "shown": "Hinweis 1",
+      "unit": "Gesuchte Einheit: Kilogramm · 1 Nachkommastelle"
+    },
+    {
+      "id": "FOD-0012",
+      "phase": "hint1",
+      "hints": 1,
+      "horizontalOverflow": false,
+      "imageCount": 1,
+      "questionVisible": true,
+      "shown": "Hinweis 1",
+      "unit": "Gesuchte Einheit: Kilokalorien"
+    },
+    {
+      "id": "TEC-0011",
+      "phase": "hint2",
+      "hints": 2,
+      "horizontalOverflow": false,
+      "imageCount": 1,
+      "questionVisible": true,
+      "scrollHeight": 720,
+      "shown": "Hinweis 2",
+      "unit": "Gesuchte Einheit: Zoll",
+      "viewportHeight": 720
+    },
+    {
+      "id": "SPO-0011",
+      "phase": "hint2",
+      "hints": 2,
+      "horizontalOverflow": false,
+      "imageCount": 1,
+      "questionVisible": true,
+      "scrollHeight": 750,
+      "shown": "Hinweis 2",
+      "unit": "Gesuchte Einheit: Kilogramm · 2 Nachkommastellen",
+      "viewportHeight": 720
+    },
+    {
+      "id": "HUM-0004",
+      "phase": "hint2",
+      "hints": 2,
+      "horizontalOverflow": false,
+      "imageCount": 0,
+      "questionVisible": true,
+      "scrollHeight": 720,
+      "shown": "Hinweis 2",
+      "unit": "Gesuchte Einheit: Tage",
+      "viewportHeight": 720
+    },
+    {
+      "id": "SCI-0014",
+      "phase": "hint2",
+      "hints": 2,
+      "horizontalOverflow": false,
+      "imageCount": 1,
+      "questionVisible": true,
+      "scrollHeight": 720,
+      "shown": "Hinweis 2",
+      "unit": "Gesuchte Einheit: Kilogramm · 1 Nachkommastelle",
+      "viewportHeight": 720
+    },
+    {
+      "id": "FOD-0012",
+      "phase": "hint2",
+      "hints": 2,
+      "horizontalOverflow": false,
+      "imageCount": 1,
+      "questionVisible": true,
+      "scrollHeight": 720,
+      "shown": "Hinweis 2",
+      "unit": "Gesuchte Einheit: Kilokalorien",
+      "viewportHeight": 720
+    },
+    {
+      "id": "TEC-0011",
+      "phase": "answer",
+      "height": 720,
+      "hints": 2,
+      "horizontalOverflow": false,
+      "imageCount": 1,
+      "questionVisible": true,
+      "shown": "Antwort",
+      "unit": "Gesuchte Einheit: Zoll",
+      "width": 1280
+    },
+    {
+      "id": "SPO-0011",
+      "phase": "answer",
+      "height": 720,
+      "hints": 2,
+      "horizontalOverflow": false,
+      "imageCount": 1,
+      "questionVisible": true,
+      "shown": "Antwort",
+      "unit": "Gesuchte Einheit: Kilogramm · 2 Nachkommastellen",
+      "width": 1280
+    },
+    {
+      "id": "HUM-0004",
+      "phase": "answer",
+      "height": 720,
+      "hints": 2,
+      "horizontalOverflow": false,
+      "imageCount": 0,
+      "questionVisible": true,
+      "shown": "Antwort",
+      "unit": "Gesuchte Einheit: Tage",
+      "width": 1280
+    },
+    {
+      "id": "SCI-0014",
+      "phase": "answer",
+      "height": 720,
+      "hints": 2,
+      "horizontalOverflow": false,
+      "imageCount": 1,
+      "questionVisible": true,
+      "shown": "Antwort",
+      "unit": "Gesuchte Einheit: Kilogramm · 1 Nachkommastelle",
+      "width": 1280
+    },
+    {
+      "id": "FOD-0012",
+      "phase": "answer",
+      "height": 720,
+      "hints": 2,
+      "horizontalOverflow": false,
+      "imageCount": 1,
+      "questionVisible": true,
+      "shown": "Antwort",
+      "unit": "Gesuchte Einheit: Kilokalorien",
+      "width": 1280
+    }
+  ],
+  "desktopViewport": {
+    "width": 1280,
+    "height": 720
+  },
+  "mobileQuestionViewport": {
+    "width": 390,
+    "height": 844
+  },
+  "mobileBowling": {
+    "phases": [
+      "question",
+      "hint1",
+      "hint2",
+      "answer"
+    ],
+    "explanationOpened": true,
+    "horizontalOverflow": false,
+    "scrollHeightWithExplanation": 1078,
+    "viewportHeight": 844,
+    "verticalScrollUsed": true
+  },
+  "live": {
+    "version": "0.2.5",
+    "questions": 186,
+    "images": 20,
+    "fullHand": "CUR-0018",
+    "nextQuestion": "GEO-0006",
+    "gallery": "SCI-0014"
+  }
+}

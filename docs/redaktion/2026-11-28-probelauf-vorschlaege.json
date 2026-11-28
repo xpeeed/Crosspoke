@@ -1,0 +1,143 @@
+{
+  "date": "2026-11-28",
+  "proposals": [
+    {
+      "id": "TEC-0011",
+      "status": "Vorschlag, nicht übernommen",
+      "criteria": [
+        "Q11",
+        "Q13",
+        "Q14",
+        "Q17",
+        "Q21"
+      ],
+      "finding": "H1 erklärt nur die Einheit. Ohne bekannte Bildschirmgröße entsteht kaum zusätzliche Größenorientierung vor H2.",
+      "before": {
+        "question": "Wie groß ist die Bildschirmdiagonale der Nintendo Switch OLED in Zoll?",
+        "hint1": "Ein Zoll entspricht 2,54 Zentimetern; gemessen wird die Diagonale.",
+        "hint2": "Die ursprüngliche Switch hatte 6,2 Zoll; das OLED-Display ist größer.",
+        "answerValue": 7,
+        "unit": "Zoll"
+      },
+      "after": {
+        "question": "Wie groß ist die Bildschirmdiagonale der Nintendo Switch OLED in Zoll?",
+        "hint1": "Der Game Boy Advance hatte 2,9 Zoll Bildschirmdiagonale – das OLED-Modell ist größer.",
+        "hint2": "Die ursprüngliche Switch hatte 6,2 Zoll; das OLED-Display ist größer.",
+        "answerValue": 7,
+        "unit": "Zoll"
+      },
+      "reason": "Konkrete historische Bildschirmreferenz statt bloßer Umrechnung; H2 bleibt mit der ursprünglichen Switch näher an der gesuchten Größe. Die verbleibende Untergrenzenlastigkeit im Gruppentest beobachten.",
+      "sources": [
+        "https://www.nintendo.com/eu/media/downloads/support_1/game_boy_advance_4/GBA_Manual_UK_DE_FR.pdf",
+        "https://www.nintendo.com/us/gaming-systems/switch/tech-specs/"
+      ],
+      "sourceCheck": "GBA-Diagonale 2,9 Zoll im Nintendo-Handbuch bestätigt; heutige Switch-Werte in offizieller Spezifikation. Keine unabhängige Spielwirksamkeitsfreigabe."
+    },
+    {
+      "id": "SPO-0011",
+      "status": "Vorschlag, nicht übernommen",
+      "criteria": [
+        "Q08",
+        "Q09",
+        "Q52"
+      ],
+      "finding": "Zwei Nachkommastellen verlangen beim Schätzen einer Bowlingkugel eine Auflösung von 10 Gramm; redaktionell unnötig fein.",
+      "before": {
+        "question": "Wie viele Kilogramm darf eine Bowlingkugel nach USBC-Regeln höchstens wiegen, auf zwei Dezimalstellen gerundet?",
+        "hint1": "Ein Zehn-Kilo-Sack Reis wäre noch schwerer als die schwerste erlaubte Kugel.",
+        "hint2": "Zwei Drei-Kilo-Hanteln zusammen wären dagegen noch leichter.",
+        "answerValue": 7.26,
+        "unit": "Kilogramm"
+      },
+      "after": {
+        "question": "Wie schwer darf eine Bowlingkugel nach USBC-Regeln höchstens sein, auf eine Nachkommastelle gerundet?",
+        "hint1": "Ein Zehn-Kilo-Sack Reis wäre noch schwerer als die schwerste erlaubte Kugel.",
+        "hint2": "Zwei Drei-Kilo-Hanteln zusammen wären dagegen noch leichter.",
+        "answerValue": 7.3,
+        "unit": "Kilogramm"
+      },
+      "displayBefore": "Kilogramm · 2 Nachkommastellen",
+      "displayAfter": "Kilogramm · 1 Nachkommastelle",
+      "reason": "Gleiche physische Höchstmasse, aber ausdrücklich auf eine statt zwei Nachkommastellen gerundeter Spielreferenzwert. Frage, Anzeige, Lösung und Erklärung müssten zusammen geändert werden; niemals nur die Anzeige.",
+      "sources": [
+        "https://bowl.com/getmedia/08ef148d-c0e4-4e00-9e0d-855ba4729ad5/equipment-specs-manual.pdf"
+      ],
+      "calculation": "16 × 0,45359237 = 7,25747792 kg; auf eine Nachkommastelle 7,3 kg.",
+      "sourceCheck": "16,00 lb im offiziellen USBC-Handbuch bestätigt; Rundung nachgerechnet."
+    }
+  ],
+  "matrix": [
+    [
+      "CUR-0015",
+      "Skat-/Kartenspielerfahrung liefert erste Mengenvorstellung.",
+      "H1 >32 Karten; H2 >48 Karten, also engere Untergrenze.",
+      "Zwei reine Grenzen; Unterhaltungswert im Test beobachten."
+    ],
+    [
+      "ECO-0004",
+      "Globale Filialkette: vertraut, Größenordnung dennoch unsicher.",
+      "Deutsche Apotheken → konkreter US-Teilbestand.",
+      "Große ganze Zahlen; Eingabe-/Notierbarkeit in echter Runde beobachten."
+    ],
+    [
+      "ENT-0004",
+      "Bekannte Trilogie; eigene Film-/Oscar-Erinnerung möglich.",
+      "Nominierungen als Obergrenze → elf Siege eines Teils.",
+      "Plausibler progressiver Aufbau; exaktes Vorwissen erlaubt."
+    ],
+    [
+      "FOD-0012",
+      "Einzelne Praline/Bild lässt Energieportion grob vorstellen.",
+      "H1 unter 80 kcal → H2 über 40 kcal.",
+      "Beobachtungsfall: bloßes Intervall 40–80, H2 ohne eigenständigen Sachfakt."
+    ],
+    [
+      "GEO-0016",
+      "Lagekarte, Reise-/Zeitverschiebungserfahrung.",
+      "H1 kleinerer Abstand als New York → H2 Uhrzeitgrenze.",
+      "Datum/Richtung klar; Nichtwissende zur ersten Schätzung befragen."
+    ],
+    [
+      "GEO-0019",
+      "Regionale Lage wird sichtbar, konkrete Staatenanzahl weniger vertraut.",
+      "EU-Anzahl → Mikronesien-Teilmenge mit Anteil.",
+      "Definition UN-M49 und Einstieg für Nichtkenner im Test beobachten."
+    ],
+    [
+      "HIS-0004",
+      "Bekannte lange Regentschaft, Erinnern ist zulässig.",
+      "Zeitgeschichtliche Spannweite → Alter bei Amtsantritt und später.",
+      "Kurze nachvollziehbare Annäherung; volle Jahre ausdrücklich genannt."
+    ],
+    [
+      "HUM-0004",
+      "Eigene Gewohnheitsbildung bietet Alltagsbezug.",
+      "21-Tage-Mythos → Studieninterquartilspanne.",
+      "Studien-/Modellformulierung wirkt vergleichsweise abstrakt; Verständlichkeit beobachten."
+    ],
+    [
+      "SCI-0014",
+      "Eiervergleich liefert beabsichtigte grobe Größenrelation.",
+      "Hühnereigewicht → Abmessungen des Straußeneis.",
+      "Keine Gewichtsrelation im Bild; echte Schätzwirkung offen."
+    ],
+    [
+      "SPO-0011",
+      "Bowling-/Trageerfahrung plus Größenvergleich.",
+      "Zehn-Kilo-Sack → sechs Kilo Hanteln.",
+      "Redaktioneller Präzisionsvorschlag: eine Nachkommastelle."
+    ],
+    [
+      "TEC-0011",
+      "Modellbild/Handheld-Erfahrung.",
+      "Einheitenumrechnung → kleinere Vorgängerkonsole.",
+      "H1 kaum Schätzhilfe; konkreter Vorschlag separat."
+    ],
+    [
+      "TEC-0017",
+      "Erkennbare bewegliche Figur, Spielzeug-/Kindheitserfahrung.",
+      "LEGOLAND-Zeitanker → Mauerfall als spätere Grenze.",
+      "Jahreszahlfrage; exaktes Vorwissen ausdrücklich zulässig."
+    ]
+  ]
+}

@@ -16,6 +16,24 @@
     "title": "Crosspoke – Testversion",
     "version_id": "appgprj_6b088e014a708191901daa5359dc984d~appgver_7362d1f082f081918332dfa6a4c8a313",
     "type": "publish",
+    "status": "succeeded",
+    "publication_stage": "ready",
+    "is_async_publication": true,
+    "url": "https://crosspoke-test.do-peter.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": "sediment://file_000000006bb481f8bf3b7d4edc84e935",
+    "provider_deployment_id": "release---826e1be24c048191b5092d1d7cd49654",
+    "failure_message": null,
+    "env_set_revision": 0,
+    "updated_at": "2026-11-28T19:10:50.728831+00:00"
+  },
+  "render": "unchanged",
+  "initialDeploymentResponse": {
+    "id": "appgprj_6b088e014a708191901daa5359dc984d~appgdep_dfc195558bdc8191b4e757a610192daf",
+    "project_id": "appgprj_6b088e014a708191901daa5359dc984d",
+    "title": "Crosspoke – Testversion",
+    "version_id": "appgprj_6b088e014a708191901daa5359dc984d~appgver_7362d1f082f081918332dfa6a4c8a313",
+    "type": "publish",
     "status": "pending",
     "publication_stage": "publishing",
     "is_async_publication": true,
@@ -27,5 +45,14 @@
     "env_set_revision": 0,
     "updated_at": "2026-11-28T19:10:36.653941+00:00"
   },
-  "render": "unchanged"
+  "liveVerification": {
+    "date": "2026-11-28",
+    "version": "0.2.5",
+    "questionCount": 186,
+    "imageCount": 20,
+    "fullHandQuestion": "CUR-0018",
+    "nextQuestion": "GEO-0006",
+    "galleryImage": "SCI-0014",
+    "galleryImageLoaded": true
+  }
 }

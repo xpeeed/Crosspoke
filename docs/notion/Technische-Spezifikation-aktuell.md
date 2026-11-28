@@ -1,4 +1,4 @@
-Here is the result of "fetch" for the Page with URL https://app.notion.com/p/424f73ae951f816f9da0e84530307823 as of 2026-11-28T19:07:06.172Z:
+Here is the result of "fetch" for the Page with URL https://app.notion.com/p/424f73ae951f816f9da0e84530307823 as of 2026-11-28T20:52:12.793Z:
 <page url="https://app.notion.com/p/424f73ae951f816f9da0e84530307823" icon="⚙️">
 <ancestor-path></ancestor-path>
 <properties>
@@ -8,7 +8,7 @@ Here is the result of "fetch" for the Page with URL https://app.notion.com/p/424
 <content>
 ## Aktueller Bildstand v0.2.5 · <date start="2026-11-28" />
 
-Die Bildauswahl wurde auf konkreten Nutzen reduziert: acht bisherige Motive bleiben, zwölf entfallen, zwölf optionale werden aufgenommen; insgesamt 20 Bilder für 186 Fragen. Straußenei/Hühnerei und Bowlingkugel/Tennisball als qualitative Größenvergleiche, Ozeanien engerer Ausschnitt. Frage-/Hinweis-/Antwortdaten v0.9 unverändert. Gleiche Einbindung ab Frage bis Auflösung, Pause blendet Bild aus, Ladefehler blockiert nicht. Aktuelle Galerie unter /bilder-aktuell/; alte Galerien als Historie markiert. 58 Notion-Bildmetadaten verifiziert und Standard-/Browserprüfungen bestanden. Veröffentlichung der neuen Fassung noch nicht bestätigt. Render unverändert.
+Die Bildauswahl wurde auf konkreten Nutzen reduziert: acht bisherige Motive bleiben, zwölf entfallen, zwölf optionale werden aufgenommen; insgesamt 20 Bilder für 186 Fragen. Straußenei/Hühnerei und Bowlingkugel/Tennisball als qualitative Größenvergleiche, Ozeanien engerer Ausschnitt. Frage-/Hinweis-/Antwortdaten v0.9 unverändert. Gleiche Einbindung ab Frage bis Auflösung, Pause blendet Bild aus, Ladefehler blockiert nicht. Aktuelle Galerie unter /bilder-aktuell/; alte Galerien als Historie markiert. 58 Notion-Bildmetadaten verifiziert und Standard-/Browserprüfungen bestanden. Veröffentlichung v0.2.5 am 28.11.2026 als succeeded/ready und im Live-Browser mit 186 Fragen/20 Bildern bestätigt. Technische Proberunde und redaktionelle Vorschläge separat dokumentiert; echter Gruppen-Playtest weiterhin offen. Render unverändert.
 
 <b>Status:</b> M4.2 – technische Spezifikation v1.0, Arbeitsgrundlage für Codex; noch keine Implementierung. Stand 26.11.2026. Neuere Entscheidungen ersetzen ältere Entwürfe der Hauptseite. Technische Details unten sind vorgeschlagene Defaults, nicht separat bestätigte Spielregeln.
 
