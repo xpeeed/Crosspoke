@@ -1,0 +1,288 @@
+{
+  "gallery": [
+    {
+      "loaded": true,
+      "title": "FRAKTA-Tasche"
+    },
+    {
+      "loaded": true,
+      "title": "DIXI B"
+    },
+    {
+      "loaded": true,
+      "title": "Dobble Classic"
+    },
+    {
+      "loaded": true,
+      "title": "Konzertpedalharfe"
+    },
+    {
+      "loaded": true,
+      "title": "Parmigiano-Reggiano-Laib"
+    },
+    {
+      "loaded": true,
+      "title": "Spaghetti N°5"
+    },
+    {
+      "loaded": true,
+      "title": "Toffifee"
+    },
+    {
+      "loaded": true,
+      "title": "Rheinverlauf"
+    },
+    {
+      "loaded": true,
+      "title": "Berlin und Buenos Aires"
+    },
+    {
+      "loaded": true,
+      "title": "Ozeanien im engeren Pazifikausschnitt"
+    },
+    {
+      "loaded": true,
+      "title": "Berlin und Los Angeles"
+    },
+    {
+      "loaded": true,
+      "title": "Sony Walkman"
+    },
+    {
+      "loaded": true,
+      "title": "Straußenei neben einem Hühnerei"
+    },
+    {
+      "loaded": true,
+      "title": "Bowlingkugel neben einem Tennisball"
+    },
+    {
+      "loaded": true,
+      "title": "Concorde-Reiseflug"
+    },
+    {
+      "loaded": true,
+      "title": "Erstes iPhone"
+    },
+    {
+      "loaded": true,
+      "title": "AAA-Batterie"
+    },
+    {
+      "loaded": true,
+      "title": "Switch OLED"
+    },
+    {
+      "loaded": true,
+      "title": "AA-Mignon-Batterie"
+    },
+    {
+      "loaded": true,
+      "title": "Bewegliche Minifigur"
+    }
+  ],
+  "game": [
+    {
+      "id": "CUR-0010",
+      "images": 1,
+      "loaded": true
+    },
+    {
+      "id": "CUR-0011",
+      "images": 1,
+      "loaded": true
+    },
+    {
+      "id": "CUR-0015",
+      "images": 1,
+      "loaded": true
+    },
+    {
+      "id": "ENT-0008",
+      "images": 1,
+      "loaded": true
+    },
+    {
+      "id": "FOD-0006",
+      "images": 1,
+      "loaded": true
+    },
+    {
+      "id": "FOD-0010",
+      "images": 1,
+      "loaded": true
+    },
+    {
+      "id": "FOD-0012",
+      "images": 1,
+      "loaded": true
+    },
+    {
+      "id": "GEO-0004",
+      "images": 1,
+      "loaded": true
+    },
+    {
+      "id": "GEO-0016",
+      "images": 1,
+      "loaded": true
+    },
+    {
+      "id": "GEO-0019",
+      "images": 1,
+      "loaded": true
+    },
+    {
+      "id": "GEO-0022",
+      "images": 1,
+      "loaded": true
+    },
+    {
+      "id": "HIS-0009",
+      "images": 1,
+      "loaded": true
+    },
+    {
+      "id": "SCI-0014",
+      "images": 1,
+      "loaded": true
+    },
+    {
+      "id": "SPO-0011",
+      "images": 1,
+      "loaded": true
+    },
+    {
+      "id": "TEC-0006",
+      "images": 1,
+      "loaded": true
+    },
+    {
+      "id": "TEC-0008",
+      "images": 1,
+      "loaded": true
+    },
+    {
+      "id": "TEC-0010",
+      "images": 1,
+      "loaded": true
+    },
+    {
+      "id": "TEC-0011",
+      "images": 1,
+      "loaded": true
+    },
+    {
+      "id": "TEC-0016",
+      "images": 1,
+      "loaded": true
+    },
+    {
+      "id": "TEC-0017",
+      "images": 1,
+      "loaded": true
+    },
+    {
+      "id": "FOD-0007",
+      "images": 0,
+      "loaded": true
+    },
+    {
+      "id": "GEO-0012",
+      "images": 0,
+      "loaded": true
+    },
+    {
+      "id": "GEO-0013",
+      "images": 0,
+      "loaded": true
+    },
+    {
+      "id": "GEO-0014",
+      "images": 0,
+      "loaded": true
+    },
+    {
+      "id": "HIS-0006",
+      "images": 0,
+      "loaded": true
+    },
+    {
+      "id": "SCI-0005",
+      "images": 0,
+      "loaded": true
+    },
+    {
+      "id": "SCI-0008",
+      "images": 0,
+      "loaded": true
+    },
+    {
+      "id": "SCI-0009",
+      "images": 0,
+      "loaded": true
+    },
+    {
+      "id": "SCI-0010",
+      "images": 0,
+      "loaded": true
+    },
+    {
+      "id": "SCI-0012",
+      "images": 0,
+      "loaded": true
+    },
+    {
+      "id": "SPO-0010",
+      "images": 0,
+      "loaded": true
+    },
+    {
+      "id": "TEC-0005",
+      "images": 0,
+      "loaded": true
+    },
+    {
+      "id": "ECO-0007",
+      "images": 0,
+      "loaded": true
+    },
+    {
+      "id": "GEO-0011",
+      "images": 0,
+      "loaded": true
+    },
+    {
+      "id": "HIS-0005",
+      "images": 0,
+      "loaded": true
+    },
+    {
+      "id": "HIS-0011",
+      "images": 0,
+      "loaded": true
+    },
+    {
+      "id": "SCI-0006",
+      "images": 0,
+      "loaded": true
+    },
+    {
+      "id": "SCI-0007",
+      "images": 0,
+      "loaded": true
+    }
+  ],
+  "phasePersistence": true,
+  "pauseHidesImage": true,
+  "brokenImagePlayable": true,
+  "mobile": {
+    "width": 390,
+    "height": 844,
+    "noHorizontalOverflow": true
+  },
+  "desktop": {
+    "width": 1200,
+    "height": 900
+  }
+}

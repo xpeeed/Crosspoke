@@ -14,6 +14,9 @@ for(const id of ['CUR-0012','CUR-0013'])assert.ok(!data.questions.some(q=>q.id==
 console.log('PASS: 188 Notion-Einträge, 186 Testfragen, 30 bestehende Fragen (eine frühere Notion-Hinweisrevision nachgezogen); JSON, HTML und Sites-Artefakte konsistent.');
 
 const images=JSON.parse(read('data/question-images.json'));assert.equal(Object.keys(images).length,20);
+const decision=JSON.parse(read('docs/redaktion/2026-11-28-bildauswahl.json'));
+assert.deepEqual(Object.keys(images).sort(),[...Object.keys(decision.retained),...Object.keys(decision.added)].sort());
+for(const id of Object.keys(decision.omitted))assert.ok(!images[id],id+' muss ohne Bild bleiben');
 assert.deepEqual(JSON.parse(html.match(/const QUESTION_IMAGES=(\{[\s\S]*?\});\nfunction questionImage/)[1]),images);
-for(const [id,image] of Object.entries(images)){assert.ok(data.questions.some(q=>q.id===id));assert.match(image.src,/^assets\/questions\/[A-Z]{3}-\d{4}\.(jpg|svg)$/);assert.equal(read(image.src),read('site/dist/'+image.src));}
-console.log('PASS: 20 freigegebene Bildzuordnungen und lokale/Sites-Bilddateien konsistent.');
+for(const [id,image] of Object.entries(images)){assert.ok(data.questions.some(q=>q.id===id));assert.match(image.src,/^assets\/questions\/[A-Z]{3}-\d{4}\.(jpg|svg)$/);assert.deepEqual(fs.readFileSync(path.join(root,image.src)),fs.readFileSync(path.join(root,'site/dist',image.src))); }
+console.log('PASS: 20 nach Nutzerstandard ausgewählte Bildzuordnungen und lokale/Sites-Bilddateien konsistent.');

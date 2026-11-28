@@ -11,15 +11,21 @@
     "width": 1200,
     "height": 800
   },
+  "CUR-0015": {
+    "src": "assets/questions/CUR-0015.jpg",
+    "alt": "Dobble Classic",
+    "width": 1200,
+    "height": 800
+  },
   "ENT-0008": {
     "src": "assets/questions/ENT-0008.svg",
     "alt": "Konzertpedalharfe",
     "width": 1200,
     "height": 800
   },
-  "FOD-0007": {
-    "src": "assets/questions/FOD-0007.jpg",
-    "alt": "Cheeseburger",
+  "FOD-0006": {
+    "src": "assets/questions/FOD-0006.jpg",
+    "alt": "Parmigiano-Reggiano-Laib",
     "width": 1200,
     "height": 800
   },
@@ -29,33 +35,33 @@
     "width": 1200,
     "height": 800
   },
+  "FOD-0012": {
+    "src": "assets/questions/FOD-0012.jpg",
+    "alt": "Toffifee",
+    "width": 1200,
+    "height": 800
+  },
   "GEO-0004": {
     "src": "assets/questions/GEO-0004.svg",
     "alt": "Rheinverlauf",
     "width": 1200,
     "height": 800
   },
-  "GEO-0012": {
-    "src": "assets/questions/GEO-0012.jpg",
-    "alt": "Gotthard-Straßentunnel",
+  "GEO-0016": {
+    "src": "assets/questions/GEO-0016.svg",
+    "alt": "Berlin und Buenos Aires",
     "width": 1200,
     "height": 800
   },
-  "GEO-0013": {
-    "src": "assets/questions/GEO-0013.svg",
-    "alt": "Afrika",
+  "GEO-0019": {
+    "src": "assets/questions/GEO-0019.svg",
+    "alt": "Ozeanien im engeren Pazifikausschnitt",
     "width": 1200,
     "height": 800
   },
-  "GEO-0014": {
-    "src": "assets/questions/GEO-0014.svg",
-    "alt": "Südamerika",
-    "width": 1200,
-    "height": 800
-  },
-  "HIS-0006": {
-    "src": "assets/questions/HIS-0006.jpg",
-    "alt": "Benz Patent-Motorwagen",
+  "GEO-0022": {
+    "src": "assets/questions/GEO-0022.svg",
+    "alt": "Berlin und Los Angeles",
     "width": 1200,
     "height": 800
   },
@@ -65,45 +71,21 @@
     "width": 1200,
     "height": 800
   },
-  "SCI-0005": {
-    "src": "assets/questions/SCI-0005.jpg",
-    "alt": "Grönlandhai",
+  "SCI-0014": {
+    "src": "assets/questions/SCI-0014.jpg",
+    "alt": "Straußenei neben einem Hühnerei",
     "width": 1200,
     "height": 800
   },
-  "SCI-0008": {
-    "src": "assets/questions/SCI-0008.jpg",
-    "alt": "Giraffenkopf",
+  "SPO-0011": {
+    "src": "assets/questions/SPO-0011.jpg",
+    "alt": "Bowlingkugel neben einem Tennisball",
     "width": 1200,
     "height": 800
   },
-  "SCI-0009": {
-    "src": "assets/questions/SCI-0009.jpg",
-    "alt": "Gepard",
-    "width": 1200,
-    "height": 800
-  },
-  "SCI-0010": {
-    "src": "assets/questions/SCI-0010.jpg",
-    "alt": "Bambustrieb",
-    "width": 1200,
-    "height": 800
-  },
-  "SCI-0012": {
-    "src": "assets/questions/SCI-0012.jpg",
-    "alt": "Rotes Riesenkänguru",
-    "width": 1200,
-    "height": 800
-  },
-  "SPO-0010": {
-    "src": "assets/questions/SPO-0010.svg",
-    "alt": "Bullseye",
-    "width": 1200,
-    "height": 800
-  },
-  "TEC-0005": {
-    "src": "assets/questions/TEC-0005.jpg",
-    "alt": "Wright Flyer",
+  "TEC-0006": {
+    "src": "assets/questions/TEC-0006.jpg",
+    "alt": "Concorde-Reiseflug",
     "width": 1200,
     "height": 800
   },
@@ -116,6 +98,24 @@
   "TEC-0010": {
     "src": "assets/questions/TEC-0010.jpg",
     "alt": "AAA-Batterie",
+    "width": 1200,
+    "height": 800
+  },
+  "TEC-0011": {
+    "src": "assets/questions/TEC-0011.jpg",
+    "alt": "Switch OLED",
+    "width": 1200,
+    "height": 800
+  },
+  "TEC-0016": {
+    "src": "assets/questions/TEC-0016.jpg",
+    "alt": "AA-Mignon-Batterie",
+    "width": 1200,
+    "height": 800
+  },
+  "TEC-0017": {
+    "src": "assets/questions/TEC-0017.jpg",
+    "alt": "Bewegliche Minifigur",
     "width": 1200,
     "height": 800
   }

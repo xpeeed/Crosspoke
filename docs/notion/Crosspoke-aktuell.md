@@ -1,4 +1,4 @@
-Here is the result of "fetch" for the Page with URL https://app.notion.com/p/424f73ae951f8142944ff6f38e741eb7 as of 2026-11-27T21:30:07.562Z:
+Here is the result of "fetch" for the Page with URL https://app.notion.com/p/424f73ae951f8142944ff6f38e741eb7 as of 2026-11-28T19:05:19.381Z:
 <page url="https://app.notion.com/p/424f73ae951f8142944ff6f38e741eb7" icon="♠️">
 <ancestor-path>
 <parent-page url="https://app.notion.com/p/3e5f73ae951f808b91dcdfa9d3932ac0" title="Gamifications"/>
@@ -9,6 +9,12 @@ Here is the result of "fetch" for the Page with URL https://app.notion.com/p/424
 </properties>
 <iconMetadata>{"type":"emoji","emoji":"♠️"}</iconMetadata>
 <content>
+## Bildauswahl für v0.2.5 umgesetzt · <date start="2026-11-28" />
+
+Nutzerauftrag: bisherige Bilder nach strengerem Bildnutzen prüfen und sinnvolle optionale Motive hinzufügen. 58 Kandidaten geprüft: acht bisherige Bilder beibehalten, zwölf aus dem Spiel entfernt und zwölf optionale Motive aufgenommen. Insgesamt weiterhin 20 bebilderte von 186 unveränderten Testfragen; Daten v0.9. Reine Tierporträts, bekannte Münze, Bodensee-Tiefe, Dom-Bauzeit und Concorde-Betriebsjahre ohne Bild. Straußenei/Hühnerei und Bowlingkugel/Tennisball als qualitative Vergleichsbilder neu erstellt; Ozeanien näher zugeschnitten ohne Amerika. Keine Maß-/Gewichtsangaben im Bild; Bilder keine Gewichtsrelationen.
+
+58 Bildentscheidungen und Prüfnotizen gespeichert und zurückgelesen; Frage, Hinweise, Antwort, Einheit und Revision unverändert. Aktuelle [Bilder zum Durchklicken](https://crosspoke-test.do-peter.chatgpt.site/bilder-aktuell/) vorbereitet. Frühere Galerien als historische Vorschau markiert. Browser: alle 20 Bilder laden, alle zwölf entfernten und sechs ausdrücklich abgelehnten Motive ohne Bild; Frage→H1→H2→Antwort, Pause, Ladefehler, Handy 390×844 und Desktop 1200×900 geprüft. Standardprüfungen bestanden. Keine reale Geräte-/Gruppenabnahme oder unabhängige Fachfreigabe behauptet. Mac-/GitHub-Abgleich und Sites-Veröffentlichung werden abgeschlossen; neuer Live-Stand noch nicht bestätigt. Render unverändert.
+
 ## Bildnutzen nach Nutzerdurchsicht präzisiert · <date start="2026-11-27" />
 
 Die <mention url="https://app.notion.com/p/425f73ae951f81e3aa4bf2a6f9c8d1c1">Fragenqualität</mention> enthält die strengere Auswahlregel: bloße Wiedererkennung genügt nicht; Tierbilder grundsätzlich nur mit relevantem Körperteil oder sinnvollem Vergleich. Modell-/Variantenbilder gezielt einsetzen; Karten auf relevanten Raum fokussieren. Qualitative Größenvergleiche ausdrücklich zulässig, jedoch keine Maße/Gewichte oder exakte Lösungsableitung. Nutzer lehnt sechs optionale Einzelbilder ab (2-Euro-Münze, Bodensee, Dom-Bauzeit, Concorde-Betriebsjahre, Biene, Elefant). Ozeanien-Zoom sowie Straußenei-/Bowlingkugel-Vergleich sind offene Überarbeitungsideen. Ursprüngliche 19/12/7-Einschätzung ist teilweise überholt; kein neuer Einbau oder Austausch von Spielbildern in diesem Dokumentationsschritt. Spiel v0.2.4 unverändert; Render unverändert.

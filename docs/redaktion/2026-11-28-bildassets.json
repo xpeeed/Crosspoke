@@ -1,0 +1,211 @@
+{
+  "date": "2026-11-28",
+  "gameVersion": "0.2.5",
+  "sources": {
+    "ostrich": "https://animals.sandiegozoo.org/animals/ostrich",
+    "chickenExample": "https://sandiegozoowildlifealliance.org/story-hub/zoonooz/avian-eggs",
+    "tennis": "https://www.itftennis.com/media/7221/2026-rules-of-tennis-english.pdf",
+    "bowling": "https://bowl.com/getmedia/08ef148d-c0e4-4e00-9e0d-855ba4729ad5/equipment-specs-manual.pdf",
+    "map": "https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_110m_land.geojson"
+  },
+  "generation": [
+    {
+      "id": "SCI-0014",
+      "prompt": "Use case: scientific-educational. Create a landscape 3:2 natural-history editorial illustration for a quiz about the mass of an ostrich egg. Exactly TWO intact eggs standing upright next to one another on the SAME ground plane and at the SAME camera distance: a large pale cream ostrich egg on the left, a familiar smaller white domestic chicken egg on the right. Use a realistic approximate size relation: the ostrich egg's long axis around 2.7 times the chicken egg's long axis, its width around three times the chicken egg's width. The ostrich egg should be broad ovoid, lightly pebbled ivory shell; chicken egg smooth and more pointed. Both fully visible with a small gap, credible physical proportions, shared perspective. These ratios guide drawing ONLY; print NO numbers, labels, dimensions, weights, capacity, scales, ruler, captions, packaging, hands, other objects, yolks, cracks, birds or diagram. Do not imply a weight ratio. Calm accurate realistic editorial illustration on solid navy #101c2b background, soft studio lighting, minimal contact shadows, composition centred.",
+      "path": "/Users/peterdo/.codex/generated_images/01a21968-422c-72e0-85d4-6ce418427c3b/exec-b9ababb7-e7fc-40c2-acc2-2b9b5905e683.png"
+    },
+    {
+      "id": "SPO-0011",
+      "prompt": "Use case: scientific-educational. Create a landscape 3:2 restrained editorial product illustration for a quiz about the maximum mass of a bowling ball. Exactly TWO objects side by side on the SAME ground plane at the SAME camera distance: one full glossy dark burgundy ten-pin bowling ball with three finger holes on the left, one familiar small fluorescent-yellow felt tennis ball with ordinary curved white seam on the right. The bowling ball's visible sphere DIAMETER must be about 3.25 times the tennis ball's diameter. Both fully visible, a small gap, realistic material difference (hard smooth bowling shell versus fuzzy felt), honest perspective with no forced-size trick. This ratio is drawing guidance ONLY: NO printed digits, weights, dimensions, capacity, symbols, labels, brands, rulers, scale, hands, pins, lanes, rackets, other comparison objects, text or captions. This conveys size only, NEVER a mass ratio. Solid dark navy #101c2b backdrop, soft studio light, minimal shadows, clean centred composition, recognisable realistic editorial illustration.",
+      "path": "/Users/peterdo/.codex/generated_images/01a21968-422c-72e0-85d4-6ce418427c3b/exec-3047638c-275d-47a6-91e7-51c4a2d7b643.png"
+    }
+  ],
+  "bowlingTargetedEdit": {
+    "path": "/Users/peterdo/.codex/generated_images/01a21968-422c-72e0-85d4-6ce418427c3b/exec-2e4053b9-9a89-4979-a9fb-c9c9fd96937c.png",
+    "prompt": "Edit the provided bowling-ball/tennis-ball comparison image. Preserve the bowling ball, its position and size, lighting, dark navy background, and composition. Change ONLY the tennis ball's size: enlarge its visible diameter by approximately 15 percent while keeping it on the same ground plane. Its final diameter must be about 1/3.25 of the large bowling ball's diameter (the current small ball is too small). Keep it circular, same felt/seam material, with a small gap from the bowling ball and no overlap. No text, digits, labels, rulers, dimensions, weights or added objects. Honest qualitative size comparison, not a weight-ratio diagram."
+  },
+  "imageGenMode": "built-in tool, no CLI/API fallback",
+  "notes": "Maßreferenzen nur zur Bildkonzeption, nicht im Spielbild. Größe ist keine Gewichtsrelation. Originale und ältere Vorschauen bleiben erhalten.",
+  "assets": [
+    {
+      "id": "CUR-0010",
+      "src": "assets/questions/CUR-0010.jpg",
+      "alt": "FRAKTA-Tasche",
+      "width": 1200,
+      "height": 800,
+      "sha256": "61492234072720527d26abe5c8cacabf07c671406137001a0c408fe096386174",
+      "size": 324473
+    },
+    {
+      "id": "CUR-0011",
+      "src": "assets/questions/CUR-0011.jpg",
+      "alt": "DIXI B",
+      "width": 1200,
+      "height": 800,
+      "sha256": "a72b5d1c5a4e90ef51f2d6939d43bfa021dbaa61885d17c3d1753abcdd3e3d53",
+      "size": 124180
+    },
+    {
+      "id": "CUR-0015",
+      "src": "assets/questions/CUR-0015.jpg",
+      "alt": "Dobble Classic",
+      "width": 1200,
+      "height": 800,
+      "sha256": "d74b63c7fa453265473b99fab5b9ef1e4ab1e4721c89c6dc27a468f0ae3a70c3",
+      "size": 136139
+    },
+    {
+      "id": "ENT-0008",
+      "src": "assets/questions/ENT-0008.svg",
+      "alt": "Konzertpedalharfe",
+      "width": 1200,
+      "height": 800,
+      "sha256": "1bdf959d2cb11d92232bff51e050eef22172c125bdf8638a5d4d264172467134",
+      "size": 1002
+    },
+    {
+      "id": "FOD-0006",
+      "src": "assets/questions/FOD-0006.jpg",
+      "alt": "Parmigiano-Reggiano-Laib",
+      "width": 1200,
+      "height": 800,
+      "sha256": "7d3de67120d2af51ee04eb71f3f90a0a9fd50413d944ffbb1cfe61f2f0d8fa8a",
+      "size": 204499
+    },
+    {
+      "id": "FOD-0010",
+      "src": "assets/questions/FOD-0010.jpg",
+      "alt": "Spaghetti N°5",
+      "width": 1200,
+      "height": 800,
+      "sha256": "94a623253e4e99f238e037956745cf56c6772fecf4738d806ba51c635209a7e8",
+      "size": 125301
+    },
+    {
+      "id": "FOD-0012",
+      "src": "assets/questions/FOD-0012.jpg",
+      "alt": "Toffifee",
+      "width": 1200,
+      "height": 800,
+      "sha256": "ed9c328489efc6427772b947e0c55fa59c4d042afea3a5c102dfefbdd9d8c246",
+      "size": 92641
+    },
+    {
+      "id": "GEO-0004",
+      "src": "assets/questions/GEO-0004.svg",
+      "alt": "Rheinverlauf",
+      "width": 1200,
+      "height": 800,
+      "sha256": "fddd80dd14a7a750c9903eed29cbc2f71abefa0d00d0d5960051423e492760c0",
+      "size": 46421
+    },
+    {
+      "id": "GEO-0016",
+      "src": "assets/questions/GEO-0016.svg",
+      "alt": "Berlin und Buenos Aires",
+      "width": 1200,
+      "height": 800,
+      "sha256": "5ce00e058ae4399a6b86265dca6533c252524104969ac405bf95bb79e828dea8",
+      "size": 69999
+    },
+    {
+      "id": "GEO-0019",
+      "src": "assets/questions/GEO-0019.svg",
+      "alt": "Ozeanien im engeren Pazifikausschnitt",
+      "width": 1200,
+      "height": 800,
+      "sha256": "31d18fd6cff011b2a2e0594baf604a0ac28a3a98544b90a0daf181737b6fa1c9",
+      "size": 52006
+    },
+    {
+      "id": "GEO-0022",
+      "src": "assets/questions/GEO-0022.svg",
+      "alt": "Berlin und Los Angeles",
+      "width": 1200,
+      "height": 800,
+      "sha256": "e111aff94b2e14b641ce7699ab8e593ef0e28ff2ecbcc9d54d1e797e14ed8567",
+      "size": 69998
+    },
+    {
+      "id": "HIS-0009",
+      "src": "assets/questions/HIS-0009.jpg",
+      "alt": "Sony Walkman",
+      "width": 1200,
+      "height": 800,
+      "sha256": "c1a1413d510683af5777672cff17dca3516fd0263cf1f828af36ebe90f0fb080",
+      "size": 163826
+    },
+    {
+      "id": "SCI-0014",
+      "src": "assets/questions/SCI-0014.jpg",
+      "alt": "Straußenei neben einem Hühnerei",
+      "width": 1200,
+      "height": 800,
+      "sha256": "3dd8a3c87bd4e169b43995d428ed071c2e5f5d05b06ccd4598a03421a4b9305c",
+      "size": 112072
+    },
+    {
+      "id": "SPO-0011",
+      "src": "assets/questions/SPO-0011.jpg",
+      "alt": "Bowlingkugel neben einem Tennisball",
+      "width": 1200,
+      "height": 800,
+      "sha256": "3511276bd046c173b9866c6faaf389a7094ecbe9917a2bfd004f418fee5a8e67",
+      "size": 101135
+    },
+    {
+      "id": "TEC-0006",
+      "src": "assets/questions/TEC-0006.jpg",
+      "alt": "Concorde-Reiseflug",
+      "width": 1200,
+      "height": 800,
+      "sha256": "5dd7492abc71ddeff3717839b3c18ec6ba3eb3ce6a6d5cb06bc59d6c2343050a",
+      "size": 82560
+    },
+    {
+      "id": "TEC-0008",
+      "src": "assets/questions/TEC-0008.jpg",
+      "alt": "Erstes iPhone",
+      "width": 1200,
+      "height": 800,
+      "sha256": "32747f8794f9b2b20bcb3f7c5e9d1d3aa08dd71e8a0284250186165e6b0db27a",
+      "size": 85858
+    },
+    {
+      "id": "TEC-0010",
+      "src": "assets/questions/TEC-0010.jpg",
+      "alt": "AAA-Batterie",
+      "width": 1200,
+      "height": 800,
+      "sha256": "c06437d16d5cb5344b96c3aee3595be4a0117d5370694cda885157c13a281896",
+      "size": 145454
+    },
+    {
+      "id": "TEC-0011",
+      "src": "assets/questions/TEC-0011.jpg",
+      "alt": "Switch OLED",
+      "width": 1200,
+      "height": 800,
+      "sha256": "b7fdec57a73eb00b47e4389471600acf22931f4bbafb941b68779491738a666e",
+      "size": 72163
+    },
+    {
+      "id": "TEC-0016",
+      "src": "assets/questions/TEC-0016.jpg",
+      "alt": "AA-Mignon-Batterie",
+      "width": 1200,
+      "height": 800,
+      "sha256": "3b373189956556db8b790a6a2fff6e8a68f92768d2c796a0de75bb0216f2fb5e",
+      "size": 73049
+    },
+    {
+      "id": "TEC-0017",
+      "src": "assets/questions/TEC-0017.jpg",
+      "alt": "Bewegliche Minifigur",
+      "width": 1200,
+      "height": 800,
+      "sha256": "22140b4787ebfa3c51d12e6c5e6d6df74cc22c3d5615fcef74a47537dce85360",
+      "size": 72025
+    }
+  ]
+}
