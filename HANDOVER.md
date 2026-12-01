@@ -1,6 +1,12 @@
-## Interface 001 – Analyse und konkreter Prompt, Freigabe ausstehend · 01.12.2026
+## Update 001 und Interface 002 · 01.12.2026
 
-Nutzer möchte Crosspokes Startbildschirm gestalterisch und beim Druckgefühl an Stichwerk angleichen. Short-Term-Vision-Board-Karte Interface 001 angelegt: https://app.notion.com/p/429f73ae951f8183ad48ed05aa96f974 . Konkreter vollständiger Prompt nach Bestands-/Referenzprüfung unter Definition/Prompt gespeichert; Status Zu besprechen, Freigabe Vorschlag. Lokaler Plan: docs/konzept/Interface-001.md. Erst ausdrückliche Nutzerfreigabe dieser Fassung erlaubt Spielcodeänderung.
+Auf Nutzerwunsch aktuelle Designaufgabe von Interface 001 auf Interface 002 umbenannt; gleiche Notion-Karte, Prompt inhaltlich unverändert, Umsetzung weiterhin nicht freigegeben. Bisherige 13 Abschlussnachweise in Update 001 gebündelt: https://app.notion.com/p/429f73ae951f81f1a431e62d507c9f6b . Originalseiten/Eigenschaften erhalten, über Einzelbeleg und Update zugeordnet. Neue Hauptansicht ist ein Board mit Update-Karten nach Status, keine Tabelle. Bisherige Tabelle als Originalbelege innerhalb Update 001 erhalten. Stichwerk-Referenzen über Connector gelesen; dort auslesbare Ansichten sind Tabellen, daher keine identische visuelle Dashboard-Kopie behauptet. Keine neue visuelle Browserabnahme.
+
+Nur Dokumentation: Spielcode, Fragen und Sites unverändert; keine Spieltests oder Veröffentlichung nötig. Testlink: https://crosspoke-test.do-peter.chatgpt.site . Render unverändert.
+
+## Interface 002 – Analyse und konkreter Prompt, Freigabe ausstehend · 01.12.2026
+
+Nutzer möchte Crosspokes Startbildschirm gestalterisch und beim Druckgefühl an Stichwerk angleichen. Short-Term-Vision-Board-Karte Interface 002 angelegt: https://app.notion.com/p/429f73ae951f8183ad48ed05aa96f974 . Konkreter vollständiger Prompt nach Bestands-/Referenzprüfung unter Definition/Prompt gespeichert; Status Zu besprechen, Freigabe Vorschlag. Lokaler Plan: docs/konzept/Interface-002.md. Erst ausdrückliche Nutzerfreigabe dieser Fassung erlaubt Spielcodeänderung.
 
 Allgemeinen Prüf-/Prompt-/Freigabeprozess auf ausdrückliche Nutzeranweisung in Crosspokes Projektanweisungen und Notion M4.2 verbindlich ergänzt. Stichwerk-Farben, Live-Anzeige und Menü-CSS/JS gelesen; nur bestehende Oberflächen bei tatsächlich 1280×720 beobachtet. Keine neue Oberfläche gebaut, keine physische Haptik abgenommen. Spielcode, Fragen, Sites und Render unverändert. 13 Visionen/13 Change-Log-Einträge; der neue Erledigt-Eintrag betrifft ausschließlich Analyse/Dokumentation, nicht die Interface-Umsetzung. Testlink bleibt https://crosspoke-test.do-peter.chatgpt.site .
 

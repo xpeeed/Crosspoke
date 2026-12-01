@@ -1,4 +1,4 @@
-Here is the result of "fetch" for the Page with URL https://app.notion.com/p/429f73ae951f8183ad48ed05aa96f974 as of 2026-12-01T13:36:20.985Z:
+Here is the result of "fetch" for the Page with URL https://app.notion.com/p/429f73ae951f8183ad48ed05aa96f974 as of 2026-12-01T13:50:03.699Z:
 <page url="https://app.notion.com/p/429f73ae951f8183ad48ed05aa96f974" icon="🎨">
 <ancestor-path>
 <parent-data-source url="collection://429f73ae-951f-8197-96c6-000b602c269d" name="Crosspoke – Vision Board"/>
@@ -8,7 +8,7 @@ Here is the result of "fetch" for the Page with URL https://app.notion.com/p/429
 <ancestor-5-page url="https://app.notion.com/p/fb4d8127bc5f4155a3312e2046a26377" title="Work "/>
 </ancestor-path>
 <properties>
-{"Bereich":"Spiel","Freigabe":"Vorschlag","Horizont":"Short-Term","Name":"Interface 001","Quelle":"https://app.notion.com/p/424f73ae951f8142944ff6f38e741eb7","Status":"Zu besprechen","url":"https://app.notion.com/p/429f73ae951f8183ad48ed05aa96f974"}
+{"Bereich":"Spiel","Freigabe":"Vorschlag","Horizont":"Short-Term","Name":"Interface 002","Quelle":"https://app.notion.com/p/424f73ae951f8142944ff6f38e741eb7","Status":"Zu besprechen","url":"https://app.notion.com/p/429f73ae951f8183ad48ed05aa96f974"}
 </properties>
 <iconMetadata>{"type":"emoji","emoji":"🎨"}</iconMetadata>
 <content>
@@ -35,7 +35,7 @@ Stichwerks Code enthält optionale 10-ms-Vibration; echte Gerätewirkung wurde h
 <toggle>
 <b><u>Definition/Prompt</u></b>
 
-# Umsetzungsprompt – Crosspoke Interface 001
+# Umsetzungsprompt – Crosspoke Interface 002
 
 <b>Status: konkreter Vorschlag zur ausdrücklichen Nutzerfreigabe. Noch nicht freigegeben. Erst nach Freigabe dieser Fassung ausführen.</b>
 
@@ -47,7 +47,7 @@ Referenz sind der tatsächlich betrachtete Stichwerk-Startbildschirm und dessen 
 
 ## Vorarbeit und Geltungsbereich
 
-Lies Crosspokes [AGENTS.md](http://AGENTS.md), docs/[PROJEKTANWEISUNGEN.md](http://PROJEKTANWEISUNGEN.md), aktuellen HANDOVER und den Eintrag Interface 001 im Short-Term-Vision-Board. Prüfe vor Umsetzung den dann aktuellen Mac-/GitHub-/Sites-Stand. Arbeite an der aktiven Mac-Kopie unter /Users/peterdo/Documents/ChatGPT/Codex-Gamification/Codex Crosspoke. Historische development-Pakete und andere Spiele bleiben unverändert.
+Lies Crosspokes [AGENTS.md](http://AGENTS.md), docs/[PROJEKTANWEISUNGEN.md](http://PROJEKTANWEISUNGEN.md), aktuellen HANDOVER und den Eintrag Interface 002 im Short-Term-Vision-Board. Prüfe vor Umsetzung den dann aktuellen Mac-/GitHub-/Sites-Stand. Arbeite an der aktiven Mac-Kopie unter /Users/peterdo/Documents/ChatGPT/Codex-Gamification/Codex Crosspoke. Historische development-Pakete und andere Spiele bleiben unverändert.
 
 Betroffen sind die Home-Ausgabe in index.html, daran gebundene CSS-Regeln und ausschließlich dafür benötigte Interaktionsrückmeldungen. Die geprüfte Ausgabe wird nach site/dist/index.html gespiegelt. Nutze eine eindeutige Home-Kennung, damit neue Farben, Schriften, Schatten und Knopfeffekte nicht versehentlich Setup, Fragebildschirm, Spielaktionen oder Ergebnisansicht umgestalten. Der beim Neustart aus der Startseite geöffnete Bestätigungsdialog darf innerhalb dieses Kontexts optisch angeglichen werden; seine Logik bleibt unverändert. Kein Frameworkwechsel, keine neue Abhängigkeit und keine neuen extern geladenen Schrift- oder Bilddateien.
 
@@ -98,7 +98,7 @@ Screenshots der tatsächlich umgesetzten Home-Ansicht mit und ohne gespeicherte 
 
 Erst nach ausdrücklicher Freigabe dieses Prompts programmieren. Nach bestandenen erforderlichen Prüfungen dieselbe Crosspoke-Site mit unverändertem Zugang und sichtbarer Testversion 1.0 aktualisieren: [https://crosspoke-test.do-peter.chatgpt.site](https://crosspoke-test.do-peter.chatgpt.site) . Site-ID appgprj\_6b088e014a708191901daa5359dc984d erhalten; keine neue Testseite und keine Veröffentlichung auf Stichwerk. Render nicht aktualisieren; GitHub-Commits mit \[skip render\].
 
-Mac, GitHub, Notion und tatsächlich veröffentlichtes Artefakt nachvollziehbar abgleichen. Unter Interface 001 Idee und endgültigen Prompt erhalten; Freigabe, Umsetzung, Prüfung und Veröffentlichung getrennt dokumentieren. Im Change Log erst den wirklichen Stand als solchen eintragen. HANDOVER und Zusammenfassung mit aktuellem Testlink und ehrlichem Prüfbericht aktualisieren. Bei wesentlicher Umfangserweiterung den Prompt anpassen und erneut freigeben lassen.
+Mac, GitHub, Notion und tatsächlich veröffentlichtes Artefakt nachvollziehbar abgleichen. Unter Interface 002 Idee und endgültigen Prompt erhalten; Freigabe, Umsetzung, Prüfung und Veröffentlichung getrennt dokumentieren. Im Change Log erst den wirklichen Stand als solchen eintragen. HANDOVER und Zusammenfassung mit aktuellem Testlink und ehrlichem Prüfbericht aktualisieren. Bei wesentlicher Umfangserweiterung den Prompt anpassen und erneut freigeben lassen.
 </toggle>
 
 ## Status

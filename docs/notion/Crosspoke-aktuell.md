@@ -1,4 +1,4 @@
-Here is the result of "fetch" for the Page with URL https://app.notion.com/p/424f73ae951f8142944ff6f38e741eb7 as of 2026-12-01T13:21:24.320Z:
+Here is the result of "fetch" for the Page with URL https://app.notion.com/p/424f73ae951f8142944ff6f38e741eb7 as of 2026-12-01T13:52:57.700Z:
 <page url="https://app.notion.com/p/424f73ae951f8142944ff6f38e741eb7" icon="♠️">
 <ancestor-path>
 <parent-page url="https://app.notion.com/p/3e5f73ae951f808b91dcdfa9d3932ac0" title="Gamifications"/>
@@ -27,9 +27,11 @@ Bestehende Bausteine und künftige Ziele nach Short-, Mid- und Long-Term. Der Ho
 
 Was tatsächlich geändert, geprüft oder dokumentiert wurde. „Erledigt“ bedeutet nicht automatisch „veröffentlicht“; ein fertiggestelltes Online-Konzept bedeutet keine fertige Online-Version.
 
+Bisherige Abschlüsse sind in <mention url="https://app.notion.com/p/429f73ae951f81f1a431e62d507c9f6b">Update 001</mention> gebündelt. Die Originalbelege bleiben darin erreichbar. Aktuelle Designaufgabe: <mention url="https://app.notion.com/p/429f73ae951f8183ad48ed05aa96f974">Interface 002</mention>, noch nicht zur Umsetzung freigegeben.
+
 1. Online-Konzept für später behalten. Neue Spielregeln, Infrastruktur oder Online-Implementierung erst auf weiteren Auftrag.
 
-<database url="https://app.notion.com/p/429f73ae951f8158bca1c2735ddc66b0" data-source-url="collection://429f73ae-951f-8143-8026-000b31ef4bcd" inline="true"></database>
+<database url="https://app.notion.com/p/429f73ae951f81fe9079c09f5e067681" data-source-url="collection://429f73ae-951f-8143-8026-000b31ef4bcd" inline="true"></database>
 
 ## Projektwissen und bisheriger Verlauf
 

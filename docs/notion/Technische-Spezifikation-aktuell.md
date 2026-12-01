@@ -22,7 +22,7 @@ Auf ausdrückliche Nutzeranweisung gilt für Crosspoke nun ebenso der Ablauf: er
 6. Visuelles Druckgefühl und physische Gerätehaptik unterscheiden. Browser-/Geräte-/Audio-/Haptikprüfungen nur als durchgeführt bezeichnen, wenn tatsächlich geprüft. Gestalterische Wirkung abschließend vom Nutzer bewerten lassen.
 7. Idee, Prompt, Freigabe, Umsetzung, Prüfung und Veröffentlichung in Notion getrennt dokumentieren. Sichtbare Testversion 1.0, bestehende Crosspoke-Site und deren Zugang bewahren; Render nicht aktiv aktualisieren. Kein neuer Online-Auftrag durch eine UI-Aufgabe.
 
-Erster Anwendungsfall: <mention url="https://app.notion.com/p/429f73ae951f8183ad48ed05aa96f974">Interface 001</mention>, Short-Term. Konkreter Prompt liegt zur Freigabe vor; Umsetzung nicht freigegeben.
+Erster Anwendungsfall: <mention url="https://app.notion.com/p/429f73ae951f8183ad48ed05aa96f974">Interface 002</mention>, Short-Term. Konkreter Prompt liegt zur Freigabe vor; Umsetzung nicht freigegeben.
 
 ## Feste Testversion 1.0 und Online-Konzept · <date start="2026-12-01" />
 

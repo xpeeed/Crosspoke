@@ -1,8 +1,8 @@
-# Interface 001 – Startbildschirm an Stichwerk angleichen
+# Interface 002 – Startbildschirm an Stichwerk angleichen
 
 ## Idee
 
-Auftrag vom 01.12.2026: Crosspoke-Startbildschirm an Stichwerks Farbdesign und Haptik/Wertigkeit angleichen. Zuerst prüfen, danach einen konkreten vollständigen Umsetzungsprompt erstellen, erst nach ausdrücklicher Nutzerfreigabe implementieren. Vision-Board-Karte Interface 001 unter Short-Term, Aufbau Idee und aufklappbare Definition/Prompt wie bei Stichwerk.
+Auftrag vom 01.12.2026: Crosspoke-Startbildschirm an Stichwerks Farbdesign und Haptik/Wertigkeit angleichen. Zuerst prüfen, danach einen konkreten vollständigen Umsetzungsprompt erstellen, erst nach ausdrücklicher Nutzerfreigabe implementieren. Vision-Board-Karte Interface 002 unter Short-Term, Aufbau Idee und aufklappbare Definition/Prompt wie bei Stichwerk.
 
 Notion: https://app.notion.com/p/429f73ae951f8183ad48ed05aa96f974 . Status Zu besprechen, Freigabe Vorschlag. Analyse und Prompt sind beauftragt; Spielcodeänderung und Veröffentlichung sind noch nicht freigegeben.
 
@@ -22,7 +22,7 @@ Bestandsprüfung und Notion-/Dateiabgleich durchgeführt. Keine neuen UI-/Funkti
 
 ## Definition/Prompt – noch nicht freigegeben
 
-# Umsetzungsprompt – Crosspoke Interface 001
+# Umsetzungsprompt – Crosspoke Interface 002
 
 **Status: konkreter Vorschlag zur ausdrücklichen Nutzerfreigabe. Noch nicht freigegeben. Erst nach Freigabe dieser Fassung ausführen.**
 
@@ -34,7 +34,7 @@ Referenz sind der tatsächlich betrachtete Stichwerk-Startbildschirm und dessen 
 
 ## Vorarbeit und Geltungsbereich
 
-Lies Crosspokes AGENTS.md, docs/PROJEKTANWEISUNGEN.md, aktuellen HANDOVER und den Eintrag Interface 001 im Short-Term-Vision-Board. Prüfe vor Umsetzung den dann aktuellen Mac-/GitHub-/Sites-Stand. Arbeite an der aktiven Mac-Kopie unter /Users/peterdo/Documents/ChatGPT/Codex-Gamification/Codex Crosspoke. Historische development-Pakete und andere Spiele bleiben unverändert.
+Lies Crosspokes AGENTS.md, docs/PROJEKTANWEISUNGEN.md, aktuellen HANDOVER und den Eintrag Interface 002 im Short-Term-Vision-Board. Prüfe vor Umsetzung den dann aktuellen Mac-/GitHub-/Sites-Stand. Arbeite an der aktiven Mac-Kopie unter /Users/peterdo/Documents/ChatGPT/Codex-Gamification/Codex Crosspoke. Historische development-Pakete und andere Spiele bleiben unverändert.
 
 Betroffen sind die Home-Ausgabe in index.html, daran gebundene CSS-Regeln und ausschließlich dafür benötigte Interaktionsrückmeldungen. Die geprüfte Ausgabe wird nach site/dist/index.html gespiegelt. Nutze eine eindeutige Home-Kennung, damit neue Farben, Schriften, Schatten und Knopfeffekte nicht versehentlich Setup, Fragebildschirm, Spielaktionen oder Ergebnisansicht umgestalten. Der beim Neustart aus der Startseite geöffnete Bestätigungsdialog darf innerhalb dieses Kontexts optisch angeglichen werden; seine Logik bleibt unverändert. Kein Frameworkwechsel, keine neue Abhängigkeit und keine neuen extern geladenen Schrift- oder Bilddateien.
 
@@ -84,4 +84,4 @@ Screenshots der tatsächlich umgesetzten Home-Ansicht mit und ohne gespeicherte 
 
 Erst nach ausdrücklicher Freigabe dieses Prompts programmieren. Nach bestandenen erforderlichen Prüfungen dieselbe Crosspoke-Site mit unverändertem Zugang und sichtbarer Testversion 1.0 aktualisieren: https://crosspoke-test.do-peter.chatgpt.site . Site-ID appgprj_6b088e014a708191901daa5359dc984d erhalten; keine neue Testseite und keine Veröffentlichung auf Stichwerk. Render nicht aktualisieren; GitHub-Commits mit [skip render].
 
-Mac, GitHub, Notion und tatsächlich veröffentlichtes Artefakt nachvollziehbar abgleichen. Unter Interface 001 Idee und endgültigen Prompt erhalten; Freigabe, Umsetzung, Prüfung und Veröffentlichung getrennt dokumentieren. Im Change Log erst den wirklichen Stand als solchen eintragen. HANDOVER und Zusammenfassung mit aktuellem Testlink und ehrlichem Prüfbericht aktualisieren. Bei wesentlicher Umfangserweiterung den Prompt anpassen und erneut freigeben lassen.
+Mac, GitHub, Notion und tatsächlich veröffentlichtes Artefakt nachvollziehbar abgleichen. Unter Interface 002 Idee und endgültigen Prompt erhalten; Freigabe, Umsetzung, Prüfung und Veröffentlichung getrennt dokumentieren. Im Change Log erst den wirklichen Stand als solchen eintragen. HANDOVER und Zusammenfassung mit aktuellem Testlink und ehrlichem Prüfbericht aktualisieren. Bei wesentlicher Umfangserweiterung den Prompt anpassen und erneut freigeben lassen.
