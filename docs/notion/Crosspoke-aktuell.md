@@ -1,4 +1,4 @@
-Here is the result of "fetch" for the Page with URL https://app.notion.com/p/424f73ae951f8142944ff6f38e741eb7 as of 2026-12-01T06:41:09.757Z:
+Here is the result of "fetch" for the Page with URL https://app.notion.com/p/424f73ae951f8142944ff6f38e741eb7 as of 2026-12-01T06:47:18.848Z:
 <page url="https://app.notion.com/p/424f73ae951f8142944ff6f38e741eb7" icon="♠️">
 <ancestor-path>
 <parent-page url="https://app.notion.com/p/3e5f73ae951f808b91dcdfa9d3932ac0" title="Gamifications"/>
@@ -9,6 +9,14 @@ Here is the result of "fetch" for the Page with URL https://app.notion.com/p/424
 </properties>
 <iconMetadata>{"type":"emoji","emoji":"♠️"}</iconMetadata>
 <content>
+## Startbildschirm v0.2.7 · <date start="2026-12-01" />
+
+Auf Nutzerwunsch leicht an Stichwerk orientiert: Crosspoke öffnet auch mit gespeicherter Partie zuerst den Startbildschirm. Zwei feste Optionen: Neues Spiel und Spiel fortsetzen. Fortsetzen ist ohne laufende Partie deaktiviert. Mit vorhandener Partie fragt Neues Spiel vor deren Abbruch nach; Abbrechen erhält den bisherigen Stand. Fortsetzen zeigt dieselbe Frage und Hinweisphase; eine Pause bleibt erhalten. Spielregeln weiter erreichbar. Crosspoke-Gestaltung beibehalten, Stichwerk unverändert.
+
+Gezielt im lokalen Browser geprüft: ohne Spielstand deaktiviertes Fortsetzen, neues Spiel starten, H1 aufdecken, Reload zur Startauswahl, Fortsetzen identische Frage/H1, Neustart-Rückfrage abbrechen und bisherigen Stand erneut fortsetzen. Vorhandene Sync-/Fragen-/21 Wiederherstellungsverträge bestanden. Keine Engine-/Regeländerung; 186 Fragen und 20 Bilder unverändert. Keine neue reale Handy-/Gruppenabnahme.
+
+Sites v0.2.7 erfolgreich veröffentlicht (succeeded): [Crosspoke-Testversion](https://crosspoke-test.do-peter.chatgpt.site). 96 Ausgabedateien bytegleich zur geprüften Mac-Kopie. Sites-Quelle 80ebda80af7243f0e8dd33eb1c494d08bd51b1fd, Deployment appgdep\_6b0e6d467ca88191975a880dcf483ee4. Bestehende Adresse und Zugang beibehalten, Render unverändert. Diese Startauswahl ersetzt das automatische Öffnen der Partie aus v0.2.6; die Speicherung bleibt erhalten.
+
 ## Wiederherstellung laufender Partien v0.2.6 · <date start="2026-12-01" />
 
 Auf Nutzerauftrag umgesetzt und lokal geprüft: Die aktuelle Standalone speichert jede bestätigte Spielaktion atomar in IndexedDB. Nach Neuladen oder erneutem Öffnen wird dieselbe Partie mit Frage-Snapshot, aufgedeckten Hinweisen, Phase, Pause, Preset, Spielerzahl, abgeschlossenen Händen, Blinds, Fragenhistorie und Sperren fortgesetzt. Geschlossene Zeit wird beim Wiederherstellen nicht angerechnet; keine neue Frage oder doppelte Handzählung.

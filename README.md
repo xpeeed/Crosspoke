@@ -1,8 +1,8 @@
 # Crosspoke
 
-Table Mode **v0.2.6**, Fragenbestand **v0.9** (186 Testfragen, kein Release).
+Table Mode **v0.2.7**, Fragenbestand **v0.9** (186 Testfragen, kein Release).
 
-- [Sites-Testversion](https://crosspoke-test.do-peter.chatgpt.site) – bestehender Zugang; v0.2.6 erfolgreich veröffentlicht (succeeded); 186 Fragen, 20 gezielt ausgewählte Bilder.
+- [Sites-Testversion](https://crosspoke-test.do-peter.chatgpt.site) – bestehender Zugang; v0.2.7 erfolgreich veröffentlicht (succeeded); 186 Fragen, 20 gezielt ausgewählte Bilder.
 - [Notion](https://app.notion.com/p/424f73ae951f8142944ff6f38e741eb7)
 - [GitHub](https://github.com/xpeeed/Crosspoke)
 
@@ -18,7 +18,7 @@ Table Mode **v0.2.6**, Fragenbestand **v0.9** (186 Testfragen, kein Release).
 ## Lokal starten
 `python3 -m http.server 4173 --bind 127.0.0.1`, anschließend http://127.0.0.1:4173 öffnen.
 
-Der aktuelle Standalone speichert laufende Partien atomar in IndexedDB. Nach Neuladen oder erneutem Öffnen geht es bei derselben Frage und Phase weiter. Das gilt im selben Browserprofil und auf derselben Seitenadresse; Browserdatenlöschung entfernt den Stand. Bei Speicherausfall ist ein ausdrücklich wählbarer Sitzungsmodus verfügbar. Keine zentrale Analytics-Anbindung. Historische Entwicklungspakete besitzen abweichende Funktionen und bleiben getrennt.
+Der aktuelle Standalone speichert laufende Partien atomar in IndexedDB. Nach Neuladen oder erneutem Öffnen erscheint der Startbildschirm mit „Neues Spiel“ und „Spiel fortsetzen“. Fortsetzen kehrt zur selben Frage und Phase zurück; ohne laufende Partie ist es deaktiviert. Das gilt im selben Browserprofil und auf derselben Seitenadresse; Browserdatenlöschung entfernt den Stand. Bei Speicherausfall ist ein ausdrücklich wählbarer Sitzungsmodus verfügbar. Keine zentrale Analytics-Anbindung. Historische Entwicklungspakete besitzen abweichende Funktionen und bleiben getrennt.
 
 Vor Änderungen `AGENTS.md` lesen. Sync-Prüfung: `node scripts/check-sync.cjs`.
 
