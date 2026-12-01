@@ -1,3 +1,9 @@
+## Interface 001 – Analyse und konkreter Prompt, Freigabe ausstehend · 01.12.2026
+
+Nutzer möchte Crosspokes Startbildschirm gestalterisch und beim Druckgefühl an Stichwerk angleichen. Short-Term-Vision-Board-Karte Interface 001 angelegt: https://app.notion.com/p/429f73ae951f8183ad48ed05aa96f974 . Konkreter vollständiger Prompt nach Bestands-/Referenzprüfung unter Definition/Prompt gespeichert; Status Zu besprechen, Freigabe Vorschlag. Lokaler Plan: docs/konzept/Interface-001.md. Erst ausdrückliche Nutzerfreigabe dieser Fassung erlaubt Spielcodeänderung.
+
+Allgemeinen Prüf-/Prompt-/Freigabeprozess auf ausdrückliche Nutzeranweisung in Crosspokes Projektanweisungen und Notion M4.2 verbindlich ergänzt. Stichwerk-Farben, Live-Anzeige und Menü-CSS/JS gelesen; nur bestehende Oberflächen bei tatsächlich 1280×720 beobachtet. Keine neue Oberfläche gebaut, keine physische Haptik abgenommen. Spielcode, Fragen, Sites und Render unverändert. 13 Visionen/13 Change-Log-Einträge; der neue Erledigt-Eintrag betrifft ausschließlich Analyse/Dokumentation, nicht die Interface-Umsetzung. Testlink bleibt https://crosspoke-test.do-peter.chatgpt.site .
+
 ## Notion-Projektübersicht und Bestandssicherung · 01.12.2026
 
 Crosspoke-Hauptseite als übersichtliche Projektzentrale neu geordnet. Vollständigen vorherigen Hauptseitentext vor Änderung gesichert: 37 Abschnitte, Textkopie exakt zurückgelesen; Original-Unterseitenverweise als Verweise erhalten. Archiv: https://app.notion.com/p/429f73ae951f811084abda324edf1008 . Keine native Notion-Revisionshistorie oder unabhängige Kopie aller Fragen-Datensätze behaupten.

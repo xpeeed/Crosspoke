@@ -2,6 +2,15 @@
   "results": [
     {
       "Horizont": "Short-Term",
+      "Status": "Zu besprechen",
+      "Freigabe": "Vorschlag",
+      "Quelle": "https://app.notion.com/p/424f73ae951f8142944ff6f38e741eb7",
+      "Bereich": "Spiel",
+      "Name": "Interface 001",
+      "url": "https://app.notion.com/p/429f73ae951f8183ad48ed05aa96f974"
+    },
+    {
+      "Horizont": "Short-Term",
       "Status": "Umgesetzt",
       "Freigabe": "Bestätigt",
       "Quelle": "https://app.notion.com/p/424f73ae951f8142944ff6f38e741eb7",

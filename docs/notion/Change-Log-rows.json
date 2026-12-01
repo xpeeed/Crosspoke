@@ -3,6 +3,17 @@
     {
       "date:Datum:start": "2026-12-01",
       "date:Datum:is_datetime": 0,
+      "Nachweis": "https://app.notion.com/p/429f73ae951f8183ad48ed05aa96f974?pvs=204",
+      "Status": "Erledigt",
+      "Veröffentlichung": "Nicht erforderlich",
+      "Typ": "Dokumentation",
+      "Vision": "[\"https://app.notion.com/p/429f73ae951f8183ad48ed05aa96f974\"]",
+      "Name": "Interface 001 – Prüfung und Prompt zur Freigabe vorbereitet",
+      "url": "https://app.notion.com/p/429f73ae951f81b5a82ad65a47c495b7"
+    },
+    {
+      "date:Datum:start": "2026-12-01",
+      "date:Datum:is_datetime": 0,
       "Nachweis": "https://app.notion.com/p/429f73ae951f811084abda324edf1008?pvs=204",
       "Status": "Erledigt",
       "Veröffentlichung": "Nicht erforderlich",

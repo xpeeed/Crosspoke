@@ -1,3 +1,17 @@
+## Verbindlicher Prüf-, Prompt- und Freigabeprozess · 01.12.2026
+
+Auf ausdrückliche Nutzeranweisung gilt für Crosspoke nun ebenso der Ablauf: erst prüfen, dann konkreten vollständigen Umsetzungsprompt erstellen, danach ausdrückliche Nutzerfreigabe, erst anschließend Spielcode ändern und nach bestandenen Prüfungen veröffentlichen.
+
+1. Vor Spielcode-, UI- oder Spielablaufänderungen aktuellen Bestand, Projektanweisungen, fachliche Regeln, betroffene Bereiche, Risiken und offene Entscheidungen prüfen. Relevante Perspektiven: Software Engineering, UI/UX, Game Design und QA; reale Beobachtungen von Annahmen trennen.
+2. Einen eigenständig verständlichen Prompt mit Ziel, Ausgangslage, konkreten Änderungen, Grenzen, Speicher-/Sicherheitsfolgen, Dashboard-/Datenerfassungsfolgen, Abnahmekriterien, risikogerechtem Prüfplan, Veröffentlichung und Übergabe erstellen. Erst einen tatsächlich konkreten Prompt unter Definition/Prompt des passenden Vision-Board-Eintrags hinterlegen; einen Platzhalter nicht als fertigen Prompt ausgeben.
+3. Ideenfreigabe oder Auftrag zur Prüfung sind keine Freigabe des finalen Umsetzungsprompts. Erst die ausdrückliche Zustimmung zu dessen konkreter Fassung erlaubt die Programmierung. Planung, Bestandsprüfung und beauftragte Dokumentation sind davor zulässig. Keine Umsetzung während die Freigabe aussteht.
+4. Bei wesentlicher Umfangserweiterung Prompt überarbeiten und erneut freigeben lassen. Rein technische Details innerhalb des freigegebenen Rahmens eigenständig entscheiden.
+5. Tests nach tatsächlicher Wirkung: vorhandene Prüfungen wiederverwenden, UI gezielt in relevanten Ansichten und Bedienzuständen prüfen. Stichwerks Site-IDs und Engine-/Bot-Massensimulationsmatrix gelten nicht automatisch für Crosspoke. Reine Dokumentation benötigt keine Spieltests oder Veröffentlichung.
+6. Visuelles Druckgefühl und physische Gerätehaptik unterscheiden. Browser-/Geräte-/Audio-/Haptikprüfungen nur als durchgeführt bezeichnen, wenn tatsächlich geprüft. Gestalterische Wirkung abschließend vom Nutzer bewerten lassen.
+7. Idee, Prompt, Freigabe, Umsetzung, Prüfung und Veröffentlichung in Notion getrennt dokumentieren. Sichtbare Testversion 1.0, bestehende Crosspoke-Site und deren Zugang bewahren; Render nicht aktiv aktualisieren. Kein neuer Online-Auftrag durch eine UI-Aufgabe.
+
+Erster Anwendungsfall: [Interface 001](https://app.notion.com/p/429f73ae951f8183ad48ed05aa96f974?pvs=204), Short-Term. Konkreter Prompt liegt zur Freigabe vor; Umsetzung nicht freigegeben.
+
 ## Feste Testversion 1.0 und Online-Konzept · 01.12.2026
 
 Sichtbare Bezeichnung einheitlich „Crosspoke – Testversion 1.0“ (Titel, Kennzeichnung, Fallback, Fußzeile). Bestehende Adresse weiterverwenden und künftig aktualisieren; technische Sicherungsstände bleiben in GitHub/Sites. Sichtbare Nummer nur bei bewusst vereinbartem größerem Schritt ändern. Keine zusätzliche Spielseite pro Update. Fragen-/Releasefreigabe bleibt unverändert offen.

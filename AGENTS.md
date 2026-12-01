@@ -10,3 +10,9 @@ Seit v0.2.7 nach Laden immer Startauswahl Neues Spiel / Spiel fortsetzen; kein a
 Sichtbare Version dauerhaft „Crosspoke – Testversion 1.0“ und bestehender Testlink; bei normalen Updates keine neue sichtbare Versionsnummer vergeben. Interne Sicherungsstände über GitHub/Sites. docs/VERSIONIERUNG.md beachten. Online-Gesamtkonzept unter docs/konzept/Online-Gesamtkonzept.md ist nur hypothetisch; ausdrücklich keine Implementierung ohne weiteren Auftrag.
 
 Notion seit 01.12.2026: Hauptseite ist Projektzentrale mit eingebettetem Vision Board und Change Log. Ziele/Freigaben im Vision Board pflegen, tatsächliche Änderungen inklusive Veröffentlichungsstatus im Change Log; nicht wieder unstrukturierte Verlaufsblöcke auf der Hauptseite anhäufen. IDs, Views und Archiv: docs/NOTION-PROJEKTORGANISATION.md. Bestehende Fragenbank/Unterseiten erhalten; datiertes Gesamtbestand-Archiv nicht überschreiben. Online weiter nur Konzept.
+
+## Verbindlicher Freigabeprozess seit 01.12.2026
+
+Vor Spielcode-, UI- und Spielablaufänderungen: Bestand/Projektanweisungen prüfen → konkreten vollständigen Umsetzungsprompt erstellen und unter Definition/Prompt der zuständigen Notion-Vision dokumentieren → ausdrückliche Nutzerfreigabe dieser Fassung abwarten → erst dann programmieren und nach bestandenen Prüfungen veröffentlichen. Idee/Analyseauftrag ist keine Promptfreigabe. Bei wesentlicher Umfangserweiterung Prompt erneut abstimmen. Beauftragte Planung/Dokumentation ist vor Freigabe zulässig. Keine Übernahme von Stichwerks Site-IDs oder pauschaler Partienmatrix. Vollständige Regel: docs/PROJEKTANWEISUNGEN.md.
+
+Aktuell Interface 001 (Short-Term), docs/konzept/Interface-001.md und https://app.notion.com/p/429f73ae951f8183ad48ed05aa96f974 : konkreter Prompt liegt vor, Umsetzung NICHT freigegeben. Keine Änderungen am Startbildschirm beginnen, bevor der Nutzer diese Fassung ausdrücklich freigibt.

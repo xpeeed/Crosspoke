@@ -1,4 +1,4 @@
-Here is the result of "fetch" for the Page with URL https://app.notion.com/p/424f73ae951f816f9da0e84530307823 as of 2026-12-01T12:36:03.018Z:
+Here is the result of "fetch" for the Page with URL https://app.notion.com/p/424f73ae951f816f9da0e84530307823 as of 2026-12-01T13:36:17.249Z:
 <page url="https://app.notion.com/p/424f73ae951f816f9da0e84530307823" icon="⚙️">
 <ancestor-path>
 <parent-page url="https://app.notion.com/p/424f73ae951f8142944ff6f38e741eb7" title="Crosspoke"/>
@@ -10,6 +10,20 @@ Here is the result of "fetch" for the Page with URL https://app.notion.com/p/424
 </properties>
 <iconMetadata>{"type":"emoji","emoji":"⚙️"}</iconMetadata>
 <content>
+## Verbindlicher Prüf-, Prompt- und Freigabeprozess · <date start="2026-12-01" />
+
+Auf ausdrückliche Nutzeranweisung gilt für Crosspoke nun ebenso der Ablauf: erst prüfen, dann konkreten vollständigen Umsetzungsprompt erstellen, danach ausdrückliche Nutzerfreigabe, erst anschließend Spielcode ändern und nach bestandenen Prüfungen veröffentlichen.
+
+1. Vor Spielcode-, UI- oder Spielablaufänderungen aktuellen Bestand, Projektanweisungen, fachliche Regeln, betroffene Bereiche, Risiken und offene Entscheidungen prüfen. Relevante Perspektiven: Software Engineering, UI/UX, Game Design und QA; reale Beobachtungen von Annahmen trennen.
+2. Einen eigenständig verständlichen Prompt mit Ziel, Ausgangslage, konkreten Änderungen, Grenzen, Speicher-/Sicherheitsfolgen, Dashboard-/Datenerfassungsfolgen, Abnahmekriterien, risikogerechtem Prüfplan, Veröffentlichung und Übergabe erstellen. Erst einen tatsächlich konkreten Prompt unter Definition/Prompt des passenden Vision-Board-Eintrags hinterlegen; einen Platzhalter nicht als fertigen Prompt ausgeben.
+3. Ideenfreigabe oder Auftrag zur Prüfung sind keine Freigabe des finalen Umsetzungsprompts. Erst die ausdrückliche Zustimmung zu dessen konkreter Fassung erlaubt die Programmierung. Planung, Bestandsprüfung und beauftragte Dokumentation sind davor zulässig. Keine Umsetzung während die Freigabe aussteht.
+4. Bei wesentlicher Umfangserweiterung Prompt überarbeiten und erneut freigeben lassen. Rein technische Details innerhalb des freigegebenen Rahmens eigenständig entscheiden.
+5. Tests nach tatsächlicher Wirkung: vorhandene Prüfungen wiederverwenden, UI gezielt in relevanten Ansichten und Bedienzuständen prüfen. Stichwerks Site-IDs und Engine-/Bot-Massensimulationsmatrix gelten nicht automatisch für Crosspoke. Reine Dokumentation benötigt keine Spieltests oder Veröffentlichung.
+6. Visuelles Druckgefühl und physische Gerätehaptik unterscheiden. Browser-/Geräte-/Audio-/Haptikprüfungen nur als durchgeführt bezeichnen, wenn tatsächlich geprüft. Gestalterische Wirkung abschließend vom Nutzer bewerten lassen.
+7. Idee, Prompt, Freigabe, Umsetzung, Prüfung und Veröffentlichung in Notion getrennt dokumentieren. Sichtbare Testversion 1.0, bestehende Crosspoke-Site und deren Zugang bewahren; Render nicht aktiv aktualisieren. Kein neuer Online-Auftrag durch eine UI-Aufgabe.
+
+Erster Anwendungsfall: <mention url="https://app.notion.com/p/429f73ae951f8183ad48ed05aa96f974">Interface 001</mention>, Short-Term. Konkreter Prompt liegt zur Freigabe vor; Umsetzung nicht freigegeben.
+
 ## Feste Testversion 1.0 und Online-Konzept · <date start="2026-12-01" />
 
 Beauftragte Umbenennung umgesetzt: Browser-Titel, Testkennzeichnung, Start-Fallback und Fußzeile heißen einheitlich Crosspoke – Testversion 1.0. Dieselbe [Testseite](https://crosspoke-test.do-peter.chatgpt.site) wird künftig aktualisiert; keine neue Spielseite je Änderung. Technische Sicherungsstände bleiben in GitHub/Sites erhalten, lokale Meilenstein-Sicherungen bei Bedarf. Die sichtbare Nummer ändert sich erst bei einem gemeinsam vereinbarten größeren Schritt. Keine Release-/Fragen-Endfreigabe durch den Namen.
