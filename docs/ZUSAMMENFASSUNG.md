@@ -1,3 +1,13 @@
+## Interface 002 – umgesetzt und veröffentlicht · 01.12.2026
+
+Vorliegender Prompt ausdrücklich durch Nutzer mit „Ja, Prompt freigeben und umsetzen“ freigegeben. Home mit Stichwerk-Palette, Georgia-Schriftzug, Goldknopf und plastischer Druckrückmeldung umgesetzt. Neues Spiel/Fortsetzen/Regeln erhalten, CSS durch home-screen begrenzt, einzelner optionaler 10-ms-Touchimpuls mit Fehler-/Reduced-Motion-Schutz. Spiel-/Speicherkern bytegleich; 186 Fragen und 20 Bilder unverändert.
+
+Bestehende drei Prüfskripte bestanden (744 Phasenprojektionen, 21 Speicherverträge). Browser: 390×844, 1280×720, 320×568, 844×390; H1 nach Reload/abgebrochenem Neustart sowie Pause erhalten, Tastaturfokus/Regeln geprüft. 200%-Schriftüberlauf behoben und nachgeprüft. Isolierte QA-Fixtures für Bewegung/Speicher-/Vollbildfehler, 11 simulierte Feedbackzweige. Keine reale iPhone-/Safari-/Vibrationsprüfung, kein neuer Gruppen-Playtest. Vollständiger Bericht: docs/PRUEFBERICHT-INTERFACE-002-2026-12-01.md. Optische Bewertung durch Nutzer offen.
+
+Sites succeeded: https://crosspoke-test.do-peter.chatgpt.site . Sichtbar weiter Testversion 1.0, Zugang erhalten. Sites-Quelle 8dfd8776035024653a504e0898bf1339bba21175; Deployment appgdep_6b0ed6540eb481919f11558b3bdac2f4. Alle 96 statischen Dateien vor Paketierung bytegleich mit aktivem Mac-Stand. Saubere neue Sites-Synchronisationskopie unter /private/tmp/crosspoke-interface002-site/.sites-checkout verwendet, alte site/.git-Arbeitskopie wegen vorhandener Differenzen nicht zurückgesetzt. Aktive Mac-Kopie bleibt unverändert derselbe Projektordner. Render und Stichwerk unverändert.
+
+Notion: Interface 002 bestätigt/umgesetzt; neuer Change-Log-Abschluss https://app.notion.com/p/429f73ae951f813590d7e478cb4f06c3 . Update 001 bleibt vorige Bestandsaufnahme. Nachfolgende ausstehende Freigaben sind historische Planungsstände.
+
 ## Update 001 – Einzelbelege als Unterseiten · 01.12.2026
 
 Auf ausdrücklichen Nutzerwunsch alle bisherigen Change-Log-Seiten tatsächlich unter Update 001 verschoben. Fünf waren bei Arbeitsbeginn bereits dort; die übrigen acht nun ebenfalls. Verifiziert: 13 bisherige Einzelbelege plus vorhandene Unterseite Launch innerhalb Update 001; in der Change-Log-Datenquelle verbleibt nur Update 001. Die frühere reine Relation-/Filterbündelung ist damit ersetzt. Bestehende Nutzerbearbeitung der Update-Seite erhalten. Datenbankeigenschaften vor dem Verschieben sind im vorherigen Migrationsnachweis gesichert. Spiel/Sites unverändert, Interface 002 weiter nicht zur Umsetzung freigegeben.

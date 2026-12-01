@@ -1,4 +1,4 @@
-Here is the result of "fetch" for the Page with URL https://app.notion.com/p/424f73ae951f816f9da0e84530307823 as of 2026-12-01T13:36:17.249Z:
+Here is the result of "fetch" for the Page with URL https://app.notion.com/p/424f73ae951f816f9da0e84530307823 as of 2026-12-01T14:16:37.091Z:
 <page url="https://app.notion.com/p/424f73ae951f816f9da0e84530307823" icon="⚙️">
 <ancestor-path>
 <parent-page url="https://app.notion.com/p/424f73ae951f8142944ff6f38e741eb7" title="Crosspoke"/>
@@ -10,6 +10,12 @@ Here is the result of "fetch" for the Page with URL https://app.notion.com/p/424
 </properties>
 <iconMetadata>{"type":"emoji","emoji":"⚙️"}</iconMetadata>
 <content>
+## Interface 002 – freigegeben und veröffentlicht · <date start="2026-12-01" />
+
+Nutzerfreigabe zur vorliegenden Promptfassung ausdrücklich erteilt („Ja, Prompt freigeben und umsetzen“). Startbildschirm umgesetzt, begrenzte UI-/Speicherregressionen geprüft, bestehende Testversion 1.0 aktualisiert. Keine Änderung an Fragen, Spielregeln oder Speicherschema. Keine reale Gerätehaptikabnahme. Nachfolgende ausstehende Freigaben zur Erstplanung sind historisch.
+
+<mention url="https://app.notion.com/p/429f73ae951f8183ad48ed05aa96f974">Interface 002</mention><br /><mention url="https://app.notion.com/p/429f73ae951f813590d7e478cb4f06c3">Interface 002 – Startbildschirm</mention>
+
 ## Verbindlicher Prüf-, Prompt- und Freigabeprozess · <date start="2026-12-01" />
 
 Auf ausdrückliche Nutzeranweisung gilt für Crosspoke nun ebenso der Ablauf: erst prüfen, dann konkreten vollständigen Umsetzungsprompt erstellen, danach ausdrückliche Nutzerfreigabe, erst anschließend Spielcode ändern und nach bestandenen Prüfungen veröffentlichen.

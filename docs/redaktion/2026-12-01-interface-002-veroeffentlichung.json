@@ -1,0 +1,40 @@
+{
+  "deployment": {
+    "id": "appgdep_6b0ed6540eb481919f11558b3bdac2f4",
+    "project_id": "appgprj_6b088e014a708191901daa5359dc984d",
+    "title": "Crosspoke – Testversion",
+    "version_id": "appgprj_6b088e014a708191901daa5359dc984d~appgver_83f142e792bc8191856a1c651a6fb780",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://crosspoke-test.do-peter.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "release---826e1be24c048191b5092d1d7cd49654",
+    "failure_message": null,
+    "env_set_revision": 0,
+    "updated_at": "2026-12-01T14:14:55.462384+00:00"
+  },
+  "package": {
+    "project_id": "appgprj_6b088e014a708191901daa5359dc984d",
+    "checkout_path": "/private/tmp/crosspoke-interface002-site/.sites-checkout",
+    "commit_sha": "8dfd8776035024653a504e0898bf1339bba21175",
+    "archive": "/tmp/crosspoke-interface002-site/interface002.tar.gz"
+  },
+  "saved": {
+    "id": "appgprj_6b088e014a708191901daa5359dc984d~appgver_83f142e792bc8191856a1c651a6fb780",
+    "project_id": "appgprj_6b088e014a708191901daa5359dc984d",
+    "version_number": 10,
+    "source": {
+      "commit_sha": "8dfd8776035024653a504e0898bf1339bba21175"
+    },
+    "archive_storage": {
+      "archive_format": "tar",
+      "sediment_file_id": "file_000000000d5c8210965d5cab7c35cf62",
+      "content_hash": "sha256:e976f08b1300c5dff6ff5b705d47d32bc28f2e3f4c436639c02f7cb656dfbdfb",
+      "size_bytes": 12441600,
+      "file_count": 97
+    },
+    "screenshot_url": null,
+    "deployment_id": null
+  }
+}

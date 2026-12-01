@@ -1,3 +1,7 @@
+## Aktueller Beschluss · 01.12.2026
+
+Vorliegende Promptfassung ausdrücklich mit „Ja, Prompt freigeben und umsetzen“ freigegeben. Home umgesetzt, vorgeschriebene Prüfungen bestanden; bestehende Testversion 1.0 erfolgreich veröffentlicht (Quelle 8dfd8776035024653a504e0898bf1339bba21175). Nachfolgende ausstehende Freigaben beschreiben den historischen Planungsstand. Prüfbericht: docs/PRUEFBERICHT-INTERFACE-002-2026-12-01.md.
+
 # Interface 002 – Startbildschirm an Stichwerk angleichen
 
 ## Idee

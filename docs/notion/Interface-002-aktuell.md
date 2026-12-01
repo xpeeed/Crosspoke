@@ -1,4 +1,4 @@
-Here is the result of "fetch" for the Page with URL https://app.notion.com/p/429f73ae951f8183ad48ed05aa96f974 as of 2026-12-01T13:50:03.699Z:
+Here is the result of "fetch" for the Page with URL https://app.notion.com/p/429f73ae951f8183ad48ed05aa96f974 as of 2026-12-01T14:15:29.201Z:
 <page url="https://app.notion.com/p/429f73ae951f8183ad48ed05aa96f974" icon="🎨">
 <ancestor-path>
 <parent-data-source url="collection://429f73ae-951f-8197-96c6-000b602c269d" name="Crosspoke – Vision Board"/>
@@ -8,10 +8,22 @@ Here is the result of "fetch" for the Page with URL https://app.notion.com/p/429
 <ancestor-5-page url="https://app.notion.com/p/fb4d8127bc5f4155a3312e2046a26377" title="Work "/>
 </ancestor-path>
 <properties>
-{"Bereich":"Spiel","Freigabe":"Vorschlag","Horizont":"Short-Term","Name":"Interface 002","Quelle":"https://app.notion.com/p/424f73ae951f8142944ff6f38e741eb7","Status":"Zu besprechen","url":"https://app.notion.com/p/429f73ae951f8183ad48ed05aa96f974"}
+{"Bereich":"Spiel","Freigabe":"Bestätigt","Horizont":"Short-Term","Name":"Interface 002","Quelle":"https://app.notion.com/p/424f73ae951f8142944ff6f38e741eb7","Status":"Umgesetzt","url":"https://app.notion.com/p/429f73ae951f8183ad48ed05aa96f974"}
 </properties>
 <iconMetadata>{"type":"emoji","emoji":"🎨"}</iconMetadata>
 <content>
+## Umsetzung, Prüfung und Veröffentlichung · <date start="2026-12-01" />
+
+Freigegebenen Prompt umgesetzt: Home mit Petrol-/Dunkelblau-Verlauf, Georgia-Schriftzug, Goldknopf, plastischer Druckrückmeldung, klaren Hauptaktionen und kompakter Partieinfo. Bestehende Spiel-/Speicherlogik, 186 Fragen und 20 Bilder erhalten. Optionale 10-ms-Vibration ausschließlich bei aktivem Touch; reduzierte Bewegung und API-Fehler berücksichtigt.
+
+Alle drei bestehenden Prüfskripte bestanden (einschließlich 21 Speicherverträgen und 744 Phasenprojektionen). Browser: 390×844, 1280×720, 320×568, 844×390; H1 nach Reload und abgebrochenem Neustart erhalten, Pause erhalten, Regeln und Tastaturfokus geprüft. 200%-Schriftüberlauf behoben und nachgeprüft. Isolierte QA-Fixtures für Bewegung, Speicher- und Vollbildfehler; 11 simulierte Feedbackzweige. Keine reale iPhone-/Safari-/Vibrationsabnahme oder neue Gruppenrunde. Optische Bewertung durch Nutzer noch offen.
+
+[Bestehende Testversion 1.0 öffnen](https://crosspoke-test.do-peter.chatgpt.site) – Sites succeeded. Quelle: 8dfd8776035024653a504e0898bf1339bba21175; Deployment: appgdep\_6b0ed6540eb481919f11558b3bdac2f4. Zugang unverändert. Render nicht aktualisiert. Vollständiger lokaler Bericht: docs/[PRUEFBERICHT-INTERFACE-002-2026-12-01.md](http://PRUEFBERICHT-INTERFACE-002-2026-12-01.md). Nachfolgende Planungsstände bleiben historisch erhalten.
+
+## Ausdrückliche Promptfreigabe · <date start="2026-12-01" />
+
+Nutzer hat die vorliegende Fassung von Interface 002 mit „Ja, Prompt freigeben und umsetzen“ ausdrücklich zur Umsetzung und anschließenden Aktualisierung der bestehenden Testseite freigegeben. Der unten erhaltene Vorschlagstext dokumentiert die freigegebene Fassung; frühere Hinweise auf ausstehende Freigabe sind historisch. Umsetzung begonnen; Prüfung und Veröffentlichung noch offen.
+
 <b><u>Idee</u></b>
 
 Crosspokes Startbildschirm an Farbdesign, Wertigkeit und fühlbare Bedienung von Stichwerk angleichen. Der aktuelle Bildschirm wirkt dem Nutzer zu roh. Crosspoke soll seine Spielidentität und bestehenden Funktionen behalten.
