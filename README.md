@@ -2,7 +2,7 @@
 
 Table Mode **v0.2.6**, Fragenbestand **v0.9** (186 Testfragen, kein Release).
 
-- [Sites-Testversion](https://crosspoke-test.do-peter.chatgpt.site) – bestehender Zugang; v0.2.6 vorbereitet; neuer Live-Erfolg noch nicht bestätigt; 186 Fragen, 20 gezielt ausgewählte Bilder.
+- [Sites-Testversion](https://crosspoke-test.do-peter.chatgpt.site) – bestehender Zugang; v0.2.6 erfolgreich veröffentlicht (succeeded); 186 Fragen, 20 gezielt ausgewählte Bilder.
 - [Notion](https://app.notion.com/p/424f73ae951f8142944ff6f38e741eb7)
 - [GitHub](https://github.com/xpeeed/Crosspoke)
 

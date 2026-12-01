@@ -4,7 +4,7 @@ Auf Nutzerauftrag umgesetzt: IndexedDB speichert jede Aktion vor der Anzeige; Re
 
 21 aktuelle Standalone-Verträge in Node und 26 Fälle mit echter Browser-IndexedDB bestanden, zusätzlich UI-Reload/Tab-Neuöffnung/Pause/Antwort/nächste Hand/Mehrtabdialog/Fehlermodus geprüft. Standardprüfungen bestanden. 186 Fragen und 20 Bilder unverändert. Nur gleiches Gerät/Browserprofil/Ursprung; Löschen von Browserdaten entfernt den Stand. Keine Cloud-Synchronisierung oder neue reale Geräte-/Gruppenabnahme. Prüfbericht: docs/PRUEFBERICHT-WIEDERHERSTELLUNG-2026-12-01.md.
 
-Veröffentlichung v0.2.6 vorbereitet; neuer Live-Erfolg noch nicht bestätigt. Testlink: https://crosspoke-test.do-peter.chatgpt.site . Mac/GitHub/Notion/Sites werden in diesem Update abgeglichen; Render unverändert. Ältere Stände nachfolgend sind Historie.
+v0.2.6 erfolgreich auf Sites veröffentlicht (succeeded). GitHub-Inhalt fe80c3e5d6055e80ba44c7dd593ad0140dded897; Sites-Quelle fbbcbe996f050d4d6b1f5a8632c1a512afa1fc7c; Deployment appgdep_6b0e6bd916688191864360e78cc9a941. Alle 96 statischen Ausgabedateien bytegleich mit dem geprüften Mac-Artefakt. Testlink: https://crosspoke-test.do-peter.chatgpt.site . Mac/GitHub/Notion/Sites in diesem Update abgeglichen; Render unverändert. Ältere Stände nachfolgend sind Historie.
 
 ## Live-Bestätigung und technischer Probelauf · 28.11.2026
 

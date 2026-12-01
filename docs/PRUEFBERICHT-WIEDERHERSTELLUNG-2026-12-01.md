@@ -24,4 +24,4 @@ Browserprüfung bei effektiv 1280×720. Die versuchte Viewport-Umschaltung liefe
 
 ## Abgleich und Veröffentlichung
 
-Notion-Hauptseite und M4.2 aktualisiert, lokale Snapshots werden zurückgelesen. Aktiver Mac-Pfad: `/Users/peterdo/Documents/ChatGPT/Codex-Gamification/Codex Crosspoke`. Bestehende Testadresse: https://crosspoke-test.do-peter.chatgpt.site . Veröffentlichung v0.2.6 vorbereitet; neuer Live-Erfolg noch nicht bestätigt. Bestehende Site-ID und Zugang bleiben erhalten. Render unverändert, GitHub-Commits mit `[skip render]`.
+Notion-Hauptseite und M4.2 aktualisiert, lokale Snapshots werden zurückgelesen. Aktiver Mac-Pfad: `/Users/peterdo/Documents/ChatGPT/Codex-Gamification/Codex Crosspoke`. Bestehende Testadresse: https://crosspoke-test.do-peter.chatgpt.site . v0.2.6 erfolgreich auf Sites veröffentlicht (succeeded). GitHub-Inhalt fe80c3e5d6055e80ba44c7dd593ad0140dded897; Sites-Quelle fbbcbe996f050d4d6b1f5a8632c1a512afa1fc7c; Deployment appgdep_6b0e6bd916688191864360e78cc9a941. Alle 96 statischen Ausgabedateien bytegleich mit dem geprüften Mac-Artefakt. Bestehende Site-ID und Zugang bleiben erhalten. Render unverändert, GitHub-Commits mit `[skip render]`.

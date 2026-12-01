@@ -1,4 +1,4 @@
-Here is the result of "fetch" for the Page with URL https://app.notion.com/p/424f73ae951f816f9da0e84530307823 as of 2026-12-01T06:36:08.225Z:
+Here is the result of "fetch" for the Page with URL https://app.notion.com/p/424f73ae951f816f9da0e84530307823 as of 2026-12-01T06:41:09.757Z:
 <page url="https://app.notion.com/p/424f73ae951f816f9da0e84530307823" icon="⚙️">
 <ancestor-path></ancestor-path>
 <properties>
@@ -14,7 +14,7 @@ Konkurrierende Tabs können keinen neueren Stand überschreiben; Zustandsänderu
 
 Prüfung: 21 aktuelle Standalone-Verträge in Node; dieselben 21 mit echter IndexedDB plus fünf zusätzliche Datenbankfälle (atomarer konkurrierender Schreibzugriff und vier beschädigte Spielstände) bestanden. Browserablauf: Reload in Frage/H1/Antwort, Pause bleibt verborgen, Tab schließen/neu öffnen, nächste Hand bleibt erhalten, parallele Tabs schließen veralteten Dialog, expliziter Sitzungsmodus bei simuliertem Speicherausfall. Desktop 1280×720 geprüft; die versuchte Handy-Viewport-Umschaltung wurde nicht wirksam und zählt nicht als neue Handyabnahme. Reale Safari-/iPhone-/Gruppenprüfung offen.
 
-186 Fragen und 20 Bilder unverändert. Veröffentlichung v0.2.6 vorbereitet; neuer Live-Erfolg noch nicht bestätigt. Bestehende [Testseite](https://crosspoke-test.do-peter.chatgpt.site) und Zugang werden beibehalten; Render unverändert. Prüfbericht lokal: docs/[PRUEFBERICHT-WIEDERHERSTELLUNG-2026-12-01.md](http://PRUEFBERICHT-WIEDERHERSTELLUNG-2026-12-01.md). Die nachfolgenden älteren Stände bleiben Historie.
+186 Fragen und 20 Bilder unverändert. v0.2.6 ist auf Sites erfolgreich veröffentlicht (succeeded). Die 96 statischen Ausgabedateien sind bytegleich mit dem geprüften Mac-Artefakt. GitHub-Inhaltscommit fe80c3e5d6055e80ba44c7dd593ad0140dded897; Sites-Quellcommit fbbcbe996f050d4d6b1f5a8632c1a512afa1fc7c. Deployment appgdep\_6b0e6bd916688191864360e78cc9a941. Bestehende [Testseite](https://crosspoke-test.do-peter.chatgpt.site) und Zugang werden beibehalten; Render unverändert. Prüfbericht lokal: docs/[PRUEFBERICHT-WIEDERHERSTELLUNG-2026-12-01.md](http://PRUEFBERICHT-WIEDERHERSTELLUNG-2026-12-01.md). Die nachfolgenden älteren Stände bleiben Historie.
 
 ## Aktueller Bildstand v0.2.5 · <date start="2026-11-28" />
 
