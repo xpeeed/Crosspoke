@@ -1,3 +1,11 @@
+## Wiederherstellung laufender Partien v0.2.6 · 01.12.2026
+
+Auf Nutzerauftrag umgesetzt: IndexedDB speichert jede Aktion vor der Anzeige; Reload/erneutes Öffnen stellt Frage-Snapshot, Hinweis-/Antwortphase, Pause, Preset, Spielerzahl, Hände, Blinds und Historie/Sperren wieder her. Kein erneutes Ziehen oder Doppelzählen. Versionierte atomare Commits verhindern Überschreiben durch parallele Tabs; veraltete Dialoge schließen. Defekte Stände bleiben erhalten; sichtbare Speicherfehler und ausdrücklich gewählter Sitzungsmodus statt stiller Datenverluste.
+
+21 aktuelle Standalone-Verträge in Node und 26 Fälle mit echter Browser-IndexedDB bestanden, zusätzlich UI-Reload/Tab-Neuöffnung/Pause/Antwort/nächste Hand/Mehrtabdialog/Fehlermodus geprüft. Standardprüfungen bestanden. 186 Fragen und 20 Bilder unverändert. Nur gleiches Gerät/Browserprofil/Ursprung; Löschen von Browserdaten entfernt den Stand. Keine Cloud-Synchronisierung oder neue reale Geräte-/Gruppenabnahme. Prüfbericht: docs/PRUEFBERICHT-WIEDERHERSTELLUNG-2026-12-01.md.
+
+Veröffentlichung v0.2.6 vorbereitet; neuer Live-Erfolg noch nicht bestätigt. Testlink: https://crosspoke-test.do-peter.chatgpt.site . Mac/GitHub/Notion/Sites werden in diesem Update abgeglichen; Render unverändert. Ältere Stände nachfolgend sind Historie.
+
 ## Live-Bestätigung und technischer Probelauf · 28.11.2026
 
 v0.2.5 ist auf Sites succeeded/ready und im Live-Browser als 186 Fragen/20 Bilder bestätigt; eine Hand vollständig bis zur nächsten Frage durchlaufen, aktueller Eiervergleich live vollständig geladen. Zwölf Fragen aus zehn Kategorien bei 390×844 geprüft; fünf vertiefte Phasenfälle bei 1280×720, Bowling zusätzlich vollständig am Handy samt Erklärung/Scrollen. Kein blockierender Fehler in der Stichprobe. Zwei redaktionelle Vorschläge (TEC-0011 H1, SPO-0011 Genauigkeit) noch nicht übernommen; FOD-0012 Beobachtungsfall. Echte Gruppenrunde und reale Geräteabnahme offen, Playtest-Status unverändert pending. Prüfbericht: docs/PRUEFBERICHT-PROBELAUF-2026-11-28.md; Vorlage: docs/GRUPPENRUNDE-TESTVORLAGE.md. Notion: https://app.notion.com/p/426f73ae951f819186fec99b0eca0ba3?pvs=204 . Spielcode/Fragen/Version unverändert, kein neues Deployment. Testlink: https://crosspoke-test.do-peter.chatgpt.site . Render unverändert.

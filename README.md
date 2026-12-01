@@ -1,8 +1,8 @@
 # Crosspoke
 
-Table Mode **v0.2.5**, Fragenbestand **v0.9** (186 Testfragen, kein Release).
+Table Mode **v0.2.6**, Fragenbestand **v0.9** (186 Testfragen, kein Release).
 
-- [Sites-Testversion](https://crosspoke-test.do-peter.chatgpt.site) – bestehender Zugang; v0.2.5 erfolgreich veröffentlicht (succeeded/ready) und im Live-Browser bestätigt; 186 Fragen, 20 gezielt ausgewählte Bilder.
+- [Sites-Testversion](https://crosspoke-test.do-peter.chatgpt.site) – bestehender Zugang; v0.2.6 vorbereitet; neuer Live-Erfolg noch nicht bestätigt; 186 Fragen, 20 gezielt ausgewählte Bilder.
 - [Notion](https://app.notion.com/p/424f73ae951f8142944ff6f38e741eb7)
 - [GitHub](https://github.com/xpeeed/Crosspoke)
 
@@ -18,6 +18,8 @@ Table Mode **v0.2.5**, Fragenbestand **v0.9** (186 Testfragen, kein Release).
 ## Lokal starten
 `python3 -m http.server 4173 --bind 127.0.0.1`, anschließend http://127.0.0.1:4173 öffnen.
 
-Der aktuelle Standalone speichert laufende Partien nur im Arbeitsspeicher. Nach Neuladen ist die Partie weg. Keine zentrale Analytics-Anbindung. Historische Entwicklungspakete besitzen abweichende Funktionen und bleiben getrennt.
+Der aktuelle Standalone speichert laufende Partien atomar in IndexedDB. Nach Neuladen oder erneutem Öffnen geht es bei derselben Frage und Phase weiter. Das gilt im selben Browserprofil und auf derselben Seitenadresse; Browserdatenlöschung entfernt den Stand. Bei Speicherausfall ist ein ausdrücklich wählbarer Sitzungsmodus verfügbar. Keine zentrale Analytics-Anbindung. Historische Entwicklungspakete besitzen abweichende Funktionen und bleiben getrennt.
 
 Vor Änderungen `AGENTS.md` lesen. Sync-Prüfung: `node scripts/check-sync.cjs`.
+
+Zusätzliche Prüfung: `node scripts/check-restoration.cjs`. Echte IndexedDB-Browser-QA: `python3 scripts/create-restoration-browser-qa.py` und erzeugtes temporäres Verzeichnis lokal per HTTP bereitstellen; nicht deployen. [Prüfbericht](docs/PRUEFBERICHT-WIEDERHERSTELLUNG-2026-12-01.md).

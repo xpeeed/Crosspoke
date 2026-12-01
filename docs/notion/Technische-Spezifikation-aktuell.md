@@ -1,4 +1,4 @@
-Here is the result of "fetch" for the Page with URL https://app.notion.com/p/424f73ae951f816f9da0e84530307823 as of 2026-11-28T20:52:12.793Z:
+Here is the result of "fetch" for the Page with URL https://app.notion.com/p/424f73ae951f816f9da0e84530307823 as of 2026-12-01T06:36:08.225Z:
 <page url="https://app.notion.com/p/424f73ae951f816f9da0e84530307823" icon="⚙️">
 <ancestor-path></ancestor-path>
 <properties>
@@ -6,6 +6,16 @@ Here is the result of "fetch" for the Page with URL https://app.notion.com/p/424
 </properties>
 <iconMetadata>{"type":"emoji","emoji":"⚙️"}</iconMetadata>
 <content>
+## Wiederherstellung laufender Partien v0.2.6 · <date start="2026-12-01" />
+
+Auf Nutzerauftrag umgesetzt und lokal geprüft: Die aktuelle Standalone speichert jede bestätigte Spielaktion atomar in IndexedDB. Nach Neuladen oder erneutem Öffnen wird dieselbe Partie mit Frage-Snapshot, aufgedeckten Hinweisen, Phase, Pause, Preset, Spielerzahl, abgeschlossenen Händen, Blinds, Fragenhistorie und Sperren fortgesetzt. Geschlossene Zeit wird beim Wiederherstellen nicht angerechnet; keine neue Frage oder doppelte Handzählung.
+
+Konkurrierende Tabs können keinen neueren Stand überschreiben; Zustandsänderungen werden abgeglichen und veraltete Bestätigungsdialoge geschlossen. Beschädigte/inkompatible Daten werden nicht gelöscht. Bei Speicherfehlern gibt es eine verständliche Meldung und einen ausdrücklich wählbaren Sitzungsmodus ohne dauerhafte Speicherung; bestehende Daten bleiben unberührt. Keine geräteübergreifende Synchronisierung; gleicher Browser, Browserprofil und Seitenadresse erforderlich. Browserdatenlöschung oder privates Browsen können den Stand entfernen. Ein Reload muss die Seite weiterhin laden können; kein Offline-Versprechen.
+
+Prüfung: 21 aktuelle Standalone-Verträge in Node; dieselben 21 mit echter IndexedDB plus fünf zusätzliche Datenbankfälle (atomarer konkurrierender Schreibzugriff und vier beschädigte Spielstände) bestanden. Browserablauf: Reload in Frage/H1/Antwort, Pause bleibt verborgen, Tab schließen/neu öffnen, nächste Hand bleibt erhalten, parallele Tabs schließen veralteten Dialog, expliziter Sitzungsmodus bei simuliertem Speicherausfall. Desktop 1280×720 geprüft; die versuchte Handy-Viewport-Umschaltung wurde nicht wirksam und zählt nicht als neue Handyabnahme. Reale Safari-/iPhone-/Gruppenprüfung offen.
+
+186 Fragen und 20 Bilder unverändert. Veröffentlichung v0.2.6 vorbereitet; neuer Live-Erfolg noch nicht bestätigt. Bestehende [Testseite](https://crosspoke-test.do-peter.chatgpt.site) und Zugang werden beibehalten; Render unverändert. Prüfbericht lokal: docs/[PRUEFBERICHT-WIEDERHERSTELLUNG-2026-12-01.md](http://PRUEFBERICHT-WIEDERHERSTELLUNG-2026-12-01.md). Die nachfolgenden älteren Stände bleiben Historie.
+
 ## Aktueller Bildstand v0.2.5 · <date start="2026-11-28" />
 
 Die Bildauswahl wurde auf konkreten Nutzen reduziert: acht bisherige Motive bleiben, zwölf entfallen, zwölf optionale werden aufgenommen; insgesamt 20 Bilder für 186 Fragen. Straußenei/Hühnerei und Bowlingkugel/Tennisball als qualitative Größenvergleiche, Ozeanien engerer Ausschnitt. Frage-/Hinweis-/Antwortdaten v0.9 unverändert. Gleiche Einbindung ab Frage bis Auflösung, Pause blendet Bild aus, Ladefehler blockiert nicht. Aktuelle Galerie unter /bilder-aktuell/; alte Galerien als Historie markiert. 58 Notion-Bildmetadaten verifiziert und Standard-/Browserprüfungen bestanden. Veröffentlichung v0.2.5 am 28.11.2026 als succeeded/ready und im Live-Browser mit 186 Fragen/20 Bildern bestätigt. Technische Proberunde und redaktionelle Vorschläge separat dokumentiert; echter Gruppen-Playtest weiterhin offen. Render unverändert.

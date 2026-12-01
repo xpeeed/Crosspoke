@@ -1,3 +1,11 @@
+## Wiederherstellung laufender Partien v0.2.6 · 01.12.2026
+
+Auf Nutzerauftrag umgesetzt: IndexedDB speichert jede Aktion vor der Anzeige; Reload/erneutes Öffnen stellt Frage-Snapshot, Hinweis-/Antwortphase, Pause, Preset, Spielerzahl, Hände, Blinds und Historie/Sperren wieder her. Kein erneutes Ziehen oder Doppelzählen. Versionierte atomare Commits verhindern Überschreiben durch parallele Tabs; veraltete Dialoge schließen. Defekte Stände bleiben erhalten; sichtbare Speicherfehler und ausdrücklich gewählter Sitzungsmodus statt stiller Datenverluste.
+
+21 aktuelle Standalone-Verträge in Node und 26 Fälle mit echter Browser-IndexedDB bestanden, zusätzlich UI-Reload/Tab-Neuöffnung/Pause/Antwort/nächste Hand/Mehrtabdialog/Fehlermodus geprüft. Standardprüfungen bestanden. 186 Fragen und 20 Bilder unverändert. Nur gleiches Gerät/Browserprofil/Ursprung; Löschen von Browserdaten entfernt den Stand. Keine Cloud-Synchronisierung oder neue reale Geräte-/Gruppenabnahme. Prüfbericht: docs/PRUEFBERICHT-WIEDERHERSTELLUNG-2026-12-01.md.
+
+Veröffentlichung v0.2.6 vorbereitet; neuer Live-Erfolg noch nicht bestätigt. Testlink: https://crosspoke-test.do-peter.chatgpt.site . Mac/GitHub/Notion/Sites werden in diesem Update abgeglichen; Render unverändert. Ältere Stände nachfolgend sind Historie.
+
 # Crosspoke – Projektanweisungen
 
 Autorisiert am 26.11.2026: vollständige lokale Übernahme, GitHub-/Notion-Abgleich und Sites-Testveröffentlichung.
@@ -17,7 +25,7 @@ Autorisiert am 26.11.2026: vollständige lokale Übernahme, GitHub-/Notion-Abgle
 - Aktuell 186 Testfragen, zehn Kategorien, v0.9; zwei weitere Notion-Einträge zurückgestellt, keine abschließende Release-/Playtestfreigabe. Keine weiteren Fragen ohne Auftrag; Ziel 300 bleibt Release-Aufgabe.
 - Hinweise einzeln und gemeinsam auf Informationsgewinn, Fakten, Kürze und Lösungslecks prüfen. H1 ungewöhnliche grobe Orientierung, H2 zusätzlicher konkreter Nutzen; keine präzise Berechenbarkeit.
 - Bestehende Tests und gezielte Prüfungen je Änderung; historische Tests nicht als Tests der aktuellen Standalone ausgeben. Browser-, Geräte- und Playtestgrenzen ausdrücklich nennen.
-- Standalone v0.2.5 nutzt MemoryStorage, verliert die Partie bei Reload. Core/Web v0.2.0 besitzt eine andere Persistenz-/UI-Architektur und v0.7-Daten. Das Paket unter development/ bleibt historisch und darf nicht als aktueller Release ausgegeben werden.
+- Standalone v0.2.6 speichert die Partie atomar in IndexedDB und stellt sie im selben Browserprofil nach Reload wieder her. Speicherfehler sichtbar behandeln; beschädigte Stände nicht still löschen. Core/Web v0.2.0 besitzt eine andere Persistenz-/UI-Architektur und v0.7-Daten. Das Paket unter development/ bleibt historisch und darf nicht als aktueller Release ausgegeben werden.
 - Analytics-Backend, vollständige Geräteprüfung, Quellen-Endprüfung und spätere Zusammenführung der Entwicklungsstände bleiben offen.
 
 
