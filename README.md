@@ -1,8 +1,8 @@
 # Crosspoke
 
-Table Mode **v0.2.7**, Fragenbestand **v0.9** (186 Testfragen, kein Release).
+Table Mode **Testversion 1.0**, Fragenbestand **v0.9** (186 Testfragen, kein Release).
 
-- [Sites-Testversion](https://crosspoke-test.do-peter.chatgpt.site) – bestehender Zugang; v0.2.7 erfolgreich veröffentlicht (succeeded); 186 Fragen, 20 gezielt ausgewählte Bilder.
+- [Sites-Testversion](https://crosspoke-test.do-peter.chatgpt.site) – bestehender Zugang; Testversion 1.0 erfolgreich veröffentlicht (succeeded); 186 Fragen, 20 gezielt ausgewählte Bilder.
 - [Notion](https://app.notion.com/p/424f73ae951f8142944ff6f38e741eb7)
 - [GitHub](https://github.com/xpeeed/Crosspoke)
 
@@ -23,3 +23,7 @@ Der aktuelle Standalone speichert laufende Partien atomar in IndexedDB. Nach Neu
 Vor Änderungen `AGENTS.md` lesen. Sync-Prüfung: `node scripts/check-sync.cjs`.
 
 Zusätzliche Prüfung: `node scripts/check-restoration.cjs`. Echte IndexedDB-Browser-QA: `python3 scripts/create-restoration-browser-qa.py` und erzeugtes temporäres Verzeichnis lokal per HTTP bereitstellen; nicht deployen. [Prüfbericht](docs/PRUEFBERICHT-WIEDERHERSTELLUNG-2026-12-01.md).
+
+Die sichtbare Bezeichnung bleibt bei normalen Updates **Crosspoke – Testversion 1.0**; derselbe Testlink wird aktualisiert. Technische Sicherungsstände bleiben in GitHub/Sites. Details: [Versionspolitik](docs/VERSIONIERUNG.md).
+
+[Online-Gesamtkonzept](docs/konzept/Online-Gesamtkonzept.md) – hypothetischer Entwurf, noch keine Umsetzung oder Freigabe.

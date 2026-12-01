@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-01",
+  "visible_version": "Testversion 1.0",
+  "url": "https://crosspoke-test.do-peter.chatgpt.site",
+  "source_commit": "d6c7110f973ddcd2660860755783e39ebd6ebf3c",
+  "deployment": {
+    "id": "appgdep_6b0ebd8254448191951d9b50fe560ceb",
+    "project_id": "appgprj_6b088e014a708191901daa5359dc984d",
+    "title": "Crosspoke – Testversion",
+    "version_id": "appgprj_6b088e014a708191901daa5359dc984d~appgver_2aba38668dc48191bb75401b3148a2d6",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://crosspoke-test.do-peter.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "release---826e1be24c048191b5092d1d7cd49654",
+    "failure_message": null,
+    "env_set_revision": 0,
+    "updated_at": "2026-12-01T12:29:11.268597+00:00"
+  },
+  "script_blocks_unchanged": true,
+  "questions": 186,
+  "images": 20,
+  "static_files_identical": 96,
+  "node_restoration_contracts_passed": 21,
+  "concept_page": "https://app.notion.com/p/429f73ae951f81c49bb4f5ad8763a147",
+  "online_implemented": false,
+  "render_updated": false
+}

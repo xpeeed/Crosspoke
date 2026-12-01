@@ -22,4 +22,4 @@ Vorzeitiges Handende: bis auf einen gefoldet, Pot physisch vergeben; keine autom
 ## Neueste UI-Entscheidung
 Während physischer Partie nur SB/BB, keine Hand-/Spieler-/Level-/Timeranzeige. Keine Eliminationsabfrage; Spieler scheiden am Tisch aus. Sonderaktionen im !-Menü neben Regeln und Vollbild: All-in, Fold bis auf einen, Pause/Fortsetzen, Melden, Skip, manuelles Partieende bei feststehendem Sieger und Abbruch. Frage/Hinweise/Antwort kumulativ und möglichst gemeinsam lesbar, Zusatzinfos optional. Diese Entscheidung ersetzt die frühere digitale Eliminationszählung im Standalone-Prototyp.
 
-Die Spielstands-/Historienpersistenz war als Anforderung bestätigt, ist im älteren Core/Web-Paket umgesetzt, aber im aktuellen Standalone nicht dauerhaft über Reload vorhanden. Vollständige Zusammenführung offen.
+Seit 01.12.2026 speichert die aktuelle Standalone den Spielstand atomar in IndexedDB. Nach Reload erscheint die Startauswahl; Spiel fortsetzen stellt dieselbe Frage/Phase/Pause im gleichen Browserprofil wieder her. Browserdatenlöschung entfernt den lokalen Stand. Historisches Core/Web-Paket bleibt separat.

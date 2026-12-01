@@ -1,11 +1,23 @@
-Here is the result of "fetch" for the Page with URL https://app.notion.com/p/424f73ae951f816f9da0e84530307823 as of 2026-12-01T06:47:18.848Z:
+Here is the result of "fetch" for the Page with URL https://app.notion.com/p/424f73ae951f816f9da0e84530307823 as of 2026-12-01T12:36:03.018Z:
 <page url="https://app.notion.com/p/424f73ae951f816f9da0e84530307823" icon="⚙️">
-<ancestor-path></ancestor-path>
+<ancestor-path>
+<parent-page url="https://app.notion.com/p/424f73ae951f8142944ff6f38e741eb7" title="Crosspoke"/>
+<ancestor-2-page url="https://app.notion.com/p/3e5f73ae951f808b91dcdfa9d3932ac0" title="Gamifications"/>
+<ancestor-3-page url="https://app.notion.com/p/fb4d8127bc5f4155a3312e2046a26377" title="Work "/>
+</ancestor-path>
 <properties>
 {"title":"M4.2 – Technische Spezifikation"}
 </properties>
 <iconMetadata>{"type":"emoji","emoji":"⚙️"}</iconMetadata>
 <content>
+## Feste Testversion 1.0 und Online-Konzept · <date start="2026-12-01" />
+
+Beauftragte Umbenennung umgesetzt: Browser-Titel, Testkennzeichnung, Start-Fallback und Fußzeile heißen einheitlich Crosspoke – Testversion 1.0. Dieselbe [Testseite](https://crosspoke-test.do-peter.chatgpt.site) wird künftig aktualisiert; keine neue Spielseite je Änderung. Technische Sicherungsstände bleiben in GitHub/Sites erhalten, lokale Meilenstein-Sicherungen bei Bedarf. Die sichtbare Nummer ändert sich erst bei einem gemeinsam vereinbarten größeren Schritt. Keine Release-/Fragen-Endfreigabe durch den Namen.
+
+Sites erfolgreich veröffentlicht (succeeded). Quelle d6c7110f973ddcd2660860755783e39ebd6ebf3c; Deployment appgdep\_6b0ebd8254448191951d9b50fe560ceb. Alle JavaScript-Blöcke bytegleich zum vorherigen Spielstand, 186 Fragen und 20 Bilder unverändert; vorhandene Sync-/Fragen-/21 Wiederherstellungsverträge und tatsächlicher Label-Browsercheck bestanden. Keine neue Geräte-/Gruppenabnahme.
+
+<mention url="https://app.notion.com/p/429f73ae951f81c49bb4f5ad8763a147">Online-Modus – Hypothetisches Gesamtkonzept</mention>: 20 Abschnitte zu privater Lobby, verbindlichen verdeckten Schätzungen, vier Setzrunden, Zugsteuerung, All-in/Side Pots, automatischer Abrechnung, Wiederverbindung, Schutz privater Daten, Architektur und späterem Prüfplan. Neue Online-Hausregeln und Technik klar als Vorschläge gekennzeichnet. Online-Umsetzung ausdrücklich nicht beauftragt: keine Online-Schaltfläche, kein Server und keine neue Ressource angelegt. Stichwerk und Render unverändert.
+
 ## Startbildschirm v0.2.7 · <date start="2026-12-01" />
 
 Auf Nutzerwunsch leicht an Stichwerk orientiert: Crosspoke öffnet auch mit gespeicherter Partie zuerst den Startbildschirm. Zwei feste Optionen: Neues Spiel und Spiel fortsetzen. Fortsetzen ist ohne laufende Partie deaktiviert. Mit vorhandener Partie fragt Neues Spiel vor deren Abbruch nach; Abbrechen erhält den bisherigen Stand. Fortsetzen zeigt dieselbe Frage und Hinweisphase; eine Pause bleibt erhalten. Spielregeln weiter erreichbar. Crosspoke-Gestaltung beibehalten, Stichwerk unverändert.

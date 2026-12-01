@@ -1,3 +1,11 @@
+## Feste Testversion 1.0 und Online-Konzept · 01.12.2026
+
+Sichtbare Bezeichnung einheitlich „Crosspoke – Testversion 1.0“ (Titel, Kennzeichnung, Fallback, Fußzeile). Bestehende Adresse weiterverwenden und künftig aktualisieren; technische Sicherungsstände bleiben in GitHub/Sites. Sichtbare Nummer nur bei bewusst vereinbartem größerem Schritt ändern. Keine zusätzliche Spielseite pro Update. Fragen-/Releasefreigabe bleibt unverändert offen.
+
+Sites erfolgreich veröffentlicht (succeeded): https://crosspoke-test.do-peter.chatgpt.site . Quelle d6c7110f973ddcd2660860755783e39ebd6ebf3c; Deployment appgdep_6b0ebd8254448191951d9b50fe560ceb. JavaScript-Blöcke bytegleich zum vorherigen Spielstand, 186 Fragen und 20 Bilder unverändert; vorhandene Sync-/Fragen-/21 Wiederherstellungsverträge und tatsächlicher Label-Browsercheck bestanden. Keine neue reale Geräte-/Gruppenabnahme.
+
+Hypothetisches Gesamtkonzept: docs/konzept/Online-Gesamtkonzept.md und https://app.notion.com/p/429f73ae951f81c49bb4f5ad8763a147 . 20 Abschnitte: private Räume, verbindliche geheime Schätzungen, vier Setzrunden, digitale Zugsteuerung/Chips, All-in/Side Pots, Abrechnung, Wiederverbindung, Schutz privater Daten, Architektur und geplanter Prüfplan. Neue Online-Regeln/Technik ausdrücklich Vorschläge; keine Umsetzungsfreigabe, kein Online-Code/Server/Menüeintrag/neue Infrastruktur. Table Mode, Stichwerk und Render bleiben erhalten. Versionspolitik: docs/VERSIONIERUNG.md. Ältere Versionsbezeichnungen nachfolgend sind Historie.
+
 ## Startbildschirm v0.2.7 · 01.12.2026
 
 Auf Nutzerwunsch leicht an Stichwerk orientiert: immer zuerst Startauswahl mit „Neues Spiel“ und „Spiel fortsetzen“. Ohne laufende Partie Fortsetzen deaktiviert; Neustart bei vorhandener Partie erst nach Rückfrage. Fortsetzen erhält Frage/Phase/Pause. Crosspoke-Gestaltung und Stichwerk unverändert. Keine Engine-/Regel-/Fragenänderung; 186 Fragen, 20 Bilder.
@@ -33,7 +41,7 @@ Autorisiert am 26.11.2026: vollständige lokale Übernahme, GitHub-/Notion-Abgle
 - Aktuell 186 Testfragen, zehn Kategorien, v0.9; zwei weitere Notion-Einträge zurückgestellt, keine abschließende Release-/Playtestfreigabe. Keine weiteren Fragen ohne Auftrag; Ziel 300 bleibt Release-Aufgabe.
 - Hinweise einzeln und gemeinsam auf Informationsgewinn, Fakten, Kürze und Lösungslecks prüfen. H1 ungewöhnliche grobe Orientierung, H2 zusätzlicher konkreter Nutzen; keine präzise Berechenbarkeit.
 - Bestehende Tests und gezielte Prüfungen je Änderung; historische Tests nicht als Tests der aktuellen Standalone ausgeben. Browser-, Geräte- und Playtestgrenzen ausdrücklich nennen.
-- Standalone v0.2.6 speichert die Partie atomar in IndexedDB und stellt sie im selben Browserprofil nach Reload wieder her. Speicherfehler sichtbar behandeln; beschädigte Stände nicht still löschen. Core/Web v0.2.0 besitzt eine andere Persistenz-/UI-Architektur und v0.7-Daten. Das Paket unter development/ bleibt historisch und darf nicht als aktueller Release ausgegeben werden.
+- Die aktuelle Testversion 1.0 speichert die Partie atomar in IndexedDB und stellt sie im selben Browserprofil nach Reload wieder her. Speicherfehler sichtbar behandeln; beschädigte Stände nicht still löschen. Core/Web v0.2.0 besitzt eine andere Persistenz-/UI-Architektur und v0.7-Daten. Das Paket unter development/ bleibt historisch und darf nicht als aktueller Release ausgegeben werden.
 - Analytics-Backend, vollständige Geräteprüfung, Quellen-Endprüfung und spätere Zusammenführung der Entwicklungsstände bleiben offen.
 
 
