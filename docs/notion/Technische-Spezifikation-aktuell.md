@@ -1,4 +1,4 @@
-Here is the result of "fetch" for the Page with URL https://app.notion.com/p/424f73ae951f816f9da0e84530307823 as of 2026-12-01T14:16:37.091Z:
+Here is the result of "fetch" for the Page with URL https://app.notion.com/p/424f73ae951f816f9da0e84530307823 as of 2026-12-01T15:16:22.011Z:
 <page url="https://app.notion.com/p/424f73ae951f816f9da0e84530307823" icon="⚙️">
 <ancestor-path>
 <parent-page url="https://app.notion.com/p/424f73ae951f8142944ff6f38e741eb7" title="Crosspoke"/>
@@ -10,6 +10,18 @@ Here is the result of "fetch" for the Page with URL https://app.notion.com/p/424
 </properties>
 <iconMetadata>{"type":"emoji","emoji":"⚙️"}</iconMetadata>
 <content>
+## Live-Mehrclientprüfung abgeschlossen · <date start="2026-12-01" />
+
+Nach ausdrücklicher Nutzerzustimmung wurde die normale ChatGPT-Anmeldung im zweiten Browser bestätigt. Zwei unabhängige Browser auf der veröffentlichten Site: Einladung, private Schätzungen 2737/0 zur Golden Gate Bridge, Pause, Reload mit erhaltenem Sitz/Zustand, gemeinsame Fortsetzung, All-in 975/950 und einmalige Auszahlung 2.000 Chips an Test Anna bis Turniersieg erfolgreich. Veraltete gleichzeitige Fortsetzen-Aktion wurde korrekt abgewiesen, nach Laden des aktuellen Stands angenommen. Kein Bypass-Token verwendet. Der zuvor offene zweite Live-Anmeldeschritt ist damit erledigt.
+
+Offen bleiben menschliche Gruppen-/reale Geräteprüfung, breitere Last-/Kostenabnahme und ein unabhängig garantierter Löschzeitplan. Sieben Tage Zugangsfrist und Bereinigung bei API-Zugriff sind implementiert; kein bestätigter Cron-Auslöser. Dies ist ein veröffentlichter Teststand, keine endgültige Betriebs-/Releasefreigabe.
+
+## Gameplay 001 – veröffentlichter Online-Teststand · <date start="2026-12-01" />
+
+Fassung 1 auf Nutzerantwort „leg los“ freigegeben und implementiert. Worker/D1-Raumdienst sowie digitale private Partien auf bestehender Testversion 1.0 veröffentlicht. 21 Online-Tests und drei Offline-Prüfskripte bestanden; zwei getrennte Browser lokal bis Turniersieg, live erster Raum/Sitz/Reload bestätigt. Restabnahmen und Betriebsgrenzen offen: zweite Live-Anmeldung bedarf ausdrücklicher Nutzerzustimmung, reale Geräte-/Gruppenprüfung und unabhängig garantierter Löschzeitplan fehlen. Sieben Tage Zugangsfrist; physische Bereinigung bei API-Zugriffen. Sites-Zugang erhalten; keine Bypass-Tokens verwendet und Render unverändert. Nachfolgende reine Konzeptstände sind Historie, neuere verbindliche Fassung steht in Gameplay 001.
+
+<mention url="https://app.notion.com/p/429f73ae951f814e898dc202ddf13b11">Gameplay 001</mention><br /><mention url="https://app.notion.com/p/429f73ae951f81fbbeafd67c7405149d">Gameplay 001 – Online-Teststand</mention>
+
 ## Interface 002 – freigegeben und veröffentlicht · <date start="2026-12-01" />
 
 Nutzerfreigabe zur vorliegenden Promptfassung ausdrücklich erteilt („Ja, Prompt freigeben und umsetzen“). Startbildschirm umgesetzt, begrenzte UI-/Speicherregressionen geprüft, bestehende Testversion 1.0 aktualisiert. Keine Änderung an Fragen, Spielregeln oder Speicherschema. Keine reale Gerätehaptikabnahme. Nachfolgende ausstehende Freigaben zur Erstplanung sind historisch.

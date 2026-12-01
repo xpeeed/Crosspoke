@@ -1,3 +1,5 @@
+Aktueller Beschluss: Fassung 1 durch Nutzerantwort „leg los“ freigegeben. Online-Teststand veröffentlicht; Restabnahmen und Betriebsgrenzen im Gameplay-001-Prüfbericht. Nachfolgender Prompttext bleibt als freigegebene Fassung erhalten.
+
 # Umsetzungsprompt – Crosspoke Gameplay 001
 Stand: 01.12.2026 · Fassung 1 · Zur ausdrücklichen Nutzerfreigabe. Noch nicht ausführen.
 

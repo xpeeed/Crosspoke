@@ -3,3 +3,7 @@ node_modules/
 site/.git/
 site/.sites-checkout/
 site/.sites-runtime/
+
+# Reproducible online Worker output; no room data in source.
+online/artifact/
+online/*.sqlite*

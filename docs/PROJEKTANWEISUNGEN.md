@@ -1,3 +1,9 @@
+## Live-Mehrclientprüfung abgeschlossen · 01.12.2026
+
+Nach ausdrücklicher Nutzerzustimmung normale ChatGPT-Anmeldung im zweiten Browser bestätigt. Zwei unabhängige Browser auf veröffentlichter Site: Einladung, private Schätzungen 2737/0 zur Golden Gate Bridge, Pause, Reload, gemeinsame Fortsetzung, All-in und einmaliger Hauptpot 2.000 Chips an Test Anna bis Turniersieg bestanden. Stale-Fortsetzen korrekt abgewiesen, nach Laden des aktuellen Stands angenommen. Kein Bypass-Token verwendet. Der zuvor offene zweite Live-Anmeldeschritt ist erledigt. Screenshotbelege im outputs-Ordner. Noch offen: reale Geräte-/Gruppen- und größere Last-/Kostenabnahme sowie unabhängig garantierter Löschzeitplan. Sieben Tage Zugangsfrist und Bereinigung bei API-Zugriffen implementiert; kein bestätigter Cron-Auslöser.
+
+Gameplay 001 Fassung 1 auf Nutzerantwort „leg los“ freigegeben. Online-Teststand implementiert und veröffentlicht, Details im aktuellen Prüfbericht. Frühere reine Konzeptstände bleiben historisch erhalten.
+
 ## Verbindlicher Prüf-, Prompt- und Freigabeprozess · 01.12.2026
 
 Auf ausdrückliche Nutzeranweisung gilt für Crosspoke nun ebenso der Ablauf: erst prüfen, dann konkreten vollständigen Umsetzungsprompt erstellen, danach ausdrückliche Nutzerfreigabe, erst anschließend Spielcode ändern und nach bestandenen Prüfungen veröffentlichen.

@@ -1,4 +1,4 @@
-Here is the result of "fetch" for the Page with URL https://app.notion.com/p/424f73ae951f8142944ff6f38e741eb7 as of 2026-12-01T13:52:57.700Z:
+Here is the result of "fetch" for the Page with URL https://app.notion.com/p/424f73ae951f8142944ff6f38e741eb7 as of 2026-12-01T15:16:29.262Z:
 <page url="https://app.notion.com/p/424f73ae951f8142944ff6f38e741eb7" icon="♠️">
 <ancestor-path>
 <parent-page url="https://app.notion.com/p/3e5f73ae951f808b91dcdfa9d3932ac0" title="Gamifications"/>
@@ -12,7 +12,7 @@ Here is the result of "fetch" for the Page with URL https://app.notion.com/p/424
 <callout icon="♠️" color="blue_bg">
 Crosspoke – Testversion 1.0 · [Aktuelle Testseite öffnen](https://crosspoke-test.do-peter.chatgpt.site)
 
-Table Mode ist spielbar: 186 Testfragen, 20 gezielt ausgewählte Bilder, Startauswahl und lokale Wiederherstellung. Der Online-Modus ist ausschließlich als Konzept vorgemerkt und wird derzeit nicht umgesetzt.
+Offline/Table Mode und ein neuer Online-Teststand sind spielbar: 186 Fragen und 20 Bilder. Online mit privater Lobby, geheimen Schätzungen und zugweisen Pokeraktionen. Gameplay 001: lokal und auf der veröffentlichten Site mit zwei unabhängigen Browserprofilen bis Turniersieg geprüft, einschließlich Pause, Reload und All-in. Reale Geräte-/Gruppenabnahme und garantierter unabhängiger Löschzeitplan bleiben offen. Bestehende Sites-Zugangsrechte gelten weiter.
 </callout>
 
 ## Vision Board
@@ -25,11 +25,7 @@ Bestehende Bausteine und künftige Ziele nach Short-, Mid- und Long-Term. Der Ho
 
 ## Change Log
 
-Was tatsächlich geändert, geprüft oder dokumentiert wurde. „Erledigt“ bedeutet nicht automatisch „veröffentlicht“; ein fertiggestelltes Online-Konzept bedeutet keine fertige Online-Version.
-
-Bisherige Abschlüsse sind in <mention url="https://app.notion.com/p/429f73ae951f81f1a431e62d507c9f6b">Update 001</mention> gebündelt. Die Originalbelege bleiben darin erreichbar. Aktuelle Designaufgabe: <mention url="https://app.notion.com/p/429f73ae951f8183ad48ed05aa96f974">Interface 002</mention>, noch nicht zur Umsetzung freigegeben.
-
-1. Online-Konzept für später behalten. Neue Spielregeln, Infrastruktur oder Online-Implementierung erst auf weiteren Auftrag.
+<p />
 
 <database url="https://app.notion.com/p/429f73ae951f81fe9079c09f5e067681" data-source-url="collection://429f73ae-951f-8143-8026-000b31ef4bcd" inline="true"></database>
 

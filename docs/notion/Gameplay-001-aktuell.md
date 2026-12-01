@@ -1,4 +1,4 @@
-Here is the result of "fetch" for the Page with URL https://app.notion.com/p/429f73ae951f814e898dc202ddf13b11 as of 2026-12-01T14:32:02.065Z:
+Here is the result of "fetch" for the Page with URL https://app.notion.com/p/429f73ae951f814e898dc202ddf13b11 as of 2026-12-01T15:16:12.179Z:
 <page url="https://app.notion.com/p/429f73ae951f814e898dc202ddf13b11" icon="🎲">
 <ancestor-path>
 <parent-data-source url="collection://429f73ae-951f-8197-96c6-000b602c269d" name="Crosspoke – Vision Board"/>
@@ -8,10 +8,32 @@ Here is the result of "fetch" for the Page with URL https://app.notion.com/p/429
 <ancestor-5-page url="https://app.notion.com/p/fb4d8127bc5f4155a3312e2046a26377" title="Work "/>
 </ancestor-path>
 <properties>
-{"Bereich":"Online","Freigabe":"Vorschlag","Horizont":"Mid-Term","Name":"Gameplay 001","Quelle":"https://app.notion.com/p/429f73ae951f81c49bb4f5ad8763a147","Status":"Zu besprechen","url":"https://app.notion.com/p/429f73ae951f814e898dc202ddf13b11"}
+{"Bereich":"Online","Freigabe":"Bestätigt","Horizont":"Mid-Term","Name":"Gameplay 001","Quelle":"https://app.notion.com/p/429f73ae951f81c49bb4f5ad8763a147","Status":"Teilweise umgesetzt","url":"https://app.notion.com/p/429f73ae951f814e898dc202ddf13b11"}
 </properties>
 <iconMetadata>{"type":"emoji","emoji":"🎲"}</iconMetadata>
 <content>
+## Live-Mehrclientprüfung abgeschlossen · <date start="2026-12-01" />
+
+Nach ausdrücklicher Nutzerzustimmung wurde die normale ChatGPT-Anmeldung im zweiten Browser bestätigt. Zwei unabhängige Browser auf der veröffentlichten Site: Einladung, private Schätzungen 2737/0 zur Golden Gate Bridge, Pause, Reload mit erhaltenem Sitz/Zustand, gemeinsame Fortsetzung, All-in 975/950 und einmalige Auszahlung 2.000 Chips an Test Anna bis Turniersieg erfolgreich. Veraltete gleichzeitige Fortsetzen-Aktion wurde korrekt abgewiesen, nach Laden des aktuellen Stands angenommen. Kein Bypass-Token verwendet. Der zuvor offene zweite Live-Anmeldeschritt ist damit erledigt.
+
+Offen bleiben menschliche Gruppen-/reale Geräteprüfung, breitere Last-/Kostenabnahme und ein unabhängig garantierter Löschzeitplan. Sieben Tage Zugangsfrist und Bereinigung bei API-Zugriff sind implementiert; kein bestätigter Cron-Auslöser. Dies ist ein veröffentlichter Teststand, keine endgültige Betriebs-/Releasefreigabe.
+
+## Online-Teststand veröffentlicht – Restabnahmen offen · <date start="2026-12-01" />
+
+Freigegebene Fassung 1 implementiert: private Räume, verbindliche private Schätzungen, digitale Chips/Pots, zugweise Check/Call/Fold/Raise-Aktionen, Einsatzregler mit All-in-Bestätigung, Pause, Rückkehr und Ergebnis. Startauswahl trennt Offline/Online; Fortsetzen nur bei tatsächlich fortsetzbarer Partie. 186 Fragen und 20 Bilder erhalten. Bestehende Sites-Zugangsrechte nicht verändert.
+
+21 Online-Tests bestanden, einschließlich 200 generierter vollständiger Partien, 2-/3-/8-Spielerturnieren, echter SQLite-Persistenz, CAS/Replay, letztem Lobbyplatz, privaten API-Projektionen aller vier Runden, exakten Dezimaldifferenzen und Rundungsformat. Bestehende drei Offline-Prüfskripte bestanden (21 Speicherverträge, 744 Phasenprojektionen). Zwei unabhängige Browser lokal von Einladung bis Turniersieg geprüft. Kleine Ansichten und 200%-Schrift geprüft. Keine echte iPhone-/Safari-/physische Haptik- oder Gruppenabnahme.
+
+[Online-Testversion öffnen](https://crosspoke-test.do-peter.chatgpt.site) – Sites succeeded. Quelle b2b227d3be1bf77c1326b41394eacd59cd8a873e; Deployment appgdep\_6b0ee29b25dc8191b16b1bb874f2e04d. Worker und vier D1-Tabellen bestätigt; live Raum erstellen, Bereitschaft, Polling und Reload erfolgreich. Konflikt mit Sites-Anmeldung durch Übertragung der Spiel-Sitzkennung ausschließlich im HTTPS-JSON-Inhalt behoben. Keine Bypass-Tokens erzeugt/verwendet; Render unverändert.
+
+Offen: zusätzlicher zweiter Live-Browser wartet auf Nutzerzustimmung zur normalen ChatGPT-Anmeldung mit Name/E-Mail; automatische Sicherheitsprüfung verlangt diese Bestätigung. Echte Geräte-/Gruppen- und größere Last-/Kostenabnahme fehlen. Räume sind nach sieben Tagen ohne Aktion nicht zugänglich, physische Bereinigung erfolgt bei API-Zugriff; unabhängiger Cron-Auslöser nicht bestätigt. Daher keine harte physische Löschung während völlig ausbleibender Nutzung zusagen. Diese Betriebsgrenze bleibt für endgültige Freigabe offen.
+
+Vollständiger Prüfbericht lokal: docs/[PRUEFBERICHT-GAMEPLAY-001-2026-12-01.md](http://PRUEFBERICHT-GAMEPLAY-001-2026-12-01.md). Betrieb und Rückkehrweg: online/[README.md](http://README.md). Status teilweise umgesetzt bildet die offenen Restabnahmen/Betriebsanforderungen ab; keine vollständige Produktionsfreigabe. Frühere Entwürfe unten sind Historie.
+
+## Fassung 1 ausdrücklich freigegeben · <date start="2026-12-01" />
+
+Nutzer hat auf die Frage zur Freigabe des vollständigen Umsetzungsprompts Fassung 1 mit „leg los“ zugestimmt. Umsetzung beauftragt. Technische Prüfung und Implementierung begonnen; Prüfungen und Veröffentlichung noch offen. Frühere ausstehende Freigaben sind historisch.
+
 ## Umsetzung angefordert – konkrete Fassung zur Freigabe · <date start="2026-12-01" />
 
 Nutzer möchte mit der Umsetzung beginnen. Gemäß vereinbartem Prozess ist nach Bestandsprüfung jetzt der vollständige Umsetzungsprompt Fassung 1 ausgearbeitet. Frühere Aussagen „nur Idee“ sind Planungsstand; diese konkrete Fassung bedarf noch ausdrücklicher Freigabe. Keine Code- oder Infrastrukturänderung erfolgt. Besonders zu beachten: erste Online-Fassung ohne Zugtimer, konkrete Button-Hausregel, geschützte Sitzrückkehr und Prüfung der Sites-Worker-/D1-Unterstützung vor Infrastrukturänderung.

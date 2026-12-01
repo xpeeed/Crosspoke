@@ -1,0 +1,70 @@
+{
+  "date": "2026-12-01",
+  "prompt": "Gameplay 001 Fassung 1",
+  "approval": "Nutzerantwort leg los",
+  "initialDeployment": {
+    "id": "appgdep_6b0ee15b055081918fadea8e7aafa06c",
+    "project_id": "appgprj_6b088e014a708191901daa5359dc984d",
+    "title": "Crosspoke – Testversion",
+    "version_id": "appgprj_6b088e014a708191901daa5359dc984d~appgver_df96a4b9d9b48191b366032df99305ad",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://crosspoke-test.do-peter.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "release---826e1be24c048191b5092d1d7cd49654",
+    "failure_message": null,
+    "env_set_revision": 0,
+    "updated_at": "2026-12-01T15:02:04.521507+00:00"
+  },
+  "deployment": {
+    "id": "appgdep_6b0ee29b25dc8191b16b1bb874f2e04d",
+    "project_id": "appgprj_6b088e014a708191901daa5359dc984d",
+    "title": "Crosspoke – Testversion",
+    "version_id": "appgprj_6b088e014a708191901daa5359dc984d~appgver_6d006604eb148191a6359b2e4edccf0b",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://crosspoke-test.do-peter.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "release---826e1be24c048191b5092d1d7cd49654",
+    "failure_message": null,
+    "env_set_revision": 0,
+    "updated_at": "2026-12-01T15:07:20.694704+00:00"
+  },
+  "source": {
+    "project_id": "appgprj_6b088e014a708191901daa5359dc984d",
+    "checkout_path": "/private/tmp/crosspoke-gameplay001-source/.sites-checkout",
+    "commit_sha": "b2b227d3be1bf77c1326b41394eacd59cd8a873e",
+    "archive": "/tmp/crosspoke-gameplay001-source/gameplay001-final.tar.gz"
+  },
+  "saved": {
+    "id": "appgprj_6b088e014a708191901daa5359dc984d~appgver_6d006604eb148191a6359b2e4edccf0b",
+    "project_id": "appgprj_6b088e014a708191901daa5359dc984d",
+    "version_number": 12,
+    "source": {
+      "commit_sha": "b2b227d3be1bf77c1326b41394eacd59cd8a873e"
+    },
+    "archive_storage": {
+      "archive_format": "tar",
+      "sediment_file_id": "file_000000007f1482108eb088efea6f1f5a",
+      "content_hash": "sha256:7cfd6dde96b0fb0a5ef8e2e4af9b9ac198666232b7b6062538df8ddec05658a1",
+      "size_bytes": 23388160,
+      "file_count": 101
+    },
+    "screenshot_url": null,
+    "deployment_id": null
+  },
+  "tests": {
+    "onlineCases": 21,
+    "generatedCompleteGames": 200,
+    "offlinePersistenceContracts": 21,
+    "phaseProjections": 744,
+    "localIndependentBrowsers": "IAB + Chrome; vollständige Zweipersonenpartie bis Sieg",
+    "liveVerified": "D1-Migration, Raum erstellen, Bereitschaft, Polling und Reload",
+    "liveSecondBrowser": "Nutzer hat normale Anmeldung ausdrücklich erlaubt; zwei Browser live bis Turniersieg, Pause/Reload/Fortsetzung und All-in geprüft",
+    "realDevices": false
+  },
+  "retention": "Sieben Tage Zugangsfrist; physische Bereinigung bei API-Zugriff, unabhängiger Cron nicht bestätigt",
+  "renderUpdated": false
+}
