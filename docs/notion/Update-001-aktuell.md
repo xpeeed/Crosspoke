@@ -1,4 +1,4 @@
-Here is the result of "fetch" for the Page with URL https://app.notion.com/p/429f73ae951f81f1a431e62d507c9f6b as of 2026-12-01T13:50:41.974Z:
+Here is the result of "fetch" for the Page with URL https://app.notion.com/p/429f73ae951f81f1a431e62d507c9f6b as of 2026-12-01T14:03:53.978Z:
 <page url="https://app.notion.com/p/429f73ae951f81f1a431e62d507c9f6b" icon="📦">
 <ancestor-path>
 <parent-data-source url="collection://429f73ae-951f-8143-8026-000b31ef4bcd" name="Crosspoke – Change Log"/>
@@ -12,261 +12,65 @@ Here is the result of "fetch" for the Page with URL https://app.notion.com/p/429
 </properties>
 <iconMetadata>{"type":"emoji","emoji":"📦"}</iconMetadata>
 <content>
-## Ergebnis
+<page url="https://app.notion.com/p/429f73ae951f80cbad3df536e2a7bbd3">
+Launch
+</page>
 
-Gesammelter bisheriger Projektstand vom 26.11. bis 01.12.2026. Diese Karte bündelt die bisherigen 13 Abschlussnachweise; deren Originalseiten und Eigenschaften bleiben erhalten.
+<p />
 
-### Spielbare Testversion
+<p />
 
-[Crosspoke – Testversion 1.0 öffnen](https://crosspoke-test.do-peter.chatgpt.site)
+<page url="https://app.notion.com/p/429f73ae951f81b5a82ad65a47c495b7">
+Interface 002 – Prüfung und Prompt zur Freigabe vorbereitet
+</page>
 
-186 spielbare Fragen aus 188 Notion-Einträgen, 20 ausgewählte Fragebilder, Einheiten/Genauigkeit, Neues Spiel / Spiel fortsetzen und lokale Wiederherstellung laufender Partien. Eine feste Testadresse; technische Sicherungsstände bleiben intern.
+<page url="https://app.notion.com/p/429f73ae951f814d8a20e3acdb883907">
+Notion-Bestand gesichert und Projektübersicht neu geordnet
+</page>
 
-### Abgeschlossene Dokumentationsarbeit
+<page url="https://app.notion.com/p/429f73ae951f815eb7e9d241f9d306f6">
+Technischen Probelauf und Gruppen-Testvorlage dokumentiert
+</page>
 
-Projektübernahme auf den Mac, alltagsnahe Fragenqualität und Bildregeln, Bildvorschauen, technischer Probelauf und Gruppen-Testvorlage, Versionspolitik, Bestandsarchiv und Notion-Neuordnung. Das Online-Gesamtkonzept ist fertig dokumentiert, aber nicht implementiert.
+<page url="https://app.notion.com/p/429f73ae951f81639e00fa25953bf222">
+Versionspolitik und technische Historie festgehalten
+</page>
 
-### Aktuell offen
+<page url="https://app.notion.com/p/429f73ae951f8177a791f8662471bd55">
+Fragenqualität auf alltagsnahen Einstieg ausgerichtet
+</page>
 
-<mention url="https://app.notion.com/p/429f73ae951f8183ad48ed05aa96f974">Interface 002</mention>: Bestandsprüfung und Umsetzungsprompt fertig; Designfreigabe, Umsetzung und Veröffentlichung stehen aus. Die bisherige Kennzeichnung Interface 001 dieser aktuellen Aufgabe wurde auf Nutzerwunsch zu Interface 002 korrigiert.
+<page url="https://app.notion.com/p/429f73ae951f8188a267f8684d630794">
+Startbildschirm mit Neues Spiel und Spiel fortsetzen
+</page>
 
-Echte Gruppenrunde, unabhängige Quellen-Endprüfung und reale Geräteabnahme bleiben offen. Frühere technische Prüfungen sind historische Nachweise; heute wurden keine neuen Spieltests durchgeführt und kein Spielupdate veröffentlicht.
+<page url="https://app.notion.com/p/429f73ae951f818ab60ae03b517f2595">
+Hypothetisches Online-Gesamtkonzept erstellt
+</page>
 
-## Einzelbelege mit ursprünglichem Stand
+<page url="https://app.notion.com/p/429f73ae951f81aa99fdd6636fe461ac">
+Bildvorschauen und optionale Motive geprüft
+</page>
 
-### Interface 002 – Prüfung und Prompt zur Freigabe vorbereitet
+<page url="https://app.notion.com/p/429f73ae951f81b09ba7e9526c018660">
+Wiederherstellung laufender Partien eingebaut
+</page>
 
-Datum: 2026-12-01 · Status: Erledigt · Typ: Dokumentation · Veröffentlichung: Nicht erforderlich
+<page url="https://app.notion.com/p/429f73ae951f81bbbe60ff464ab1b605">
+Feste Bezeichnung Crosspoke – Testversion 1.0
+</page>
 
-<mention url="https://app.notion.com/p/429f73ae951f81b5a82ad65a47c495b7">Interface 002 – Prüfung und Prompt zur Freigabe vorbereitet</mention>
+<page url="https://app.notion.com/p/429f73ae951f81c38e9fe0d57e430a63">
+Projektbestand auf Mac übernommen
+</page>
 
-## Ergebnis
+<page url="https://app.notion.com/p/429f73ae951f81d7a241ee6df9a5ceba">
+Aktuelle Auswahl von 20 Fragebildern veröffentlicht
+</page>
 
-Crosspoke- und Stichwerk-Projektanweisungen geprüft. Allgemeine Crosspoke-Regel Prüfung → konkreter Prompt → ausdrückliche Nutzerfreigabe → Umsetzung auf Nutzerauftrag explizit ergänzt. Interface 002 im Short-Term-Vision-Board angelegt; Aufbau Idee und aufklappbare Definition/Prompt wie bei Stichwerk.
-
-Stichwerk und Crosspoke ausschließlich lesend im Live-Browser bei tatsächlich 1280×720 verglichen sowie lokale Menüfarben/-effekte geprüft. Danach konkreten vollständigen Umsetzungsprompt hinterlegt. Erledigt bezeichnet nur diese Planungs-/Dokumentationsarbeit. Das Startbildschirm-Redesign ist NICHT umgesetzt oder veröffentlicht; Freigabe steht aus.
-
-Keine Spielcode-, Fragen-, Speicher- oder Sites-Änderung. Keine neue visuelle/physische Haptik als abgenommen behauptet. Online bleibt zurückgestellt.
-
-<mention url="https://app.notion.com/p/429f73ae951f8183ad48ed05aa96f974">Interface 002</mention>
-
-### Notion-Bestand gesichert und Projektübersicht neu geordnet
-
-Datum: 2026-12-01 · Status: Erledigt · Typ: Dokumentation · Veröffentlichung: Nicht erforderlich
-
-<mention url="https://app.notion.com/p/429f73ae951f814d8a20e3acdb883907">Notion-Bestand gesichert und Projektübersicht neu geordnet</mention>
-
-## Änderung und Ergebnis
-
-Gesamten bisherigen Hauptseitentext vor Neuordnung als datierte Unterseite gesichert: alle 37 Abschnitte und die Original-Unterseitenverweise erhalten. Vision Board und Change Log nach Stichwerk-Vorbild angelegt. Originale Fragendatenbank, technische Spezifikation, Proberunde und Online-Konzept bleiben bestehen. Diese Dokumentationsarbeit ändert weder Spiel noch Site oder Fragenbestand.
-
-## Einordnung
-
-Aus bestehenden Nachweisen am <date start="2026-12-01" /> erfasst. Erledigung und Veröffentlichung sind getrennte Angaben. Keine neue Umsetzung aus diesem Protokolleintrag ableiten.
-
-<mention url="https://app.notion.com/p/429f73ae951f8108b539d16df82aca94">Projektbestand konsistent und nachvollziehbar pflegen</mention>
-
-<mention url="https://app.notion.com/p/429f73ae951f811084abda324edf1008">Crosspoke – Gesamtbestand & bisheriger Verlauf (Stand 01.12.2026)</mention>
-
-### Technischen Probelauf und Gruppen-Testvorlage dokumentiert
-
-Datum: 2026-11-28 · Status: Erledigt · Typ: Prüfung · Veröffentlichung: Nicht erforderlich
-
-<mention url="https://app.notion.com/p/429f73ae951f815eb7e9d241f9d306f6">Technischen Probelauf und Gruppen-Testvorlage dokumentiert</mention>
-
-## Änderung und Ergebnis
-
-Zwölf Fragen aus zehn Kategorien in einer technischen/redaktionellen Browserstichprobe geprüft; fünf vertiefte Phasenabläufe. Keine echte Gruppenrunde. TEC-0011 H1 und SPO-0011 Genauigkeit als noch nicht übernommene Vorschläge; FOD-0012 Beobachtungsfall. Reale Handy-/Safari-/Gruppenabnahme bleibt offen.
-
-## Einordnung
-
-Aus bestehenden Nachweisen am <date start="2026-12-01" /> erfasst. Erledigung und Veröffentlichung sind getrennte Angaben. Keine neue Umsetzung aus diesem Protokolleintrag ableiten.
-
-<mention url="https://app.notion.com/p/429f73ae951f812684fcd33c74bce2ca">Echte Gruppenrunde und Geräteprüfung</mention>
-
-<mention url="https://app.notion.com/p/426f73ae951f819186fec99b0eca0ba3">Proberunde v0.2.5 – Prüfbericht und Testvorlage</mention>
-
-### Versionspolitik und technische Historie festgehalten
-
-Datum: 2026-12-01 · Status: Erledigt · Typ: Dokumentation · Veröffentlichung: Nicht erforderlich
-
-<mention url="https://app.notion.com/p/429f73ae951f81639e00fa25953bf222">Versionspolitik und technische Historie festgehalten</mention>
-
-## Änderung und Ergebnis
-
-Eine aktive Crosspoke-Testseite, sichtbare Testversion 1.0, GitHub/Sites-Sicherungsstände für Rückkehr. Mac/Notion/GitHub dokumentiert abgleichen; kein automatischer Hintergrunddienst. Render bleibt außerhalb des aktiven Veröffentlichungswegs, Commits mit \[skip render\].
-
-## Einordnung
-
-Aus bestehenden Nachweisen am <date start="2026-12-01" /> erfasst. Erledigung und Veröffentlichung sind getrennte Angaben. Keine neue Umsetzung aus diesem Protokolleintrag ableiten.
-
-<mention url="https://app.notion.com/p/429f73ae951f8108b539d16df82aca94">Projektbestand konsistent und nachvollziehbar pflegen</mention>
-
-<mention url="https://app.notion.com/p/424f73ae951f8142944ff6f38e741eb7">Crosspoke</mention>
-
-### Fragenqualität auf alltagsnahen Einstieg ausgerichtet
-
-Datum: 2026-11-27 · Status: Erledigt · Typ: Fragen · Veröffentlichung: Nicht erforderlich
-
-<mention url="https://app.notion.com/p/429f73ae951f8177a791f8662471bd55">Fragenqualität auf alltagsnahen Einstieg ausgerichtet</mention>
-
-## Änderung und Ergebnis
-
-Neue Zielrichtung 80 % leicht / 20 % mittelschwer, kein notwendiges Nischenwissen. Exaktes Wissen der richtigen Zahl ausdrücklich erlaubt. Hinweise sollen die Plausibilitätsprüfung verbessern; Bilder nur bei konkretem Orientierungsnutzen. Bestehende Fragen nicht pauschal wegen neuer Einstufung entfernen.
-
-## Einordnung
-
-Aus bestehenden Nachweisen am <date start="2026-12-01" /> erfasst. Erledigung und Veröffentlichung sind getrennte Angaben. Keine neue Umsetzung aus diesem Protokolleintrag ableiten.
-
-<mention url="https://app.notion.com/p/429f73ae951f81aeb26ac807163f4f0c">Zugängliche Fragen statt notwendigem Nischenwissen</mention>
-
-<mention url="https://app.notion.com/p/429f73ae951f811084abda324edf1008">Crosspoke – Gesamtbestand & bisheriger Verlauf (Stand 01.12.2026)</mention>
-
-### Startbildschirm mit Neues Spiel und Spiel fortsetzen
-
-Datum: 2026-12-01 · Status: Erledigt · Typ: Spielupdate · Veröffentlichung: Erfolgreich veröffentlicht
-
-<mention url="https://app.notion.com/p/429f73ae951f8188a267f8684d630794">Startbildschirm mit Neues Spiel und Spiel fortsetzen</mention>
-
-## Änderung und Ergebnis
-
-Nach Laden immer zunächst Auswahl. Ohne laufende Partie Fortsetzen deaktiviert; Neustart bei vorhandener Partie mit Rückfrage. Fortsetzen gleiche Frage/H1 und abgebrochene Neustart-Rückfrage im Browser geprüft. Damalige technische Bezeichnung v0.2.7.
-
-## Einordnung
-
-Aus bestehenden Nachweisen am <date start="2026-12-01" /> erfasst. Erledigung und Veröffentlichung sind getrennte Angaben. Keine neue Umsetzung aus diesem Protokolleintrag ableiten.
-
-<mention url="https://app.notion.com/p/429f73ae951f81518f0af831772cf529">Startauswahl und lokale Wiederherstellung</mention>
-
-<mention url="https://app.notion.com/p/424f73ae951f8142944ff6f38e741eb7">Crosspoke</mention>
-
-### Hypothetisches Online-Gesamtkonzept erstellt
-
-Datum: 2026-12-01 · Status: Erledigt · Typ: Konzept · Veröffentlichung: Nur Konzept
-
-<mention url="https://app.notion.com/p/429f73ae951f818ab60ae03b517f2595">Hypothetisches Online-Gesamtkonzept erstellt</mention>
-
-## Änderung und Ergebnis
-
-20 Abschnitte zu privater Lobby, geheimen verbindlichen Schätzungen, vier Setzrunden, Setzen der Reihe nach, Chips/All-in/Side Pots, Reconnect, Technik und späterem Prüfplan. Erledigt bedeutet hier ausschließlich Konzept fertig. Keine Online-Implementierung, kein Server, kein Menüeintrag und keine neue Infrastruktur. Neue Hausregeln weiterhin zu besprechen.
-
-## Einordnung
-
-Aus bestehenden Nachweisen am <date start="2026-12-01" /> erfasst. Erledigung und Veröffentlichung sind getrennte Angaben. Keine neue Umsetzung aus diesem Protokolleintrag ableiten.
-
-<mention url="https://app.notion.com/p/429f73ae951f8115a8f2ddd3572ca8bc">Online mit Freunden – vollständiger digitaler Modus</mention>
-
-<mention url="https://app.notion.com/p/429f73ae951f81c49bb4f5ad8763a147">Online-Modus – Hypothetisches Gesamtkonzept</mention>
-
-### Bildvorschauen und optionale Motive geprüft
-
-Datum: 2026-11-27 · Status: Erledigt · Typ: Bilder · Veröffentlichung: Nicht separat bestätigt
-
-<mention url="https://app.notion.com/p/429f73ae951f81aa99fdd6636fe461ac">Bildvorschauen und optionale Motive geprüft</mention>
-
-## Änderung und Ergebnis
-
-Separate Vorschauen für empfohlene und optionale Bilder angelegt; spätere Nutzerbewertung schränkt frühere Empfehlungen ein. Dieser zusammengefasste historische Eintrag beansprucht keinen separat neu geprüften Deploymentstatus jeder alten Vorschau. Maßgebliche aktuelle Auswahl folgt im Eintrag vom 28.11.
-
-## Einordnung
-
-Aus bestehenden Nachweisen am <date start="2026-12-01" /> erfasst. Erledigung und Veröffentlichung sind getrennte Angaben. Keine neue Umsetzung aus diesem Protokolleintrag ableiten.
-
-<mention url="https://app.notion.com/p/429f73ae951f812b91fde4011dc1eae4">Fragebilder mit konkretem Orientierungsnutzen</mention>
-
-<mention url="https://app.notion.com/p/429f73ae951f811084abda324edf1008">Crosspoke – Gesamtbestand & bisheriger Verlauf (Stand 01.12.2026)</mention>
-
-### Wiederherstellung laufender Partien eingebaut
-
-Datum: 2026-12-01 · Status: Erledigt · Typ: Spielupdate · Veröffentlichung: Erfolgreich veröffentlicht
-
-<mention url="https://app.notion.com/p/429f73ae951f81b09ba7e9526c018660">Wiederherstellung laufender Partien eingebaut</mention>
-
-## Änderung und Ergebnis
-
-IndexedDB speichert Aktionen atomar vor der Anzeige; Wiederherstellung erhält Frage/Phase/Pause/Blinds/History. 21 aktuelle Node-Verträge und 26 echte Browser-Datenbankfälle bestanden, zusätzlich UI-Reload/Tab-Neuöffnung/Mehrtabdialog geprüft. Nur gleiches Browserprofil/Gerät; keine Cloud-Synchronisierung. Damalige technische Bezeichnung v0.2.6.
-
-## Einordnung
-
-Aus bestehenden Nachweisen am <date start="2026-12-01" /> erfasst. Erledigung und Veröffentlichung sind getrennte Angaben. Keine neue Umsetzung aus diesem Protokolleintrag ableiten.
-
-<mention url="https://app.notion.com/p/429f73ae951f81518f0af831772cf529">Startauswahl und lokale Wiederherstellung</mention>
-
-<mention url="https://app.notion.com/p/424f73ae951f8142944ff6f38e741eb7">Crosspoke</mention>
-
-### Feste Bezeichnung Crosspoke – Testversion 1.0
-
-Datum: 2026-12-01 · Status: Erledigt · Typ: Spielupdate · Veröffentlichung: Erfolgreich veröffentlicht
-
-<mention url="https://app.notion.com/p/429f73ae951f81bbbe60ff464ab1b605">Feste Bezeichnung Crosspoke – Testversion 1.0</mention>
-
-## Änderung und Ergebnis
-
-Vier sichtbare Bezeichnungen vereinheitlicht, alle JavaScript-Blöcke unverändert. Bestehender Testlink bleibt; normale Updates keine neuen sichtbaren Versionsnummern. Technische Sicherungsstände bleiben intern. Sites succeeded; Quelle d6c7110f973ddcd2660860755783e39ebd6ebf3c. Keine endgültige Releasefreigabe durch den Namen.
-
-## Einordnung
-
-Aus bestehenden Nachweisen am <date start="2026-12-01" /> erfasst. Erledigung und Veröffentlichung sind getrennte Angaben. Keine neue Umsetzung aus diesem Protokolleintrag ableiten.
-
-<mention url="https://app.notion.com/p/429f73ae951f8195aa3ce963ac5832cf">Eine feste Testversion unter derselben Adresse</mention>
-
-<mention url="https://app.notion.com/p/424f73ae951f8142944ff6f38e741eb7">Crosspoke</mention>
-
-### Projektbestand auf Mac übernommen
-
-Datum: 2026-11-26 · Status: Erledigt · Typ: Dokumentation · Veröffentlichung: Nicht erforderlich
-
-<mention url="https://app.notion.com/p/429f73ae951f81c38e9fe0d57e430a63">Projektbestand auf Mac übernommen</mention>
-
-## Änderung und Ergebnis
-
-Vorhandenen Projektbestand zuerst geprüft und in Codex Crosspoke übernommen: historische Pakete, Dokumentation, Regeln und damalige 30 Fragen. Notion/GitHub/aktive Mac-Kopie als getrennte Rollen dokumentiert; Render nicht aktiv aktualisieren. Dies ist ein historischer Übernahmeeintrag, keine neue Aussage zum damaligen Live-Deployment.
-
-## Einordnung
-
-Aus bestehenden Nachweisen am <date start="2026-12-01" /> erfasst. Erledigung und Veröffentlichung sind getrennte Angaben. Keine neue Umsetzung aus diesem Protokolleintrag ableiten.
-
-<mention url="https://app.notion.com/p/429f73ae951f8108b539d16df82aca94">Projektbestand konsistent und nachvollziehbar pflegen</mention>
-
-<mention url="https://app.notion.com/p/429f73ae951f811084abda324edf1008">Crosspoke – Gesamtbestand & bisheriger Verlauf (Stand 01.12.2026)</mention>
-
-### Aktuelle Auswahl von 20 Fragebildern veröffentlicht
-
-Datum: 2026-11-28 · Status: Erledigt · Typ: Bilder · Veröffentlichung: Erfolgreich veröffentlicht
-
-<mention url="https://app.notion.com/p/429f73ae951f81d7a241ee6df9a5ceba">Aktuelle Auswahl von 20 Fragebildern veröffentlicht</mention>
-
-## Änderung und Ergebnis
-
-58 Kandidaten geprüft: acht frühere Motive bleiben, zwölf entfernt und zwölf optionale aufgenommen; insgesamt 20 Bilder. Straußenei/Hühnerei und Bowlingkugel/Tennisball als Vergleich, Ozeanien enger. 186 Fragen unverändert. v0.2.5 succeeded/ready und im Live-Browser bestätigt.
-
-## Einordnung
-
-Aus bestehenden Nachweisen am <date start="2026-12-01" /> erfasst. Erledigung und Veröffentlichung sind getrennte Angaben. Keine neue Umsetzung aus diesem Protokolleintrag ableiten.
-
-<mention url="https://app.notion.com/p/429f73ae951f812b91fde4011dc1eae4">Fragebilder mit konkretem Orientierungsnutzen</mention>
-
-<mention url="https://app.notion.com/p/429f73ae951f811084abda324edf1008">Crosspoke – Gesamtbestand & bisheriger Verlauf (Stand 01.12.2026)</mention>
-
-### 186 Testfragen und Rundungsanzeige ins Spiel übernommen
-
-Datum: 2026-11-27 · Status: Erledigt · Typ: Spielupdate · Veröffentlichung: Erfolgreich veröffentlicht
-
-<mention url="https://app.notion.com/p/429f73ae951f81dbab00ed003ef2ff7e">186 Testfragen und Rundungsanzeige ins Spiel übernommen</mention>
-
-## Änderung und Ergebnis
-
-Datensatz v0.9 mit 186 spielbaren Fragen aus 188 Notion-Einträgen. Zwei zurückgestellt: CUR-0012 und CUR-0013. Erste 30 Fragetexte/Lösungen/Einheiten erhalten, vorhandene Hinweisrevision synchronisiert. Genauigkeit bei erforderlichen Fragen sichtbar. Damalige Standalone v0.2.3 live bestätigt; unabhängige Quellen-/Gruppen-Endprüfung weiterhin offen.
-
-## Einordnung
-
-Aus bestehenden Nachweisen am <date start="2026-12-01" /> erfasst. Erledigung und Veröffentlichung sind getrennte Angaben. Keine neue Umsetzung aus diesem Protokolleintrag ableiten.
-
-<mention url="https://app.notion.com/p/429f73ae951f81aeb26ac807163f4f0c">Zugängliche Fragen statt notwendigem Nischenwissen</mention>
-
-<mention url="https://app.notion.com/p/429f73ae951f811084abda324edf1008">Crosspoke – Gesamtbestand & bisheriger Verlauf (Stand 01.12.2026)</mention>
-
-<database url="https://app.notion.com/p/429f73ae951f8158bca1c2735ddc66b0" data-source-url="collection://429f73ae-951f-8143-8026-000b31ef4bcd" inline="true"></database>
+<page url="https://app.notion.com/p/429f73ae951f81dbab00ed003ef2ff7e">
+186 Testfragen und Rundungsanzeige ins Spiel übernommen
+</page>
 </content>
 </page>
 

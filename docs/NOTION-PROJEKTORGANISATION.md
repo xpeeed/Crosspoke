@@ -1,3 +1,7 @@
+## Update 001 – Einzelbelege als Unterseiten · 01.12.2026
+
+Auf ausdrücklichen Nutzerwunsch alle bisherigen Change-Log-Seiten tatsächlich unter Update 001 verschoben. Fünf waren bei Arbeitsbeginn bereits dort; die übrigen acht nun ebenfalls. Verifiziert: 13 bisherige Einzelbelege plus vorhandene Unterseite Launch innerhalb Update 001; in der Change-Log-Datenquelle verbleibt nur Update 001. Die frühere reine Relation-/Filterbündelung ist damit ersetzt. Bestehende Nutzerbearbeitung der Update-Seite erhalten. Datenbankeigenschaften vor dem Verschieben sind im vorherigen Migrationsnachweis gesichert. Spiel/Sites unverändert, Interface 002 weiter nicht zur Umsetzung freigegeben.
+
 ## Update 001 und Interface 002 · 01.12.2026
 
 Auf Nutzerwunsch aktuelle Designaufgabe von Interface 001 auf Interface 002 umbenannt; gleiche Notion-Karte, Prompt inhaltlich unverändert, Umsetzung weiterhin nicht freigegeben. Bisherige 13 Abschlussnachweise in Update 001 gebündelt: https://app.notion.com/p/429f73ae951f81f1a431e62d507c9f6b . Originalseiten/Eigenschaften erhalten, über Einzelbeleg und Update zugeordnet. Neue Hauptansicht ist ein Board mit Update-Karten nach Status, keine Tabelle. Bisherige Tabelle als Originalbelege innerhalb Update 001 erhalten. Stichwerk-Referenzen über Connector gelesen; dort auslesbare Ansichten sind Tabellen, daher keine identische visuelle Dashboard-Kopie behauptet. Keine neue visuelle Browserabnahme.
