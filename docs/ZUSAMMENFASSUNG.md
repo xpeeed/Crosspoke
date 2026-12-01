@@ -1,3 +1,7 @@
+## Gameplay 001 – Umsetzungsprompt Fassung 1 zur Freigabe · 01.12.2026
+
+Nutzer hat Umsetzung angefordert. Nach Projektregel Prüfung → vollständiger konkreter Prompt → ausdrückliche Fassungfreigabe liegt jetzt der Prompt vor: docs/konzept/Gameplay-001-Umsetzungsprompt.md und Definition/Prompt in https://app.notion.com/p/429f73ae951f814e898dc202ddf13b11 . Status Zu besprechen / Vorschlag; konkrete Fassung noch nicht freigegeben. Keine Code-/Server-/Sites-Änderung. Enthält neue Startauswahl, echte Online-Partien, digitale Setz-/Potengine, private Schätzungen, Sitzrückkehr, Prüfplan und Veröffentlichungsablauf. Konkrete Detailvorschläge: ohne Zugtimer, Moving-Button-Hausregel, sieben Tage Ablauf. Worker-/D1-Verfügbarkeit vor Infrastrukturänderung zu prüfen, keine Zusage bestehender Bindings. Keine Tests für reine Dokumentation. Aktuelle Testseite https://crosspoke-test.do-peter.chatgpt.site . Render unverändert.
+
 ## Gameplay 001 – Online-Idee aufgenommen · 01.12.2026
 
 Neue Vision-Board-Karte: https://app.notion.com/p/429f73ae951f814e898dc202ddf13b11?pvs=204 . Zugweises Online-Poker mit privaten Schätzungen, separaten Offline-/Online-Einstiegen und Fortsetzen nur bei tatsächlich vorhandener Partie (sonst ausblenden). Untere Aktionsfläche, Betragsregler und All-in-Anzeige als Nutzeridee aufgenommen. Mitgehen vs. Check/Fold und Gesamtbetrag/Nachzahlung fachlich präzisiert; Layout und technische Detailregeln noch auszuarbeiten. Bestehendes Online-Gesamtkonzept verlinkt, ältere abweichende Menüvorschläge durch neue Nutzeranforderung ersetzt.

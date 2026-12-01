@@ -1,4 +1,4 @@
-Here is the result of "fetch" for the Page with URL https://app.notion.com/p/429f73ae951f814e898dc202ddf13b11 as of 2026-12-01T14:25:43.180Z:
+Here is the result of "fetch" for the Page with URL https://app.notion.com/p/429f73ae951f814e898dc202ddf13b11 as of 2026-12-01T14:32:02.065Z:
 <page url="https://app.notion.com/p/429f73ae951f814e898dc202ddf13b11" icon="🎲">
 <ancestor-path>
 <parent-data-source url="collection://429f73ae-951f-8197-96c6-000b602c269d" name="Crosspoke – Vision Board"/>
@@ -8,10 +8,90 @@ Here is the result of "fetch" for the Page with URL https://app.notion.com/p/429
 <ancestor-5-page url="https://app.notion.com/p/fb4d8127bc5f4155a3312e2046a26377" title="Work "/>
 </ancestor-path>
 <properties>
-{"Bereich":"Online","Freigabe":"Nur Konzept","Horizont":"Mid-Term","Name":"Gameplay 001","Quelle":"https://app.notion.com/p/429f73ae951f81c49bb4f5ad8763a147","Status":"Zu besprechen","url":"https://app.notion.com/p/429f73ae951f814e898dc202ddf13b11"}
+{"Bereich":"Online","Freigabe":"Vorschlag","Horizont":"Mid-Term","Name":"Gameplay 001","Quelle":"https://app.notion.com/p/429f73ae951f81c49bb4f5ad8763a147","Status":"Zu besprechen","url":"https://app.notion.com/p/429f73ae951f814e898dc202ddf13b11"}
 </properties>
 <iconMetadata>{"type":"emoji","emoji":"🎲"}</iconMetadata>
 <content>
+## Umsetzung angefordert – konkrete Fassung zur Freigabe · <date start="2026-12-01" />
+
+Nutzer möchte mit der Umsetzung beginnen. Gemäß vereinbartem Prozess ist nach Bestandsprüfung jetzt der vollständige Umsetzungsprompt Fassung 1 ausgearbeitet. Frühere Aussagen „nur Idee“ sind Planungsstand; diese konkrete Fassung bedarf noch ausdrücklicher Freigabe. Keine Code- oder Infrastrukturänderung erfolgt. Besonders zu beachten: erste Online-Fassung ohne Zugtimer, konkrete Button-Hausregel, geschützte Sitzrückkehr und Prüfung der Sites-Worker-/D1-Unterstützung vor Infrastrukturänderung.
+
+<toggle>
+<b><u>Definition/Prompt – Fassung 1 zur Freigabe</u></b>
+
+# Umsetzungsprompt – Crosspoke Gameplay 001
+
+Stand: 01.12.2026 · Fassung 1 · Zur ausdrücklichen Nutzerfreigabe. Noch nicht ausführen.
+
+## Ziel und Bestand
+
+Erweitere Crosspoke um vollständige private Online-Freundespartien für 2–8 Menschen auf eigenen Geräten. Aktive Arbeitskopie: /Users/peterdo/Documents/ChatGPT/Codex-Gamification/Codex Crosspoke. Lies [AGENTS.md](http://AGENTS.md), PROJEKTANWEISUNGEN, HANDOVER, [Gameplay-001.md](http://Gameplay-001.md), [Online-Gesamtkonzept.md](http://Online-Gesamtkonzept.md) sowie aktuelle Frage-, Präzisions- und Bilddaten. Bestehende Testversion 1.0 mit 186 Fragen, 20 Bildern und atomarer Offline-Wiederherstellung erhalten. Stichwerk dient als lesende Referenz für Lobby und Zuganzeige; dessen Infrastruktur, Daten und Site bleiben eigenständig.
+
+Der folgende konkrete Erstumfang präzisiert ältere Vorschläge. Eine Freigabe umfasst diese Hausregeln und den beschriebenen Online-Umfang. Spätere Optionen wie Bots, öffentliche Räume, Konten, Statistik-Dashboard, Chat, Audio, Zugtimer und käufliche Chips gehören nicht dazu. Ausschließlich virtuelle Spielchips ohne Kauf-/Auszahlung.
+
+## Start und Lobby
+
+Im bestehenden Interface-002-Design „Neues Offline-Spiel“ und „Neues Online-Spiel starten“ anbieten. Offline-/Online-Fortsetzen getrennt, ausschließlich bei tatsächlich vorhandener zugänglicher aktiver/pausierter Partie. Keine ausgegrauten Fortsetzen-Platzhalter. Temporär nicht prüfbarer Online-Status als Verbindungsinformation mit Wiederholen anbieten, nicht fälschlich als fehlende Partie ausgeben. Einladungsbeitritt muss auch ohne lokalen Spielstand möglich sein.
+
+Offline-Aktion bleibt bisheriges Setup samt Abbruch-Rückfrage; Offline-Speicher nicht löschen/migrieren. Online-Einstieg bietet Raum erstellen und per Einladungslink/Raumcode beitreten. Kurze Namen, eindeutige Sitzplätze, 2–8 Teilnehmer, sichtbares Preset und Bereitschaft. Gastgeber startet nur mit mindestens zwei bereiten Personen. Einstellungen vor Start fixieren. Neue Sitze nur vor der Partie; Rückkehr übernimmt den eigenen bestehenden Sitz. Raumlink und Name allein berechtigen nicht zum Zugriff auf einen besetzten Sitz. Keine zusätzlichen Zuschauerplätze; ausgeschiedene Teilnehmer dürfen mit eingeschränkter Sicht dabeibleiben.
+
+## Hand und private Schätzungen
+
+Blinds automatisch buchen. Alle Beteiligten geben zunächst gleichzeitig genau eine verbindliche numerische Schätzung ab, auch wenn sie bereits durch den Blind all-in sind. Einheit und nötige Nachkommastellen anzeigen; Komma/Punkt als Dezimaltrennzeichen akzeptieren, keine Tausendertrennzeichen oder wissenschaftliche Schreibweise. Vor Absenden normalisierten Wert eindeutig anzeigen. Erst Serverbestätigung sperrt die Eingabe; keine nachträgliche Änderung.
+
+Frage → Setzrunde 1 → Hinweis 1/Setzrunde 2 → Hinweis 2/Setzrunde 3 → Lösung/Setzrunde 4 → Showdown/Abrechnung. Eigene Schätzung bleibt privat sichtbar; fremde Zahlen erst beim Showdown für umkämpfte Pots. Nach Lösung eigene Abweichung erlaubt, keine fremden Werte oder Rangprognosen. Kein Client darf unveröffentlichte Online-Hinweise/Lösung durch API-Projektionen erhalten. Öffentlich bereits verfügbare Offline-Fragen verhindern eine Anti-Cheat-Garantie; keine heimliche Entfernung des Offline-Datensatzes.
+
+## Zugweise Pokeraktionen
+
+Genau ein berechtigter Setzspieler. Erste Runde links vom Big Blind, danach links vom Dealer; Heads-up Dealer/SB zuerst, danach BB. BB-Option erhalten. Gefoldete, ausgeschiedene und all-in Teilnehmer überspringen. Rundenschluss erst, wenn alle erforderlichen Reaktionen und Ausgleichsbeträge vorliegen; eine Erhöhung kann weitere Züge erzwingen.
+
+Ganze Chips, No-Limit: kostenlos checken, offenen Betrag mitgehen, setzen/erhöhen oder „Passen (Fold)“. Fold betrifft nur diese Hand. Eröffnung mindestens nomineller Big Blind; Mindest-Raise entsprechend letzter voller Erhöhung. Kurze All-ins zulassen, ohne unerlaubtes Wiedereröffnen. Individuelle Raise-Rechte und kumulierte kurze All-ins ausdrücklich modellieren. Kurzer Blind senkt den nominellen Mindestbetrag nicht.
+
+Regler und synchrones Zahlenfeld zeigen „Erhöhen auf X“ plus tatsächliche Nachzahlung. Gültige Beträge, Minimum und Maximum aus Serveransicht. Bereits investierte Rundeneinsätze anrechnen. Regler-Maximum entspricht allen verbleibenden eigenen Chips; Button dann „All-in: X Chips“, mit Bestätigung. Auch kurze All-in-Calls verständlich benennen. Reglerbewegung löst keine Aktion aus. Keine Vorabaktionen. Nach Absenden kurz gesperrt, erst bestätigten Serverstand anzeigen.
+
+## Pots, Wertung und Partieende
+
+Nur ein nicht gefoldeter Teilnehmer: Hand sofort gewinnen lassen, ohne Pflicht zur Offenlegung seiner Schätzung. All-in nicht automatisch als Ende behandeln; verbleibende Call-/Fold-/Side-Pot-Entscheidungen durchführen. Ohne weitere mögliche Setzentscheidungen restliche Inhalte geordnet aufdecken und abrechnen.
+
+Pots aus Beitragsschichten bilden, Fold-Beiträge mitzählen aber Gefoldete nicht berechtigen, ungecallten Überschuss zurückgeben. Je Pot gewinnt kleinste absolute Abweichung; Dezimalwerte exakt nach redaktionellem Referenzwert vergleichen statt zufälliger Float-Toleranz. Gleichstand teilen, Restchips im Uhrzeigersinn ab links vom Dealer an berechtigte Gleichplatzierte. Pot mit nur einem Berechtigten ohne Schätzvergleich vergeben. Auszahlung höchstens einmal. Ergebnis zeigt je Pot Gewinner, Abweichung und Auszahlung. Keine negativen Chips, Chipbilanz stets erhalten.
+
+Quick/Standard/Deep: vorhandene Stacks, Blind-Leiter und Hände-pro-Level wiederverwenden. Gültige Hand zählt genau einmal. Null Chips nach Auszahlung bedeutet Ausscheiden, ein verbleibender Spieler Turniersieg. Keine Rebuys. Als ausdrücklich zur Freigabe gestellte einfache Button-Hausregel: bei mindestens drei aktiven Spielern Dealer im Uhrzeigersinn zum nächsten aktiven Sitz, SB/BB sind die nächsten beiden aktiven Sitze. Beim Wechsel zu Heads-up wird nächster aktiver Sitz nach bisherigem BB neuer BB, der andere Dealer/SB; danach abwechseln. Diese Moving-Button-Hausregel ist keine Behauptung des TDA-Dead-Button-Verfahrens und ersetzt dessen ältere Empfehlung für diesen Erstumfang.
+
+## Pause, Fehler und Rückkehr
+
+Erste Fassung ohne Zugtimer und automatische Timeout-Folds: ausstehender Spieler wird sichtbar abgewartet. Jeder aktive Teilnehmer darf pausieren; Phase/Akteur bleiben erhalten. Fortsetzung nach Bereitschaft aller verbleibenden Teilnehmer. Nach Handergebnis startet die nächste Hand erst, wenn alle verbleibenden Spieler bereit sind. Revanche mit neuer Game-ID und neuer Bereitschaft.
+
+Reload/Verbindungsabbruch verliert weder Sitz, Schätzung noch Chips. Kein Sieg allein wegen Anwesenheit. Wiederholte Commands/alte Revisionen, Mehrtabzugriffe, verlorene Bestätigungen und Hostausfall sicher behandeln. Raumverwaltung bei Hostausfall an nächsten berechtigten Sitz übertragen, niemals Spielautorität an einen Browser.
+
+Bewusste endgültige Aufgabe bestätigen: laufende Hand folden; bereits all-in gebundene Beiträge bis Settlement normal werten, danach verbleibende Chips als entnommen protokollieren und Sitz aus nächsten Händen nehmen. Chipbilanz einschließlich Entnahmen prüfen. Frage melden ohne Spielmanipulation; Annullierung vor Auszahlung nur mit Zustimmung aller Handteilnehmer, volle Erstattung, gleiche Positionen, kein Hand-/Blindfortschritt. Nach Auszahlung keine automatische Rückbuchung. Erschöpften Pool nur nach Zustimmung wiederverwenden.
+
+## Technik, Daten und Sicherheit
+
+Separate Online-Domain, Room-Service und personenabhängige Serveransichten entwickeln; vorhandenen Offline-Core nicht durch eine improvisierte Netzwerkversion ersetzen. Ziel: Sites-Worker mit dauerhaftem D1-Speicher und HTTP-Polling (aktiv etwa 2 Sekunden, sonst langsamer). Vor Infrastrukturänderung tatsächliche Worker-/D1-Unterstützung, Bindings und Migrations-/Rollbackweg im vorhandenen Sites-Projekt anhand aktueller Plugin-Dokumentation prüfen. Keine Verfügbarkeit behaupten. Falls diese Konfiguration nicht unterstützt wird oder ein zusätzlicher kostenpflichtiger Dienst nötig wäre: technischen Befund dokumentieren und Architekturentscheidung vor weiterer Ausweitung klären; nicht auf Render ausweichen.
+
+Jede Aktion serverseitig authentifizieren und atomar mit erwarteter Revision, Command-ID und Handkontext speichern. Doppelte Commands liefern denselben bestätigten Erfolg; stale commands ändern nichts. Settlement-ID verhindert Doppelauszahlung. Privater Antwort-/Lösungssnapshot serverseitig, zentral gefilterte Views je Sitz und Phase; keine vertraulichen Werte in Fehlertexten, Logs oder gemeinsamen Caches. Antwortstatus liefert nur abgegeben/nicht abgegeben. Zufällige Sitzberechtigungen geschützt speichern, serverseitig nur abgeleitet, keine Tokens in Links/Logs; Origin-/CSRF-Schutz, Eingabe- und Ratenlimits sowie ablaufende Räume vorsehen.
+
+Räume sieben Tage nach letzter Aktivität beziehungsweise Abschluss ablaufen lassen; Frist in Lobby/Rückkehr anzeigen. Danach persönliche Sitz-/Antwortdaten löschen, Ablauf verständlich anzeigen. Keine zusätzliche Analytics-Erfassung oder Dashboard-Änderung. Daten dienen dem Spielbetrieb. Lokale Kennung für Online getrennt von IndexedDB-Offlinespeicher. Versionsgebundene Spiele, kompatible Updates oder kontrolliertes Auslaufen; keine stille Regeländerung laufender Partien.
+
+## Online-Oberfläche
+
+Stichwerk-Palette und Crosspoke-Identität beibehalten. Oben Raum, Verbindung, Pot und Blinds; kompakte Sitzleiste mit Name, Chips, Einsatz und eindeutiger textlicher Zugmarkierung. Frage und veröffentlichte Hinweise im Hauptbereich. Eigene Schätzung separat; anfangs Eingabe, danach bestätigte Zahl. Unten Aktionsfläche mit Check/Call/Fold und Einsatzwahl nur im eigenen Zug; sonst Wartezustand. Kein Überschreiben des Lesebereichs durch feststehende Leiste. Ergebnisansicht je Pot. Rückkehr-, Lade-, Fehler- und Senderückmeldungen statt Erfolgsvortäuschung. Mindestens 44-px-Ziele, Tastatur-/Screenreader-Bedienung, reduzierte Bewegung, keine verpflichtende Vibration.
+
+## Prüfplan und Abnahme
+
+Bestehende drei Standalone-Prüfskripte erhalten. Neue Online-Tests gegen echte gewählte Speicherung, keine nur browserlokale Multiplayerattrappe. Regeltests: Check-around, Bet/Call, mehrere Raises, BB-Option, Heads-up/Übergang, kurze Blinds, volle/kurze/kumulierte All-ins, Side Pots, Fold, Gleichstände/Restchips, ungültige Frage, Aufgabe, Poolende und Revanche. Nach jeder Aktion Chipbilanz, Zugberechtigung, Rundenschluss und Geheimhaltung prüfen.
+
+Vollständige automatisierte 2-, 3- und 8-Spielerpartien einschließlich vollständigem Turnierende; generierte Aktionsfolgen plus gezielte Grenzfälle. Keine pauschale Stichwerk-120er-Matrix. Integration: paralleler letzter Lobbyplatz, doppelte Commands, veraltete Züge, Reload jeder Phase, Pause, Ausfall vor/nach Commit, verlorene Bestätigung, Mehrtab, abgelaufene/gefälschte Sitzkennung, Hostausfall und einmalige Auszahlung. Private Projektionen jeder Rolle/Phase tatsächlich auf API-Ebene prüfen.
+
+Browserprüfung mit mehreren unabhängigen Sitzidentitäten, Handy 390×844, klein 320×568, Desktop 1280×720, 200%-Schrift und Querformat. Zwei echte getrennte Clients vom Einladungslink bis Turnierende; keine Simulation als Geräteprüfung ausgeben. Last/Polling für erwartete private Räume prüfen, Grenzen offen berichten. Offline-Spielstände und bestehende 186/20-Daten regressionsprüfen. Screenshots von Start, Online-Zug und Ergebnis. Keine Veröffentlichung mit wesentlicher Geheimhaltungs-, Pot- oder Speicherlücke.
+
+## Veröffentlichung und Übergabe
+
+Nach Freigabe und bestandenen Prüfungen dieselbe Site appgprj\_6b088e014a708191901daa5359dc984d unter [https://crosspoke-test.do-peter.chatgpt.site](https://crosspoke-test.do-peter.chatgpt.site) aktualisieren, Zugang und sichtbare Testversion 1.0 bewahren. Statische/offline Routen und neue Serverrouten gemeinsam funktionsfähig veröffentlichen; Migrations-/Sicherungsstand vor Umstellung sichern. Keine zweite öffentliche Spielseite. Render nicht aktualisieren, GitHub-Commits mit \[skip render\].
+
+Mac, Notion, GitHub und Sites abgleichen. Gameplay 001 mit Freigabe/Umsetzung/Prüfung/Veröffentlichung getrennt pflegen, Change-Log-Eintrag, HANDOVER und Zusammenfassung mit Deployment und Testlink aktualisieren. Tatsächliche Tests, Simulationen, Geräteabnahme und offene Nutzerbewertung getrennt ausweisen. Wesentliche Abweichungen vom freigegebenen Prompt erneut abstimmen.
+</toggle>
+
 <b><u>Idee</u></b>
 
 Crosspoke soll zusätzlich zum bisherigen Offline-/Table-Modus vollständig online mit Freunden spielbar werden, ähnlich dem gemeinsamen Online-Spiel bei Stichwerk. Alle spielen auf dem eigenen Gerät im selben Raum. Das Setzen erfolgt zugweise reihum wie beim Poker: Ein Spieler führt seine Aktion aus, anschließend ist der nächste berechtigte Spieler an der Reihe. Es werden keine Stichwerk-Kartenregeln übernommen.
