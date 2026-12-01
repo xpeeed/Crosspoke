@@ -1,0 +1,38 @@
+{
+  "vision": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"id\":\"view://429f73ae-951f-81cf-a816-000cf043a5a6\",\"title\":\"Vision Board – Zeithorizont\",\"text\":\"Here is the result of \\\"fetch\\\" for the View with URL {{view://429f73ae-951f-81cf-a816-000cf043a5a6}}:\\n<view url=\\\"{{view://429f73ae-951f-81cf-a816-000cf043a5a6}}\\\">\\n{\\\"cardLayoutMode\\\":\\\"default\\\",\\\"dataSourceUrl\\\":\\\"{{collection://429f73ae-951f-8197-96c6-000b602c269d}}\\\",\\\"displayProperties\\\":[\\\"Name\\\",\\\"Status\\\",\\\"Freigabe\\\",\\\"Bereich\\\"],\\\"fullWidthProperties\\\":[],\\\"groupBy\\\":{\\\"hideEmptyGroups\\\":false,\\\"property\\\":\\\"Horizont\\\",\\\"propertyType\\\":\\\"select\\\",\\\"sort\\\":{\\\"type\\\":\\\"manual\\\"}},\\\"name\\\":\\\"Vision Board – Zeithorizont\\\",\\\"type\\\":\\\"board\\\"}\\n</view>\",\"url\":\"view://429f73ae-951f-81cf-a816-000cf043a5a6\",\"metadata\":{\"type\":\"view\"}}"
+      }
+    ],
+    "structuredContent": {
+      "id": "view://429f73ae-951f-81cf-a816-000cf043a5a6",
+      "title": "Vision Board – Zeithorizont",
+      "text": "Here is the result of \"fetch\" for the View with URL {{view://429f73ae-951f-81cf-a816-000cf043a5a6}}:\n<view url=\"{{view://429f73ae-951f-81cf-a816-000cf043a5a6}}\">\n{\"cardLayoutMode\":\"default\",\"dataSourceUrl\":\"{{collection://429f73ae-951f-8197-96c6-000b602c269d}}\",\"displayProperties\":[\"Name\",\"Status\",\"Freigabe\",\"Bereich\"],\"fullWidthProperties\":[],\"groupBy\":{\"hideEmptyGroups\":false,\"property\":\"Horizont\",\"propertyType\":\"select\",\"sort\":{\"type\":\"manual\"}},\"name\":\"Vision Board – Zeithorizont\",\"type\":\"board\"}\n</view>",
+      "url": "view://429f73ae-951f-81cf-a816-000cf043a5a6",
+      "metadata": {
+        "type": "view"
+      }
+    },
+    "isError": false
+  },
+  "changeLog": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\"id\":\"view://429f73ae-951f-818c-9972-000c3aa57e4a\",\"title\":\"Change Log – neueste zuerst\",\"text\":\"Here is the result of \\\"fetch\\\" for the View with URL {{view://429f73ae-951f-818c-9972-000c3aa57e4a}}:\\n<view url=\\\"{{view://429f73ae-951f-818c-9972-000c3aa57e4a}}\\\">\\n{\\\"dataSourceUrl\\\":\\\"{{collection://429f73ae-951f-8143-8026-000b31ef4bcd}}\\\",\\\"displayProperties\\\":[\\\"Name\\\",\\\"Datum\\\",\\\"Typ\\\",\\\"Status\\\",\\\"Veröffentlichung\\\",\\\"Vision\\\"],\\\"name\\\":\\\"Change Log – neueste zuerst\\\",\\\"sorts\\\":[{\\\"direction\\\":\\\"descending\\\",\\\"property\\\":\\\"Datum\\\"}],\\\"type\\\":\\\"table\\\",\\\"wrapCells\\\":true}\\n</view>\",\"url\":\"view://429f73ae-951f-818c-9972-000c3aa57e4a\",\"metadata\":{\"type\":\"view\"}}"
+      }
+    ],
+    "structuredContent": {
+      "id": "view://429f73ae-951f-818c-9972-000c3aa57e4a",
+      "title": "Change Log – neueste zuerst",
+      "text": "Here is the result of \"fetch\" for the View with URL {{view://429f73ae-951f-818c-9972-000c3aa57e4a}}:\n<view url=\"{{view://429f73ae-951f-818c-9972-000c3aa57e4a}}\">\n{\"dataSourceUrl\":\"{{collection://429f73ae-951f-8143-8026-000b31ef4bcd}}\",\"displayProperties\":[\"Name\",\"Datum\",\"Typ\",\"Status\",\"Veröffentlichung\",\"Vision\"],\"name\":\"Change Log – neueste zuerst\",\"sorts\":[{\"direction\":\"descending\",\"property\":\"Datum\"}],\"type\":\"table\",\"wrapCells\":true}\n</view>",
+      "url": "view://429f73ae-951f-818c-9972-000c3aa57e4a",
+      "metadata": {
+        "type": "view"
+      }
+    },
+    "isError": false
+  }
+}

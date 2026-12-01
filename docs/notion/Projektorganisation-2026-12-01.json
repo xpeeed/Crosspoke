@@ -1,0 +1,573 @@
+{
+  "date": "2026-12-01",
+  "archive": "https://app.notion.com/p/429f73ae951f811084abda324edf1008?pvs=204",
+  "vision_database": "https://app.notion.com/p/429f73ae951f81ae985cf4ebeb467d54",
+  "vision_source": "collection://429f73ae-951f-8197-96c6-000b602c269d",
+  "log_database": "https://app.notion.com/p/429f73ae951f813383cbfb3c350bdace",
+  "log_source": "collection://429f73ae-951f-8143-8026-000b31ef4bcd",
+  "archive_exact_source_text_preserved": true,
+  "source_sections": 37,
+  "visions": [
+    {
+      "id": "429f73ae-951f-81e3-bd64-fbd428917eee",
+      "url": "https://app.notion.com/p/429f73ae951f81e3bd64fbd428917eee?pvs=204",
+      "properties": {
+        "Name": "Table Mode – gemeinsam schätzen und bluffen",
+        "Horizont": "Short-Term",
+        "Status": "Umgesetzt",
+        "Freigabe": "Bestätigt",
+        "Bereich": "Spiel",
+        "Quelle": "https://app.notion.com/p/424f73ae951f8142944ff6f38e741eb7"
+      }
+    },
+    {
+      "id": "429f73ae-951f-81ae-b26a-c807163f4f0c",
+      "url": "https://app.notion.com/p/429f73ae951f81aeb26ac807163f4f0c?pvs=204",
+      "properties": {
+        "Name": "Zugängliche Fragen statt notwendigem Nischenwissen",
+        "Horizont": "Short-Term",
+        "Status": "Teilweise umgesetzt",
+        "Freigabe": "Bestätigt",
+        "Bereich": "Fragenqualität",
+        "Quelle": "https://app.notion.com/p/425f73ae951f81e3aa4bf2a6f9c8d1c1"
+      }
+    },
+    {
+      "id": "429f73ae-951f-812b-91fd-e4011dc1eae4",
+      "url": "https://app.notion.com/p/429f73ae951f812b91fde4011dc1eae4?pvs=204",
+      "properties": {
+        "Name": "Fragebilder mit konkretem Orientierungsnutzen",
+        "Horizont": "Short-Term",
+        "Status": "Umgesetzt",
+        "Freigabe": "Bestätigt",
+        "Bereich": "Bilder",
+        "Quelle": "https://app.notion.com/p/425f73ae951f81e3aa4bf2a6f9c8d1c1"
+      }
+    },
+    {
+      "id": "429f73ae-951f-8151-8f0a-f831772cf529",
+      "url": "https://app.notion.com/p/429f73ae951f81518f0af831772cf529?pvs=204",
+      "properties": {
+        "Name": "Startauswahl und lokale Wiederherstellung",
+        "Horizont": "Short-Term",
+        "Status": "Umgesetzt",
+        "Freigabe": "Bestätigt",
+        "Bereich": "Technik",
+        "Quelle": "https://app.notion.com/p/424f73ae951f816f9da0e84530307823"
+      }
+    },
+    {
+      "id": "429f73ae-951f-8195-aa3c-e963ac5832cf",
+      "url": "https://app.notion.com/p/429f73ae951f8195aa3ce963ac5832cf?pvs=204",
+      "properties": {
+        "Name": "Eine feste Testversion unter derselben Adresse",
+        "Horizont": "Short-Term",
+        "Status": "Umgesetzt",
+        "Freigabe": "Bestätigt",
+        "Bereich": "Dokumentation",
+        "Quelle": "https://app.notion.com/p/424f73ae951f8142944ff6f38e741eb7"
+      }
+    },
+    {
+      "id": "429f73ae-951f-8126-84fc-d33c74bce2ca",
+      "url": "https://app.notion.com/p/429f73ae951f812684fcd33c74bce2ca?pvs=204",
+      "properties": {
+        "Name": "Echte Gruppenrunde und Geräteprüfung",
+        "Horizont": "Short-Term",
+        "Status": "Offen",
+        "Freigabe": "Ziel ohne aktuellen Auftrag",
+        "Bereich": "Prüfung",
+        "Quelle": "https://app.notion.com/p/426f73ae951f819186fec99b0eca0ba3"
+      }
+    },
+    {
+      "id": "429f73ae-951f-8139-9438-d7030e6e9976",
+      "url": "https://app.notion.com/p/429f73ae951f81399438d7030e6e9976?pvs=204",
+      "properties": {
+        "Name": "Release-Fragenpool ausbauen und endgültig prüfen",
+        "Horizont": "Long-Term",
+        "Status": "Offen",
+        "Freigabe": "Ziel ohne aktuellen Auftrag",
+        "Bereich": "Fragenqualität",
+        "Quelle": "https://app.notion.com/p/425f73ae951f81e3aa4bf2a6f9c8d1c1"
+      }
+    },
+    {
+      "id": "429f73ae-951f-8115-a8f2-ddd3572ca8bc",
+      "url": "https://app.notion.com/p/429f73ae951f8115a8f2ddd3572ca8bc?pvs=204",
+      "properties": {
+        "Name": "Online mit Freunden – vollständiger digitaler Modus",
+        "Horizont": "Mid-Term",
+        "Status": "Zu besprechen",
+        "Freigabe": "Nur Konzept",
+        "Bereich": "Online",
+        "Quelle": "https://app.notion.com/p/429f73ae951f81c49bb4f5ad8763a147"
+      }
+    },
+    {
+      "id": "429f73ae-951f-81b3-a4e3-e08906a17279",
+      "url": "https://app.notion.com/p/429f73ae951f81b3a4e3e08906a17279?pvs=204",
+      "properties": {
+        "Name": "Online-Hausregeln und Technik gemeinsam festlegen",
+        "Horizont": "Mid-Term",
+        "Status": "Zu besprechen",
+        "Freigabe": "Nur Konzept",
+        "Bereich": "Online",
+        "Quelle": "https://app.notion.com/p/429f73ae951f81c49bb4f5ad8763a147"
+      }
+    },
+    {
+      "id": "429f73ae-951f-810c-b7a8-ff2bded6153e",
+      "url": "https://app.notion.com/p/429f73ae951f810cb7a8ff2bded6153e?pvs=204",
+      "properties": {
+        "Name": "Fragen-Analytics und geschütztes Dashboard",
+        "Horizont": "Long-Term",
+        "Status": "Offen",
+        "Freigabe": "Ziel ohne aktuellen Auftrag",
+        "Bereich": "Technik",
+        "Quelle": "https://app.notion.com/p/424f73ae951f816f9da0e84530307823"
+      }
+    },
+    {
+      "id": "429f73ae-951f-819f-a25b-ddfc6f544e78",
+      "url": "https://app.notion.com/p/429f73ae951f819fa25bddfc6f544e78?pvs=204",
+      "properties": {
+        "Name": "Spätere Online-Erweiterungen prüfen",
+        "Horizont": "Long-Term",
+        "Status": "Idee",
+        "Freigabe": "Vorschlag",
+        "Bereich": "Online",
+        "Quelle": "https://app.notion.com/p/429f73ae951f81c49bb4f5ad8763a147"
+      }
+    },
+    {
+      "id": "429f73ae-951f-8108-b539-d16df82aca94",
+      "url": "https://app.notion.com/p/429f73ae951f8108b539d16df82aca94?pvs=204",
+      "properties": {
+        "Name": "Projektbestand konsistent und nachvollziehbar pflegen",
+        "Horizont": "Short-Term",
+        "Status": "Umgesetzt",
+        "Freigabe": "Bestätigt",
+        "Bereich": "Dokumentation",
+        "Quelle": "https://app.notion.com/p/424f73ae951f8142944ff6f38e741eb7"
+      }
+    }
+  ],
+  "updates": [
+    {
+      "id": "429f73ae-951f-81c3-8e9f-e0d57e430a63",
+      "url": "https://app.notion.com/p/429f73ae951f81c38e9fe0d57e430a63?pvs=204",
+      "properties": {
+        "Name": "Projektbestand auf Mac übernommen",
+        "Status": "Erledigt",
+        "Typ": "Dokumentation",
+        "Veröffentlichung": "Nicht erforderlich",
+        "Vision": [
+          "https://app.notion.com/p/429f73ae951f8108b539d16df82aca94?pvs=204"
+        ],
+        "Nachweis": "https://app.notion.com/p/429f73ae951f811084abda324edf1008?pvs=204",
+        "date:Datum:start": "2026-11-26",
+        "date:Datum:is_datetime": 0
+      }
+    },
+    {
+      "id": "429f73ae-951f-8177-a791-f8662471bd55",
+      "url": "https://app.notion.com/p/429f73ae951f8177a791f8662471bd55?pvs=204",
+      "properties": {
+        "Name": "Fragenqualität auf alltagsnahen Einstieg ausgerichtet",
+        "Status": "Erledigt",
+        "Typ": "Fragen",
+        "Veröffentlichung": "Nicht erforderlich",
+        "Vision": [
+          "https://app.notion.com/p/429f73ae951f81aeb26ac807163f4f0c?pvs=204"
+        ],
+        "Nachweis": "https://app.notion.com/p/429f73ae951f811084abda324edf1008?pvs=204",
+        "date:Datum:start": "2026-11-27",
+        "date:Datum:is_datetime": 0
+      }
+    },
+    {
+      "id": "429f73ae-951f-81db-ab00-ed003ef2ff7e",
+      "url": "https://app.notion.com/p/429f73ae951f81dbab00ed003ef2ff7e?pvs=204",
+      "properties": {
+        "Name": "186 Testfragen und Rundungsanzeige ins Spiel übernommen",
+        "Status": "Erledigt",
+        "Typ": "Spielupdate",
+        "Veröffentlichung": "Erfolgreich veröffentlicht",
+        "Vision": [
+          "https://app.notion.com/p/429f73ae951f81aeb26ac807163f4f0c?pvs=204"
+        ],
+        "Nachweis": "https://app.notion.com/p/429f73ae951f811084abda324edf1008?pvs=204",
+        "date:Datum:start": "2026-11-27",
+        "date:Datum:is_datetime": 0
+      }
+    },
+    {
+      "id": "429f73ae-951f-81aa-99fd-d6636fe461ac",
+      "url": "https://app.notion.com/p/429f73ae951f81aa99fdd6636fe461ac?pvs=204",
+      "properties": {
+        "Name": "Bildvorschauen und optionale Motive geprüft",
+        "Status": "Erledigt",
+        "Typ": "Bilder",
+        "Veröffentlichung": "Nicht separat bestätigt",
+        "Vision": [
+          "https://app.notion.com/p/429f73ae951f812b91fde4011dc1eae4?pvs=204"
+        ],
+        "Nachweis": "https://app.notion.com/p/429f73ae951f811084abda324edf1008?pvs=204",
+        "date:Datum:start": "2026-11-27",
+        "date:Datum:is_datetime": 0
+      }
+    },
+    {
+      "id": "429f73ae-951f-81d7-a241-ee6df9a5ceba",
+      "url": "https://app.notion.com/p/429f73ae951f81d7a241ee6df9a5ceba?pvs=204",
+      "properties": {
+        "Name": "Aktuelle Auswahl von 20 Fragebildern veröffentlicht",
+        "Status": "Erledigt",
+        "Typ": "Bilder",
+        "Veröffentlichung": "Erfolgreich veröffentlicht",
+        "Vision": [
+          "https://app.notion.com/p/429f73ae951f812b91fde4011dc1eae4?pvs=204"
+        ],
+        "Nachweis": "https://app.notion.com/p/429f73ae951f811084abda324edf1008?pvs=204",
+        "date:Datum:start": "2026-11-28",
+        "date:Datum:is_datetime": 0
+      }
+    },
+    {
+      "id": "429f73ae-951f-815e-b7e9-d241f9d306f6",
+      "url": "https://app.notion.com/p/429f73ae951f815eb7e9d241f9d306f6?pvs=204",
+      "properties": {
+        "Name": "Technischen Probelauf und Gruppen-Testvorlage dokumentiert",
+        "Status": "Erledigt",
+        "Typ": "Prüfung",
+        "Veröffentlichung": "Nicht erforderlich",
+        "Vision": [
+          "https://app.notion.com/p/429f73ae951f812684fcd33c74bce2ca?pvs=204"
+        ],
+        "Nachweis": "https://app.notion.com/p/426f73ae951f819186fec99b0eca0ba3",
+        "date:Datum:start": "2026-11-28",
+        "date:Datum:is_datetime": 0
+      }
+    },
+    {
+      "id": "429f73ae-951f-81b0-9ba7-e9526c018660",
+      "url": "https://app.notion.com/p/429f73ae951f81b09ba7e9526c018660?pvs=204",
+      "properties": {
+        "Name": "Wiederherstellung laufender Partien eingebaut",
+        "Status": "Erledigt",
+        "Typ": "Spielupdate",
+        "Veröffentlichung": "Erfolgreich veröffentlicht",
+        "Vision": [
+          "https://app.notion.com/p/429f73ae951f81518f0af831772cf529?pvs=204"
+        ],
+        "Nachweis": "https://app.notion.com/p/424f73ae951f8142944ff6f38e741eb7",
+        "date:Datum:start": "2026-12-01",
+        "date:Datum:is_datetime": 0
+      }
+    },
+    {
+      "id": "429f73ae-951f-8188-a267-f8684d630794",
+      "url": "https://app.notion.com/p/429f73ae951f8188a267f8684d630794?pvs=204",
+      "properties": {
+        "Name": "Startbildschirm mit Neues Spiel und Spiel fortsetzen",
+        "Status": "Erledigt",
+        "Typ": "Spielupdate",
+        "Veröffentlichung": "Erfolgreich veröffentlicht",
+        "Vision": [
+          "https://app.notion.com/p/429f73ae951f81518f0af831772cf529?pvs=204"
+        ],
+        "Nachweis": "https://app.notion.com/p/424f73ae951f8142944ff6f38e741eb7",
+        "date:Datum:start": "2026-12-01",
+        "date:Datum:is_datetime": 0
+      }
+    },
+    {
+      "id": "429f73ae-951f-81bb-be60-ff464ab1b605",
+      "url": "https://app.notion.com/p/429f73ae951f81bbbe60ff464ab1b605?pvs=204",
+      "properties": {
+        "Name": "Feste Bezeichnung Crosspoke – Testversion 1.0",
+        "Status": "Erledigt",
+        "Typ": "Spielupdate",
+        "Veröffentlichung": "Erfolgreich veröffentlicht",
+        "Vision": [
+          "https://app.notion.com/p/429f73ae951f8195aa3ce963ac5832cf?pvs=204"
+        ],
+        "Nachweis": "https://app.notion.com/p/424f73ae951f8142944ff6f38e741eb7",
+        "date:Datum:start": "2026-12-01",
+        "date:Datum:is_datetime": 0
+      }
+    },
+    {
+      "id": "429f73ae-951f-818a-b60a-e03b517f2595",
+      "url": "https://app.notion.com/p/429f73ae951f818ab60ae03b517f2595?pvs=204",
+      "properties": {
+        "Name": "Hypothetisches Online-Gesamtkonzept erstellt",
+        "Status": "Erledigt",
+        "Typ": "Konzept",
+        "Veröffentlichung": "Nur Konzept",
+        "Vision": [
+          "https://app.notion.com/p/429f73ae951f8115a8f2ddd3572ca8bc?pvs=204"
+        ],
+        "Nachweis": "https://app.notion.com/p/429f73ae951f81c49bb4f5ad8763a147",
+        "date:Datum:start": "2026-12-01",
+        "date:Datum:is_datetime": 0
+      }
+    },
+    {
+      "id": "429f73ae-951f-8163-9e00-fa25953bf222",
+      "url": "https://app.notion.com/p/429f73ae951f81639e00fa25953bf222?pvs=204",
+      "properties": {
+        "Name": "Versionspolitik und technische Historie festgehalten",
+        "Status": "Erledigt",
+        "Typ": "Dokumentation",
+        "Veröffentlichung": "Nicht erforderlich",
+        "Vision": [
+          "https://app.notion.com/p/429f73ae951f8108b539d16df82aca94?pvs=204"
+        ],
+        "Nachweis": "https://app.notion.com/p/424f73ae951f8142944ff6f38e741eb7",
+        "date:Datum:start": "2026-12-01",
+        "date:Datum:is_datetime": 0
+      }
+    },
+    {
+      "id": "429f73ae-951f-814d-8a20-e3acdb883907",
+      "url": "https://app.notion.com/p/429f73ae951f814d8a20e3acdb883907?pvs=204",
+      "properties": {
+        "Name": "Notion-Bestand gesichert und Projektübersicht neu geordnet",
+        "Status": "In Arbeit",
+        "Typ": "Dokumentation",
+        "Veröffentlichung": "Nicht erforderlich",
+        "Vision": [
+          "https://app.notion.com/p/429f73ae951f8108b539d16df82aca94?pvs=204"
+        ],
+        "Nachweis": "https://app.notion.com/p/429f73ae951f811084abda324edf1008?pvs=204",
+        "date:Datum:start": "2026-12-01",
+        "date:Datum:is_datetime": 0
+      }
+    }
+  ],
+  "vision_seed": [
+    [
+      "Table Mode – gemeinsam schätzen und bluffen",
+      "Short-Term",
+      "Umgesetzt",
+      "Bestätigt",
+      "Spiel",
+      "https://app.notion.com/p/424f73ae951f8142944ff6f38e741eb7",
+      "Gemeinsamer Bildschirm als Quizmaster für 2–8 Menschen, physische Chips und verdeckte Papierantworten. Eine unveränderliche Schätzung je Hand, zwei Hinweise, Lösung und vier Setzrunden. Last Man Standing; absolute Abweichung, Split/Side Pots am Tisch. Die Website erfasst keine individuellen Einsätze oder Papierantworten. Aktueller Table-Prototyp vorhanden; echte Gruppenabnahme bleibt offen."
+    ],
+    [
+      "Zugängliche Fragen statt notwendigem Nischenwissen",
+      "Short-Term",
+      "Teilweise umgesetzt",
+      "Bestätigt",
+      "Fragenqualität",
+      "https://app.notion.com/p/425f73ae951f81e3aa4bf2a6f9c8d1c1",
+      "Exaktes Vorwissen ist erlaubt. Auch ohne Vorwissen soll eine erste Schätzung möglich sein. Zielrichtung 80 % leicht / 20 % mittelschwer für neue Fragen; bestehende Fragen nicht automatisch umklassifizieren. Hinweise müssen zusätzlichen Nutzen bringen, ohne die Lösung exakt zu verraten. Einheit immer sichtbar, erforderliche Genauigkeit gezielt. Aktuell 188 Notion-Einträge, 186 spielbar, zwei zurückgestellt; unabhängige Quellen-/Gruppenprüfung offen."
+    ],
+    [
+      "Fragebilder mit konkretem Orientierungsnutzen",
+      "Short-Term",
+      "Umgesetzt",
+      "Bestätigt",
+      "Bilder",
+      "https://app.notion.com/p/425f73ae951f81e3aa4bf2a6f9c8d1c1",
+      "Aktuell 20 gezielt ausgewählte Bilder. Keine bloße Dekoration oder Tierporträts ohne Mehrwert; passende Modell-/Körperteil-/Karten-/Vergleichsbilder. Keine Maße, Gewichte, Kapazitätsangaben oder direkt abzählbare Lösung. Straußenei/Hühnerei und Bowlingkugel/Tennisball als qualitative Vergleiche. Bildnutzen bei neuen Fragen weiter einzeln prüfen."
+    ],
+    [
+      "Startauswahl und lokale Wiederherstellung",
+      "Short-Term",
+      "Umgesetzt",
+      "Bestätigt",
+      "Technik",
+      "https://app.notion.com/p/424f73ae951f816f9da0e84530307823",
+      "Startbildschirm mit Neues Spiel und Spiel fortsetzen. Fortsetzen ohne laufende Partie deaktiviert; Neustart fragt nach. IndexedDB speichert atomar, gleiche Frage/Phase/Pause bleibt nach Reload erhalten. Nur gleiches Browserprofil/Gerät/Ursprung; Löschen der Browserdaten entfernt den Stand. Kein Online-Mehrspielerspeicher."
+    ],
+    [
+      "Eine feste Testversion unter derselben Adresse",
+      "Short-Term",
+      "Umgesetzt",
+      "Bestätigt",
+      "Dokumentation",
+      "https://app.notion.com/p/424f73ae951f8142944ff6f38e741eb7",
+      "Sichtbar dauerhaft Crosspoke – Testversion 1.0; normale Updates aktualisieren dieselbe Site. Neue sichtbare Nummer nur für vereinbarten größeren Schritt. Technische Sicherungsstände bleiben in GitHub/Sites; besondere lokale Exporte bei Bedarf. Testversion ist keine endgültige Releasefreigabe. Testlink: https://crosspoke-test.do-peter.chatgpt.site"
+    ],
+    [
+      "Echte Gruppenrunde und Geräteprüfung",
+      "Short-Term",
+      "Offen",
+      "Ziel ohne aktuellen Auftrag",
+      "Prüfung",
+      "https://app.notion.com/p/426f73ae951f819186fec99b0eca0ba3",
+      "Vorhandene technische Browserproben ersetzen keine reale Runde mit mehreren Menschen. Auf Verständlichkeit, Hinweisnutzen, Bluffspaß, Tempo, Blindwechsel und Fortsetzen auf echten Handys achten. Reale Safari-/iPhone-/Gruppenabnahme weiterhin offen. Kein Termin oder Besitzer erfunden. Zwei redaktionelle Vorschläge TEC-0011 H1 und SPO-0011 Genauigkeit noch nicht übernommen; FOD-0012 Beobachtungsfall."
+    ],
+    [
+      "Release-Fragenpool ausbauen und endgültig prüfen",
+      "Long-Term",
+      "Offen",
+      "Ziel ohne aktuellen Auftrag",
+      "Fragenqualität",
+      "https://app.notion.com/p/425f73ae951f81e3aa4bf2a6f9c8d1c1",
+      "Langfristiges Ziel 300 freigegebene Fragen, 30 je Kategorie. Aktuell 186 Testfragen aus 188 Notion-Einträgen. Weitere Erstellung, Quellen-Endprüfung und tatsächliche Spieltests nicht durch diese Karte beauftragt. Qualität und zugänglicher Einstieg vor bloßer Anzahl."
+    ],
+    [
+      "Online mit Freunden – vollständiger digitaler Modus",
+      "Mid-Term",
+      "Zu besprechen",
+      "Nur Konzept",
+      "Online",
+      "https://app.notion.com/p/429f73ae951f81c49bb4f5ad8763a147",
+      "Hypothetisches Gesamtkonzept mit 20 Abschnitten liegt vor: private Räume für 2–8, verbindliche private Schätzungen, Setzen der Reihe nach, vier Setzrunden, automatische Chips/Blinds/Side Pots/Abrechnung und Wiederverbindung. Table Mode bleibt bestehen. Ausdrücklich noch kein Online-Code, Server, Menüeintrag oder Ressourcenauftrag. Nächster Schritt bei späterem Auftrag: Regeln besprechen, dann konkreten Umsetzungsprompt erstellen."
+    ],
+    [
+      "Online-Hausregeln und Technik gemeinsam festlegen",
+      "Mid-Term",
+      "Zu besprechen",
+      "Nur Konzept",
+      "Online",
+      "https://app.notion.com/p/429f73ae951f81c49bb4f5ad8763a147",
+      "Vorschläge im Konzept: entspannt ohne Timer voreingestellt; optional 90 s Schätzen / 45 s Zug; definierte Reconnect-Pause. Offenlegung gefoldeter Werte, Pause/Aufgabe/Fehlfragen, Gastgeberrechte, Button-/Restchip-Regeln und Infrastruktur noch zu bestätigen. Autoritativer Server und gefilterte private Ansichten notwendig; Worker/D1/Polling lediglich Architekturvorschlag. Nicht als beschlossen oder in Arbeit markieren."
+    ],
+    [
+      "Fragen-Analytics und geschütztes Dashboard",
+      "Long-Term",
+      "Offen",
+      "Ziel ohne aktuellen Auftrag",
+      "Technik",
+      "https://app.notion.com/p/424f73ae951f816f9da0e84530307823",
+      "M4.5 beschreibt spätere lokale Outbox/Event-API und geschützte Aggregate. Keine aktuelle zentrale Analytics-Anbindung oder fertiges Dashboard behaupten. Telemetrie, Betriebsdaten, Aufbewahrung und Zugriff separat klären; Table- und mögliche Online-Daten nicht vermischen."
+    ],
+    [
+      "Spätere Online-Erweiterungen prüfen",
+      "Long-Term",
+      "Idee",
+      "Vorschlag",
+      "Online",
+      "https://app.notion.com/p/429f73ae951f81c49bb4f5ad8763a147",
+      "Bots, Konten/Profile, geräteübergreifende Sitzplatzwiederherstellung, öffentliche Spielersuche und Ranglisten sind höchstens spätere Optionen. Erste vorgeschlagene Online-Fassung sind private Freundespartien ohne diese Zusatzfunktionen. Keine Umsetzung und keine feste Roadmap zugesagt."
+    ],
+    [
+      "Projektbestand konsistent und nachvollziehbar pflegen",
+      "Short-Term",
+      "Umgesetzt",
+      "Bestätigt",
+      "Dokumentation",
+      "https://app.notion.com/p/424f73ae951f8142944ff6f38e741eb7",
+      "Notion redaktionell, Mac/GitHub technischer Bestand, bestehende Sites-Testadresse. Keine automatische Hintergrundsynchronisierung eingerichtet. Render nicht aktiv aktualisieren; GitHub-Commits mit [skip render]. Gesamtbestand-Archiv erhält bisherigen Hauptseitenverlauf. Vision Board trennt Ziele/Freigaben, Change Log trennt Erledigung/Veröffentlichung."
+    ]
+  ],
+  "update_seed": [
+    [
+      "Projektbestand auf Mac übernommen",
+      "2026-11-26",
+      "Dokumentation",
+      "Nicht erforderlich",
+      11,
+      "https://app.notion.com/p/429f73ae951f811084abda324edf1008?pvs=204",
+      "Vorhandenen Projektbestand zuerst geprüft und in Codex Crosspoke übernommen: historische Pakete, Dokumentation, Regeln und damalige 30 Fragen. Notion/GitHub/aktive Mac-Kopie als getrennte Rollen dokumentiert; Render nicht aktiv aktualisieren. Dies ist ein historischer Übernahmeeintrag, keine neue Aussage zum damaligen Live-Deployment."
+    ],
+    [
+      "Fragenqualität auf alltagsnahen Einstieg ausgerichtet",
+      "2026-11-27",
+      "Fragen",
+      "Nicht erforderlich",
+      1,
+      "https://app.notion.com/p/429f73ae951f811084abda324edf1008?pvs=204",
+      "Neue Zielrichtung 80 % leicht / 20 % mittelschwer, kein notwendiges Nischenwissen. Exaktes Wissen der richtigen Zahl ausdrücklich erlaubt. Hinweise sollen die Plausibilitätsprüfung verbessern; Bilder nur bei konkretem Orientierungsnutzen. Bestehende Fragen nicht pauschal wegen neuer Einstufung entfernen."
+    ],
+    [
+      "186 Testfragen und Rundungsanzeige ins Spiel übernommen",
+      "2026-11-27",
+      "Spielupdate",
+      "Erfolgreich veröffentlicht",
+      1,
+      "https://app.notion.com/p/429f73ae951f811084abda324edf1008?pvs=204",
+      "Datensatz v0.9 mit 186 spielbaren Fragen aus 188 Notion-Einträgen. Zwei zurückgestellt: CUR-0012 und CUR-0013. Erste 30 Fragetexte/Lösungen/Einheiten erhalten, vorhandene Hinweisrevision synchronisiert. Genauigkeit bei erforderlichen Fragen sichtbar. Damalige Standalone v0.2.3 live bestätigt; unabhängige Quellen-/Gruppen-Endprüfung weiterhin offen."
+    ],
+    [
+      "Bildvorschauen und optionale Motive geprüft",
+      "2026-11-27",
+      "Bilder",
+      "Nicht separat bestätigt",
+      2,
+      "https://app.notion.com/p/429f73ae951f811084abda324edf1008?pvs=204",
+      "Separate Vorschauen für empfohlene und optionale Bilder angelegt; spätere Nutzerbewertung schränkt frühere Empfehlungen ein. Dieser zusammengefasste historische Eintrag beansprucht keinen separat neu geprüften Deploymentstatus jeder alten Vorschau. Maßgebliche aktuelle Auswahl folgt im Eintrag vom 28.11."
+    ],
+    [
+      "Aktuelle Auswahl von 20 Fragebildern veröffentlicht",
+      "2026-11-28",
+      "Bilder",
+      "Erfolgreich veröffentlicht",
+      2,
+      "https://app.notion.com/p/429f73ae951f811084abda324edf1008?pvs=204",
+      "58 Kandidaten geprüft: acht frühere Motive bleiben, zwölf entfernt und zwölf optionale aufgenommen; insgesamt 20 Bilder. Straußenei/Hühnerei und Bowlingkugel/Tennisball als Vergleich, Ozeanien enger. 186 Fragen unverändert. v0.2.5 succeeded/ready und im Live-Browser bestätigt."
+    ],
+    [
+      "Technischen Probelauf und Gruppen-Testvorlage dokumentiert",
+      "2026-11-28",
+      "Prüfung",
+      "Nicht erforderlich",
+      5,
+      "https://app.notion.com/p/426f73ae951f819186fec99b0eca0ba3",
+      "Zwölf Fragen aus zehn Kategorien in einer technischen/redaktionellen Browserstichprobe geprüft; fünf vertiefte Phasenabläufe. Keine echte Gruppenrunde. TEC-0011 H1 und SPO-0011 Genauigkeit als noch nicht übernommene Vorschläge; FOD-0012 Beobachtungsfall. Reale Handy-/Safari-/Gruppenabnahme bleibt offen."
+    ],
+    [
+      "Wiederherstellung laufender Partien eingebaut",
+      "2026-12-01",
+      "Spielupdate",
+      "Erfolgreich veröffentlicht",
+      3,
+      "https://app.notion.com/p/424f73ae951f8142944ff6f38e741eb7",
+      "IndexedDB speichert Aktionen atomar vor der Anzeige; Wiederherstellung erhält Frage/Phase/Pause/Blinds/History. 21 aktuelle Node-Verträge und 26 echte Browser-Datenbankfälle bestanden, zusätzlich UI-Reload/Tab-Neuöffnung/Mehrtabdialog geprüft. Nur gleiches Browserprofil/Gerät; keine Cloud-Synchronisierung. Damalige technische Bezeichnung v0.2.6."
+    ],
+    [
+      "Startbildschirm mit Neues Spiel und Spiel fortsetzen",
+      "2026-12-01",
+      "Spielupdate",
+      "Erfolgreich veröffentlicht",
+      3,
+      "https://app.notion.com/p/424f73ae951f8142944ff6f38e741eb7",
+      "Nach Laden immer zunächst Auswahl. Ohne laufende Partie Fortsetzen deaktiviert; Neustart bei vorhandener Partie mit Rückfrage. Fortsetzen gleiche Frage/H1 und abgebrochene Neustart-Rückfrage im Browser geprüft. Damalige technische Bezeichnung v0.2.7."
+    ],
+    [
+      "Feste Bezeichnung Crosspoke – Testversion 1.0",
+      "2026-12-01",
+      "Spielupdate",
+      "Erfolgreich veröffentlicht",
+      4,
+      "https://app.notion.com/p/424f73ae951f8142944ff6f38e741eb7",
+      "Vier sichtbare Bezeichnungen vereinheitlicht, alle JavaScript-Blöcke unverändert. Bestehender Testlink bleibt; normale Updates keine neuen sichtbaren Versionsnummern. Technische Sicherungsstände bleiben intern. Sites succeeded; Quelle d6c7110f973ddcd2660860755783e39ebd6ebf3c. Keine endgültige Releasefreigabe durch den Namen."
+    ],
+    [
+      "Hypothetisches Online-Gesamtkonzept erstellt",
+      "2026-12-01",
+      "Konzept",
+      "Nur Konzept",
+      7,
+      "https://app.notion.com/p/429f73ae951f81c49bb4f5ad8763a147",
+      "20 Abschnitte zu privater Lobby, geheimen verbindlichen Schätzungen, vier Setzrunden, Setzen der Reihe nach, Chips/All-in/Side Pots, Reconnect, Technik und späterem Prüfplan. Erledigt bedeutet hier ausschließlich Konzept fertig. Keine Online-Implementierung, kein Server, kein Menüeintrag und keine neue Infrastruktur. Neue Hausregeln weiterhin zu besprechen."
+    ],
+    [
+      "Versionspolitik und technische Historie festgehalten",
+      "2026-12-01",
+      "Dokumentation",
+      "Nicht erforderlich",
+      11,
+      "https://app.notion.com/p/424f73ae951f8142944ff6f38e741eb7",
+      "Eine aktive Crosspoke-Testseite, sichtbare Testversion 1.0, GitHub/Sites-Sicherungsstände für Rückkehr. Mac/Notion/GitHub dokumentiert abgleichen; kein automatischer Hintergrunddienst. Render bleibt außerhalb des aktiven Veröffentlichungswegs, Commits mit [skip render]."
+    ],
+    [
+      "Notion-Bestand gesichert und Projektübersicht neu geordnet",
+      "2026-12-01",
+      "Dokumentation",
+      "Nicht erforderlich",
+      11,
+      "https://app.notion.com/p/429f73ae951f811084abda324edf1008?pvs=204",
+      "Gesamten bisherigen Hauptseitentext vor Neuordnung als datierte Unterseite gesichert: alle 37 Abschnitte und die Original-Unterseitenverweise erhalten. Vision Board und Change Log nach Stichwerk-Vorbild angelegt. Originale Fragendatenbank, technische Spezifikation, Proberunde und Online-Konzept bleiben bestehen. Diese Dokumentationsarbeit ändert weder Spiel noch Site oder Fragenbestand."
+    ]
+  ],
+  "game_code_changed": false,
+  "site_deployed": false,
+  "render_updated": false
+}

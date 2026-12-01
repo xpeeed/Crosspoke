@@ -1,3 +1,11 @@
+## Notion-Projektübersicht und Bestandssicherung · 01.12.2026
+
+Crosspoke-Hauptseite als übersichtliche Projektzentrale neu geordnet. Vollständigen vorherigen Hauptseitentext vor Änderung gesichert: 37 Abschnitte, Textkopie exakt zurückgelesen; Original-Unterseitenverweise als Verweise erhalten. Archiv: https://app.notion.com/p/429f73ae951f811084abda324edf1008 . Keine native Notion-Revisionshistorie oder unabhängige Kopie aller Fragen-Datensätze behaupten.
+
+Vision Board mit 12 Karten: https://app.notion.com/p/429f73ae951f81ae985cf4ebeb467d54 ; Change Log mit 12 verknüpften Einträgen: https://app.notion.com/p/429f73ae951f813383cbfb3c350bdace . Board nach Short-/Mid-/Long-Term und neueste Änderungen direkt auf Hauptseite eingebettet. Status/Freigabe bzw. Erledigung/Veröffentlichung getrennt. Online weiterhin Nur Konzept, keine Umsetzung. Alle neun vorhandenen/neuen nativen Unterseiten-/Datenbankblöcke bei Neuordnung erhalten; Fragenbank und Originaldokumente unverändert.
+
+Künftige Ideen/Ziele ins Vision Board, tatsächliche Änderungen ins Change Log; Hauptseite knapp und aktuell halten. Archiv ist historischer Bestand und wird nicht laufend überschrieben. Verifizierte Schemata/Views/Datensätze unter docs/notion, Strukturbericht docs/NOTION-PROJEKTORGANISATION.md. Reine Dokumentation: Spielcode und Sites-Ausgabe bytegleich; keine neue Veröffentlichung oder Spieltestabnahme. Testlink unverändert https://crosspoke-test.do-peter.chatgpt.site . Render und Stichwerk unverändert.
+
 ## Feste Testversion 1.0 und Online-Konzept · 01.12.2026
 
 Sichtbare Bezeichnung einheitlich „Crosspoke – Testversion 1.0“ (Titel, Kennzeichnung, Fallback, Fußzeile). Bestehende Adresse weiterverwenden und künftig aktualisieren; technische Sicherungsstände bleiben in GitHub/Sites. Sichtbare Nummer nur bei bewusst vereinbartem größerem Schritt ändern. Keine zusätzliche Spielseite pro Update. Fragen-/Releasefreigabe bleibt unverändert offen.

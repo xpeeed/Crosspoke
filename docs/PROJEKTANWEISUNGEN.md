@@ -48,3 +48,7 @@ Autorisiert am 26.11.2026: vollständige lokale Übernahme, GitHub-/Notion-Abgle
 ## Nutzerauftrag vom 27.11.2026
 
 Aufnahmeprüfung und anschließende Behebung der Fehler/Rundungen sowie Aktualisierung der bestehenden Testversion ausdrücklich beauftragt. Die zugestimmten Korrekturen sind damit autorisiert. Vollständige Revisionen: docs/redaktion/2026-11-27-aufnahme-korrekturen.json. Die ersten 30 Fragen werden nicht erneut redaktionell bearbeitet; eine bereits in Notion dokumentierte Hinweisrevision wird technisch synchronisiert.
+
+## Notion-Struktur seit 01.12.2026
+
+Hauptseite als Projektzentrale mit eingebettetem Vision Board (Ziele/Horizont/Status/Freigabe) und Change Log (tatsächliche Änderungen/Datum/Veröffentlichung/Nachweis). Sachbezogene Karten pflegen statt fortlaufender großer Statusblöcke auf der Hauptseite. Neue Vorschläge nicht als Umsetzungsfreigabe markieren; Online nur Konzept. Alter Hauptseitentext vollständig im datierten Gesamtbestand-Archiv, nicht als aktuelle Aufgabenlage lesen und nicht überschreiben. Original-Fragenbank und Dokument-Unterseiten bleiben maßgeblich. Technische IDs/Views: docs/NOTION-PROJEKTORGANISATION.md. Dokumentationsänderungen benötigen keine erneute Sites-Veröffentlichung.

@@ -27,3 +27,5 @@ Zusätzliche Prüfung: `node scripts/check-restoration.cjs`. Echte IndexedDB-Bro
 Die sichtbare Bezeichnung bleibt bei normalen Updates **Crosspoke – Testversion 1.0**; derselbe Testlink wird aktualisiert. Technische Sicherungsstände bleiben in GitHub/Sites. Details: [Versionspolitik](docs/VERSIONIERUNG.md).
 
 [Online-Gesamtkonzept](docs/konzept/Online-Gesamtkonzept.md) – hypothetischer Entwurf, noch keine Umsetzung oder Freigabe.
+
+Notion-Projektzentrale mit [Vision Board](https://app.notion.com/p/429f73ae951f81ae985cf4ebeb467d54), [Change Log](https://app.notion.com/p/429f73ae951f813383cbfb3c350bdace) und [gesichertem bisherigen Verlauf](https://app.notion.com/p/429f73ae951f811084abda324edf1008). Details: [Notion-Struktur](docs/NOTION-PROJEKTORGANISATION.md).

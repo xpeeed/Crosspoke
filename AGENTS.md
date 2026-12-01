@@ -8,3 +8,5 @@ Laufende Partien werden in IndexedDB (`crosspoke-standalone-v1`) atomar gespeich
 Seit v0.2.7 nach Laden immer Startauswahl Neues Spiel / Spiel fortsetzen; kein automatischer Sprung zur Partie.
 
 Sichtbare Version dauerhaft „Crosspoke – Testversion 1.0“ und bestehender Testlink; bei normalen Updates keine neue sichtbare Versionsnummer vergeben. Interne Sicherungsstände über GitHub/Sites. docs/VERSIONIERUNG.md beachten. Online-Gesamtkonzept unter docs/konzept/Online-Gesamtkonzept.md ist nur hypothetisch; ausdrücklich keine Implementierung ohne weiteren Auftrag.
+
+Notion seit 01.12.2026: Hauptseite ist Projektzentrale mit eingebettetem Vision Board und Change Log. Ziele/Freigaben im Vision Board pflegen, tatsächliche Änderungen inklusive Veröffentlichungsstatus im Change Log; nicht wieder unstrukturierte Verlaufsblöcke auf der Hauptseite anhäufen. IDs, Views und Archiv: docs/NOTION-PROJEKTORGANISATION.md. Bestehende Fragenbank/Unterseiten erhalten; datiertes Gesamtbestand-Archiv nicht überschreiben. Online weiter nur Konzept.

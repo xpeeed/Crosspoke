@@ -1,0 +1,137 @@
+{
+  "results": [
+    {
+      "date:Datum:start": "2026-12-01",
+      "date:Datum:is_datetime": 0,
+      "Nachweis": "https://app.notion.com/p/429f73ae951f811084abda324edf1008?pvs=204",
+      "Status": "Erledigt",
+      "Veröffentlichung": "Nicht erforderlich",
+      "Typ": "Dokumentation",
+      "Vision": "[\"https://app.notion.com/p/429f73ae951f8108b539d16df82aca94\"]",
+      "Name": "Notion-Bestand gesichert und Projektübersicht neu geordnet",
+      "url": "https://app.notion.com/p/429f73ae951f814d8a20e3acdb883907"
+    },
+    {
+      "date:Datum:start": "2026-12-01",
+      "date:Datum:is_datetime": 0,
+      "Nachweis": "https://app.notion.com/p/424f73ae951f8142944ff6f38e741eb7",
+      "Status": "Erledigt",
+      "Veröffentlichung": "Nicht erforderlich",
+      "Typ": "Dokumentation",
+      "Vision": "[\"https://app.notion.com/p/429f73ae951f8108b539d16df82aca94\"]",
+      "Name": "Versionspolitik und technische Historie festgehalten",
+      "url": "https://app.notion.com/p/429f73ae951f81639e00fa25953bf222"
+    },
+    {
+      "date:Datum:start": "2026-12-01",
+      "date:Datum:is_datetime": 0,
+      "Nachweis": "https://app.notion.com/p/424f73ae951f8142944ff6f38e741eb7",
+      "Status": "Erledigt",
+      "Veröffentlichung": "Erfolgreich veröffentlicht",
+      "Typ": "Spielupdate",
+      "Vision": "[\"https://app.notion.com/p/429f73ae951f81518f0af831772cf529\"]",
+      "Name": "Startbildschirm mit Neues Spiel und Spiel fortsetzen",
+      "url": "https://app.notion.com/p/429f73ae951f8188a267f8684d630794"
+    },
+    {
+      "date:Datum:start": "2026-12-01",
+      "date:Datum:is_datetime": 0,
+      "Nachweis": "https://app.notion.com/p/429f73ae951f81c49bb4f5ad8763a147",
+      "Status": "Erledigt",
+      "Veröffentlichung": "Nur Konzept",
+      "Typ": "Konzept",
+      "Vision": "[\"https://app.notion.com/p/429f73ae951f8115a8f2ddd3572ca8bc\"]",
+      "Name": "Hypothetisches Online-Gesamtkonzept erstellt",
+      "url": "https://app.notion.com/p/429f73ae951f818ab60ae03b517f2595"
+    },
+    {
+      "date:Datum:start": "2026-12-01",
+      "date:Datum:is_datetime": 0,
+      "Nachweis": "https://app.notion.com/p/424f73ae951f8142944ff6f38e741eb7",
+      "Status": "Erledigt",
+      "Veröffentlichung": "Erfolgreich veröffentlicht",
+      "Typ": "Spielupdate",
+      "Vision": "[\"https://app.notion.com/p/429f73ae951f81518f0af831772cf529\"]",
+      "Name": "Wiederherstellung laufender Partien eingebaut",
+      "url": "https://app.notion.com/p/429f73ae951f81b09ba7e9526c018660"
+    },
+    {
+      "date:Datum:start": "2026-12-01",
+      "date:Datum:is_datetime": 0,
+      "Nachweis": "https://app.notion.com/p/424f73ae951f8142944ff6f38e741eb7",
+      "Status": "Erledigt",
+      "Veröffentlichung": "Erfolgreich veröffentlicht",
+      "Typ": "Spielupdate",
+      "Vision": "[\"https://app.notion.com/p/429f73ae951f8195aa3ce963ac5832cf\"]",
+      "Name": "Feste Bezeichnung Crosspoke – Testversion 1.0",
+      "url": "https://app.notion.com/p/429f73ae951f81bbbe60ff464ab1b605"
+    },
+    {
+      "date:Datum:start": "2026-11-28",
+      "date:Datum:is_datetime": 0,
+      "Nachweis": "https://app.notion.com/p/426f73ae951f819186fec99b0eca0ba3",
+      "Status": "Erledigt",
+      "Veröffentlichung": "Nicht erforderlich",
+      "Typ": "Prüfung",
+      "Vision": "[\"https://app.notion.com/p/429f73ae951f812684fcd33c74bce2ca\"]",
+      "Name": "Technischen Probelauf und Gruppen-Testvorlage dokumentiert",
+      "url": "https://app.notion.com/p/429f73ae951f815eb7e9d241f9d306f6"
+    },
+    {
+      "date:Datum:start": "2026-11-28",
+      "date:Datum:is_datetime": 0,
+      "Nachweis": "https://app.notion.com/p/429f73ae951f811084abda324edf1008?pvs=204",
+      "Status": "Erledigt",
+      "Veröffentlichung": "Erfolgreich veröffentlicht",
+      "Typ": "Bilder",
+      "Vision": "[\"https://app.notion.com/p/429f73ae951f812b91fde4011dc1eae4\"]",
+      "Name": "Aktuelle Auswahl von 20 Fragebildern veröffentlicht",
+      "url": "https://app.notion.com/p/429f73ae951f81d7a241ee6df9a5ceba"
+    },
+    {
+      "date:Datum:start": "2026-11-27",
+      "date:Datum:is_datetime": 0,
+      "Nachweis": "https://app.notion.com/p/429f73ae951f811084abda324edf1008?pvs=204",
+      "Status": "Erledigt",
+      "Veröffentlichung": "Nicht erforderlich",
+      "Typ": "Fragen",
+      "Vision": "[\"https://app.notion.com/p/429f73ae951f81aeb26ac807163f4f0c\"]",
+      "Name": "Fragenqualität auf alltagsnahen Einstieg ausgerichtet",
+      "url": "https://app.notion.com/p/429f73ae951f8177a791f8662471bd55"
+    },
+    {
+      "date:Datum:start": "2026-11-27",
+      "date:Datum:is_datetime": 0,
+      "Nachweis": "https://app.notion.com/p/429f73ae951f811084abda324edf1008?pvs=204",
+      "Status": "Erledigt",
+      "Veröffentlichung": "Nicht separat bestätigt",
+      "Typ": "Bilder",
+      "Vision": "[\"https://app.notion.com/p/429f73ae951f812b91fde4011dc1eae4\"]",
+      "Name": "Bildvorschauen und optionale Motive geprüft",
+      "url": "https://app.notion.com/p/429f73ae951f81aa99fdd6636fe461ac"
+    },
+    {
+      "date:Datum:start": "2026-11-27",
+      "date:Datum:is_datetime": 0,
+      "Nachweis": "https://app.notion.com/p/429f73ae951f811084abda324edf1008?pvs=204",
+      "Status": "Erledigt",
+      "Veröffentlichung": "Erfolgreich veröffentlicht",
+      "Typ": "Spielupdate",
+      "Vision": "[\"https://app.notion.com/p/429f73ae951f81aeb26ac807163f4f0c\"]",
+      "Name": "186 Testfragen und Rundungsanzeige ins Spiel übernommen",
+      "url": "https://app.notion.com/p/429f73ae951f81dbab00ed003ef2ff7e"
+    },
+    {
+      "date:Datum:start": "2026-11-26",
+      "date:Datum:is_datetime": 0,
+      "Nachweis": "https://app.notion.com/p/429f73ae951f811084abda324edf1008?pvs=204",
+      "Status": "Erledigt",
+      "Veröffentlichung": "Nicht erforderlich",
+      "Typ": "Dokumentation",
+      "Vision": "[\"https://app.notion.com/p/429f73ae951f8108b539d16df82aca94\"]",
+      "Name": "Projektbestand auf Mac übernommen",
+      "url": "https://app.notion.com/p/429f73ae951f81c38e9fe0d57e430a63"
+    }
+  ],
+  "has_more": false
+}

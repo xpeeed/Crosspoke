@@ -1,0 +1,113 @@
+{
+  "results": [
+    {
+      "Horizont": "Short-Term",
+      "Status": "Umgesetzt",
+      "Freigabe": "Bestätigt",
+      "Quelle": "https://app.notion.com/p/424f73ae951f8142944ff6f38e741eb7",
+      "Bereich": "Dokumentation",
+      "Name": "Projektbestand konsistent und nachvollziehbar pflegen",
+      "url": "https://app.notion.com/p/429f73ae951f8108b539d16df82aca94"
+    },
+    {
+      "Horizont": "Long-Term",
+      "Status": "Offen",
+      "Freigabe": "Ziel ohne aktuellen Auftrag",
+      "Quelle": "https://app.notion.com/p/424f73ae951f816f9da0e84530307823",
+      "Bereich": "Technik",
+      "Name": "Fragen-Analytics und geschütztes Dashboard",
+      "url": "https://app.notion.com/p/429f73ae951f810cb7a8ff2bded6153e"
+    },
+    {
+      "Horizont": "Mid-Term",
+      "Status": "Zu besprechen",
+      "Freigabe": "Nur Konzept",
+      "Quelle": "https://app.notion.com/p/429f73ae951f81c49bb4f5ad8763a147",
+      "Bereich": "Online",
+      "Name": "Online mit Freunden – vollständiger digitaler Modus",
+      "url": "https://app.notion.com/p/429f73ae951f8115a8f2ddd3572ca8bc"
+    },
+    {
+      "Horizont": "Short-Term",
+      "Status": "Offen",
+      "Freigabe": "Ziel ohne aktuellen Auftrag",
+      "Quelle": "https://app.notion.com/p/426f73ae951f819186fec99b0eca0ba3",
+      "Bereich": "Prüfung",
+      "Name": "Echte Gruppenrunde und Geräteprüfung",
+      "url": "https://app.notion.com/p/429f73ae951f812684fcd33c74bce2ca"
+    },
+    {
+      "Horizont": "Short-Term",
+      "Status": "Umgesetzt",
+      "Freigabe": "Bestätigt",
+      "Quelle": "https://app.notion.com/p/425f73ae951f81e3aa4bf2a6f9c8d1c1",
+      "Bereich": "Bilder",
+      "Name": "Fragebilder mit konkretem Orientierungsnutzen",
+      "url": "https://app.notion.com/p/429f73ae951f812b91fde4011dc1eae4"
+    },
+    {
+      "Horizont": "Long-Term",
+      "Status": "Offen",
+      "Freigabe": "Ziel ohne aktuellen Auftrag",
+      "Quelle": "https://app.notion.com/p/425f73ae951f81e3aa4bf2a6f9c8d1c1",
+      "Bereich": "Fragenqualität",
+      "Name": "Release-Fragenpool ausbauen und endgültig prüfen",
+      "url": "https://app.notion.com/p/429f73ae951f81399438d7030e6e9976"
+    },
+    {
+      "Horizont": "Short-Term",
+      "Status": "Umgesetzt",
+      "Freigabe": "Bestätigt",
+      "Quelle": "https://app.notion.com/p/424f73ae951f816f9da0e84530307823",
+      "Bereich": "Technik",
+      "Name": "Startauswahl und lokale Wiederherstellung",
+      "url": "https://app.notion.com/p/429f73ae951f81518f0af831772cf529"
+    },
+    {
+      "Horizont": "Short-Term",
+      "Status": "Umgesetzt",
+      "Freigabe": "Bestätigt",
+      "Quelle": "https://app.notion.com/p/424f73ae951f8142944ff6f38e741eb7",
+      "Bereich": "Dokumentation",
+      "Name": "Eine feste Testversion unter derselben Adresse",
+      "url": "https://app.notion.com/p/429f73ae951f8195aa3ce963ac5832cf"
+    },
+    {
+      "Horizont": "Long-Term",
+      "Status": "Idee",
+      "Freigabe": "Vorschlag",
+      "Quelle": "https://app.notion.com/p/429f73ae951f81c49bb4f5ad8763a147",
+      "Bereich": "Online",
+      "Name": "Spätere Online-Erweiterungen prüfen",
+      "url": "https://app.notion.com/p/429f73ae951f819fa25bddfc6f544e78"
+    },
+    {
+      "Horizont": "Short-Term",
+      "Status": "Teilweise umgesetzt",
+      "Freigabe": "Bestätigt",
+      "Quelle": "https://app.notion.com/p/425f73ae951f81e3aa4bf2a6f9c8d1c1",
+      "Bereich": "Fragenqualität",
+      "Name": "Zugängliche Fragen statt notwendigem Nischenwissen",
+      "url": "https://app.notion.com/p/429f73ae951f81aeb26ac807163f4f0c"
+    },
+    {
+      "Horizont": "Mid-Term",
+      "Status": "Zu besprechen",
+      "Freigabe": "Nur Konzept",
+      "Quelle": "https://app.notion.com/p/429f73ae951f81c49bb4f5ad8763a147",
+      "Bereich": "Online",
+      "Name": "Online-Hausregeln und Technik gemeinsam festlegen",
+      "url": "https://app.notion.com/p/429f73ae951f81b3a4e3e08906a17279"
+    },
+    {
+      "Horizont": "Short-Term",
+      "Status": "Umgesetzt",
+      "Freigabe": "Bestätigt",
+      "Quelle": "https://app.notion.com/p/424f73ae951f8142944ff6f38e741eb7",
+      "Bereich": "Spiel",
+      "Name": "Table Mode – gemeinsam schätzen und bluffen",
+      "url": "https://app.notion.com/p/429f73ae951f81e3bd64fbd428917eee"
+    }
+  ],
+  "has_more": false
+}
