@@ -1,4 +1,4 @@
-Here is the result of "fetch" for the Page with URL https://app.notion.com/p/429f73ae951f81c49bb4f5ad8763a147 as of 2026-12-01T12:35:37.680Z:
+Here is the result of "fetch" for the Page with URL https://app.notion.com/p/429f73ae951f81c49bb4f5ad8763a147 as of 2026-12-01T14:25:48.020Z:
 <page url="https://app.notion.com/p/429f73ae951f81c49bb4f5ad8763a147" icon="🌐">
 <ancestor-path>
 <parent-page url="https://app.notion.com/p/424f73ae951f8142944ff6f38e741eb7" title="Crosspoke"/>
@@ -10,6 +10,10 @@ Here is the result of "fetch" for the Page with URL https://app.notion.com/p/429
 </properties>
 <iconMetadata>{"type":"emoji","emoji":"🌐"}</iconMetadata>
 <content>
+## Neue Nutzeranforderungen – Gameplay 001 · <date start="2026-12-01" />
+
+<mention url="https://app.notion.com/p/429f73ae951f814e898dc202ddf13b11">Gameplay 001</mention> konkretisiert den Online-Einstieg und das zugweise Setzen. Später: „Neues Offline-Spiel“, „Neues Online-Spiel starten“ sowie getrennte Fortsetzen-Aktionen nur bei tatsächlich fortsetzbarer Partie; keine ausgegrauten Fortsetzen-Platzhalter. Dies ersetzt abweichende Menüvorschläge unten. Im Online-Spiel unten zulässige Pokeraktionen und Betragsregler mit All-in-Anzeige; genau ein aktiver Setzspieler. Layout/Details noch auszuarbeiten, keine Umsetzung oder Infrastruktur beauftragt. Frühere fachliche Entwurfsdetails bleiben Vorschläge.
+
 Stand: <date start="2026-12-01" />. <b>Entwurf zur gemeinsamen Besprechung, keine Umsetzungsfreigabe.</b> Beauftragt ist dieses Konzept. Online-Funktionen, Server, Datenbanken, Spielregeln und Zugänge werden dadurch nicht eingebaut oder geändert.
 
 ## 1. Zielbild und klare Abgrenzung

@@ -1,3 +1,7 @@
+## Aktuelle Ergänzung: Gameplay 001 · 01.12.2026
+
+Konkrete neue Nutzeranforderungen unter docs/konzept/Gameplay-001.md und https://app.notion.com/p/429f73ae951f814e898dc202ddf13b11?pvs=204 . Getrennte Offline-/Online-Einstiege, Fortsetzen nur bei tatsächlicher Partie, zugweise Pokeraktionen unten mit Betragsregler/All-in-Anzeige. Neue Menüvorgabe ersetzt abweichende Einstiegsentwürfe unten. Noch kein Umsetzungsprompt oder Umsetzungsauftrag.
+
 # Crosspoke Online – hypothetisches Gesamtkonzept
 
 Stand: 01.12.2026. **Entwurf zur gemeinsamen Besprechung, keine Umsetzungsfreigabe.** Beauftragt ist dieses Konzept. Online-Funktionen, Server, Datenbanken, Spielregeln und Zugänge werden dadurch nicht eingebaut oder geändert.

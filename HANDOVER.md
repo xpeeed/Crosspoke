@@ -1,3 +1,9 @@
+## Gameplay 001 – Online-Idee aufgenommen · 01.12.2026
+
+Neue Vision-Board-Karte: https://app.notion.com/p/429f73ae951f814e898dc202ddf13b11?pvs=204 . Zugweises Online-Poker mit privaten Schätzungen, separaten Offline-/Online-Einstiegen und Fortsetzen nur bei tatsächlich vorhandener Partie (sonst ausblenden). Untere Aktionsfläche, Betragsregler und All-in-Anzeige als Nutzeridee aufgenommen. Mitgehen vs. Check/Fold und Gesamtbetrag/Nachzahlung fachlich präzisiert; Layout und technische Detailregeln noch auszuarbeiten. Bestehendes Online-Gesamtkonzept verlinkt, ältere abweichende Menüvorschläge durch neue Nutzeranforderung ersetzt.
+
+Nur Dokumentationsauftrag, keine Code-/Startseiten-/Server-/Sites-Änderung. Status Zu besprechen / Nur Konzept. Vollständigen Umsetzungsprompt erst nach Ausarbeitung erstellen und ausdrücklich freigeben lassen. Aktuelle Testseite weiter https://crosspoke-test.do-peter.chatgpt.site . Render unverändert. Lokale Idee: docs/konzept/Gameplay-001.md.
+
 ## Interface 002 – umgesetzt und veröffentlicht · 01.12.2026
 
 Vorliegender Prompt ausdrücklich durch Nutzer mit „Ja, Prompt freigeben und umsetzen“ freigegeben. Home mit Stichwerk-Palette, Georgia-Schriftzug, Goldknopf und plastischer Druckrückmeldung umgesetzt. Neues Spiel/Fortsetzen/Regeln erhalten, CSS durch home-screen begrenzt, einzelner optionaler 10-ms-Touchimpuls mit Fehler-/Reduced-Motion-Schutz. Spiel-/Speicherkern bytegleich; 186 Fragen und 20 Bilder unverändert.
