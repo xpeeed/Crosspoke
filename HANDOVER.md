@@ -1,3 +1,7 @@
+## Neue Gameplay-001-Idee: Chipstückelung · 02.12.2026
+
+Im bestehenden Vision-Board-Eintrag https://app.notion.com/p/429f73ae951f814e898dc202ddf13b11 offene Idee zu festen Chipwerten/Setzschritten und sichtbaren Einsatzstapeln ergänzt. Aktuell bereits Mindest-Raise und Stackgrenzen, aber Einer-Schritte. Beispielstückelung 25/100/500/1.000 nur Vorschlag; Auswirkungen auf geteilte Pots, Restchips, All-in und laufende Partien vor Prompt klären. Keine neue Regel-/Umsetzungsfreigabe. Lokal docs/konzept/Gameplay-001-Chipmechanik-Idee.md; Code/Sites/Render unverändert. Keine Spieltests für Dokumentation.
+
 ## Öffentlicher Zugang seit 02.12.2026
 
 Auf ausdrücklichen Nutzerwunsch Crosspoke wie Stichwerk ohne ChatGPT-Anmeldung erreichbar geschaltet: Sites access_mode public, Revision 2, bestätigt 02.12.2026 08:40:43 UTC. Alle mit dem Link dürfen spielen, keine Bearbeitungsrechte erweitert. https://crosspoke-test.do-peter.chatgpt.site . Anonyme HTTP-Aufrufe ohne Cookies von Startseite und /online?new=1 nach kurzer Übernahmezeit HTTP 200 mit jeweiligem Spielclient. Vorherige Erwähnungen eingeschränkten Zugangs sind Historie.

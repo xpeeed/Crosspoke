@@ -1,4 +1,4 @@
-Here is the result of "fetch" for the Page with URL https://app.notion.com/p/429f73ae951f814e898dc202ddf13b11 as of 2026-12-01T15:16:12.179Z:
+Here is the result of "fetch" for the Page with URL https://app.notion.com/p/429f73ae951f814e898dc202ddf13b11 as of 2026-12-02T10:42:08.808Z:
 <page url="https://app.notion.com/p/429f73ae951f814e898dc202ddf13b11" icon="🎲">
 <ancestor-path>
 <parent-data-source url="collection://429f73ae-951f-8197-96c6-000b602c269d" name="Crosspoke – Vision Board"/>
@@ -12,6 +12,37 @@ Here is the result of "fetch" for the Page with URL https://app.notion.com/p/429
 </properties>
 <iconMetadata>{"type":"emoji","emoji":"🎲"}</iconMetadata>
 <content>
+## Neue Idee: Chipstückelung und sichtbare Einsätze · <date start="2026-12-02" />
+
+<b>Stand: zur Besprechung, noch kein Umsetzungsprompt und keine Umsetzungsfreigabe.</b> Die frühere Freigabe von Gameplay 001 gilt für die bereits umgesetzte Online-Fassung, nicht automatisch für diese neue Regeländerung. Vorhandene Inhalte und Restabnahmen bleiben erhalten.
+
+### Nutzeridee
+
+Das Erhöhen soll sich stärker an echten Pokerchips orientieren. Chipwerte sollen die wählbaren Beträge sinnvoll strukturieren. Gesetzte Chips sollen als sichtbare Chips beziehungsweise Stapel neben dem jeweiligen Spieler auf dem Tisch liegen, um Einsätze greifbarer und das Spielgefühl stärker zu machen.
+
+### Geprüfter Bestand
+
+Aktuell gelten bereits Mindest-Einsatz, Mindest-Erhöhung, eigener Chipbestand und All-in-Ausnahmen. Innerhalb dieser Grenzen erlaubt der Server beliebige ganze Zahlen; Regler und Zahlenfeld laufen in Einer-Schritten. Es sind also nicht unbegrenzt hohe oder beliebig kleine Erhöhungen erlaubt, aber auch untypische Zwischenbeträge. Am Tisch steht bisher ein einzelnes Chipsymbol plus Einsatzbetrag, keine wertmäßig dargestellten Stapel.
+
+### Fachlicher Vorschlag zur Diskussion
+
+- Feste Chipwerte, beispielsweise 25 / 100 / 500 / 1.000. Die kleinste Stückelung 25 passt zu den derzeitigen Startblinds 25/50; Werte noch nicht beschlossen.
+- Betragsauswahl in zulässigen Chip-Schritten, optional antippbare Chips zum Zusammenstellen. „Erhöhen auf“ und tatsächliche Nachzahlung bleiben eindeutig; eine Auswahl löst noch keinen Einsatz aus.
+- Beispiel bei kleinster Stückelung 25: 250, 275 oder 300 wären wählbar, 263 regulär nicht. Mindest-Raise und eigener Bestand gelten zusätzlich. Es geht um Stückelung, nicht automatisch um eine neue Obergrenze oder begrenzte Anzahl von Erhöhungen.
+- Sichtbare Einsatzstapel direkt vor/neben dem jeweiligen Spieler zum Tisch hin; verbleibender eigener Chipvorrat räumlich davon getrennt. Chipwerte durch Zahl und Gestaltung unterscheiden, nicht nur Farbe. Exakten Gesamtbetrag immer zusätzlich anzeigen.
+- Darstellung begrenzen/zusammenfassen, damit acht Spieler auf dem Handy lesbar bleiben. Chipzahl/Stapelwert muss nachvollziehbar sein; eine bloß dekorative Stapelhöhe darf keinen falschen Betrag suggerieren.
+- Wechselgeld automatisch behandeln statt Spieler wegen ihrer gerade gezeichneten Chipkombination zu blockieren. Erst bestätigte Einsätze am Tisch buchen; kurze Bewegung zum Einsatz/Pot als spätere Gestaltungsoption, Reduced Motion berücksichtigen.
+
+### Vor einem konkreten Prompt klären
+
+Kleinste Stückelung und Chipwerte; reine Einsatzstückelung oder tatsächlich verwaltete Chipinventare; Bedienung per Regler/Chips oder Kombination; Gleichstände und Restchips bei Potteilung; kurze All-ins und Restbestände. Kleinste Einheit 25 erfordert konsistente Auszahlung in dieser Einheit, nicht nur einen anderen Regler. Laufende Partien mit bisherigen Einerbeträgen erhalten oder alte Regeln bis zum Ende verwenden; keine stille Rundung/Chipvernichtung.
+
+Einschätzung: sichtbare, nachvollziehbare Chipstapel und verständliche Setzschritte können Entscheidungen greifbarer machen und das Pokergefühl stärken. Das ist eine Gestaltungshypothese, noch keine nachgewiesene Verbesserung des Spielgefühls. Keine neuen Sounds oder Gerätehaptik beschlossen.
+
+Bezug zur bestehenden Tischdarstellung: <mention url="https://app.notion.com/p/42af73ae951f8185a529f6ec0e1ae089">Spieltisch 001</mention>.
+
+Nur Idee dokumentiert. Spielcode, Regeln, Sites und Render unverändert.
+
 ## Live-Mehrclientprüfung abgeschlossen · <date start="2026-12-01" />
 
 Nach ausdrücklicher Nutzerzustimmung wurde die normale ChatGPT-Anmeldung im zweiten Browser bestätigt. Zwei unabhängige Browser auf der veröffentlichten Site: Einladung, private Schätzungen 2737/0 zur Golden Gate Bridge, Pause, Reload mit erhaltenem Sitz/Zustand, gemeinsame Fortsetzung, All-in 975/950 und einmalige Auszahlung 2.000 Chips an Test Anna bis Turniersieg erfolgreich. Veraltete gleichzeitige Fortsetzen-Aktion wurde korrekt abgewiesen, nach Laden des aktuellen Stands angenommen. Kein Bypass-Token verwendet. Der zuvor offene zweite Live-Anmeldeschritt ist damit erledigt.
@@ -168,6 +199,7 @@ Start- und Online-Spielansicht zusammenhängend konkretisieren, offene Online-Ha
 
 <parent-data-source-schema url="collection://429f73ae-951f-8197-96c6-000b602c269d">
 The SQLite table definition for this page's parent data source. Use these column names and option values to set this page's properties, create sibling pages, or query the data source.
+Rows mode can also query it: it takes structured filters and sorts, returns up to 100 rows, and keeps mentions, links, and formatting in property values.
 <sqlite-table>
 CREATE TABLE IF NOT EXISTS "collection://429f73ae-951f-8197-96c6-000b602c269d" (
 	url TEXT UNIQUE,
