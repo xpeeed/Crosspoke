@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-02",
+  "sourceCommit": "b0c2b094a506bff27cc23e6bde87894a057e033c",
+  "version": "appgprj_6b088e014a708191901daa5359dc984d~appgver_21b9ff1fb3c48191bb2f7536960922d0",
+  "deployment": "appgdep_6b100d6c88e88191be85531756c4dc34",
+  "status": "succeeded",
+  "url": "https://crosspoke-test.do-peter.chatgpt.site",
+  "access": "public",
+  "rules": {
+    "newRooms": 25,
+    "legacy": 1
+  },
+  "tests": 39,
+  "generatedTournaments": {
+    "legacy": 200,
+    "new": 200
+  },
+  "sha256": {
+    "online/chips.mjs": "53d11a6f42c69bddb357b53722ac3c9aeaa752630dd820535a57177ade6501cf",
+    "online/engine.mjs": "22709164b4a4a0b8e75b286e965dac9aa28a975547329115721609332a01c87a",
+    "online/client.html": "fdec1376d50709c1a24d944820f957df3bdba5c2f0a5d0c27c0f013ccacb91a1",
+    "online/client-source.mjs": "3949e6ff33649e4957ad5d8d0da4c81fed20c12a13898ddab2e065b930e7413b",
+    "online/table-view.mjs": "fb01e15cc75933d6846a2d894a44bdd60d9f4a43ef0b1a660f747cc4da50ae63",
+    "online/table.css": "61a4c680f049ab0fa0411c4e7dc083049f7ee0087ea80fcc155fca81311879fa",
+    "online/build.mjs": "1cccdef91a9a50338e06bf3aa6263084fa3b2c46cef4a7e4fdabaa9b112f5d1e",
+    "online/artifact/dist/server/index.js": "8dc22483dd2339f9d13f34476ac1b88024218af0c16d2e701685ace717d85115"
+  },
+  "notionVision": "https://app.notion.com/p/42af73ae951f81deb1e3d69a023c75a2",
+  "notionChangelog": "https://app.notion.com/p/42af73ae951f81489a92cb9b65f2a519"
+}

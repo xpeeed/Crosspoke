@@ -1,3 +1,9 @@
+## Aktueller Stand – Gameplay 002 · 02.12.2026
+
+Öffentlich ohne ChatGPT-Anmeldung; Spiel-Sitzkennung weiterhin erforderlich und nur im HTTPS-JSON-Inhalt. Neue Räume nutzen explizit chipRules2/chipUnit25, Bestandsräume ohne beide Felder weiterLegacy1 auch nach Revanche. online/chips.mjs enthält gemeinsame Stückelung/Farben/Validierung. Kein endliches Chipinventar und keine SQL-Migration. Neben bestehenden Tests tests/chips.test.mjs ausführen.
+
+Pots in ihrer kleinsten Einheit teilen; keine1er-Restchips in25er-Räumen. Rückkehr nur mit Regeln1+2-kompatibler Engine: erste geeignete Sites-Quelle b0c2b094a506bff27cc23e6bde87894a057e033c, Version14. Früherer statischer Rückkehrstand unten ist historisch und für laufende Online-Räume nicht geeignet. Vollständiger aktueller Bericht ../docs/PRUEFBERICHT-GAMEPLAY-002-2026-12-02.md.
+
 # Crosspoke Online – Gameplay 001
 
 Eigenständige JavaScript-Online-Domain, HTTP-Raumdienst und zugweise Pokeroberfläche. Offline-Core/IndexedDB bleiben eigenständig. Kein Geld, keine Bots, kein Zugtimer.

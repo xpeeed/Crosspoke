@@ -28,3 +28,7 @@ Idee dokumentiert und konkreter Prompt Fassung 1 ausgearbeitet: docs/konzept/Spi
 Spieltisch 001 seit 02.12.2026 umgesetzt/veröffentlicht. Zusätzlich `node --test tests/table-ui.test.mjs` ausführen. Clientkomposition über online/client-source.mjs, Darstellung online/table-view.mjs und online/table.css; keine Handbearbeitung des generierten online/artifact/. Prüfbericht docs/PRUEFBERICHT-SPIELTISCH-001-2026-12-02.md. Vorherige reine Konzeptaussagen zu Gameplay sind historische Ausgangsstände.
 
 Seit 02.12.2026 auf Nutzerwunsch öffentlicher Zugang wie Stichwerk (Sites access_mode public). ChatGPT-Anmeldung zum Spielen nicht erforderlich. Diesen Zugang bei Updates bewahren. Nachweis docs/ZUGANG.md.
+
+## Gameplay 002 seit 02.12.2026
+
+Fassung1 ausdrücklich freigegeben und veröffentlicht. Neue Räume chipRules2/chipUnit25, fehlende beide Merkmale Legacy1. Nie bestehende Räume/Restchips still umrechnen. Gemeinsames online/chips.mjs für Regeln, Validierung und Darstellung; zusätzlich `node --test tests/chips.test.mjs` ausführen. Vollständige Pflichtprüfung `node --test tests/online*.test.mjs tests/table-ui.test.mjs tests/chips.test.mjs`. Alte Sites-Version13 ist für bereits vorhandene25er-Räume kein kompatibler Rollback; mindestens Regeln1+2 unterstützenden Stand nutzen. Details/Rückkehr docs/PRUEFBERICHT-GAMEPLAY-002-2026-12-02.md.

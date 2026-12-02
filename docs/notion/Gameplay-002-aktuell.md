@@ -1,4 +1,4 @@
-Here is the result of "fetch" for the Page with URL https://app.notion.com/p/42af73ae951f81deb1e3d69a023c75a2 as of 2026-12-02T12:05:20.757Z:
+Here is the result of "fetch" for the Page with URL https://app.notion.com/p/42af73ae951f81deb1e3d69a023c75a2 as of 2026-12-02T12:24:19.875Z:
 <page url="https://app.notion.com/p/42af73ae951f81deb1e3d69a023c75a2" icon="🎲">
 <ancestor-path>
 <parent-data-source url="collection://429f73ae-951f-8197-96c6-000b602c269d" name="Crosspoke – Vision Board"/>
@@ -8,13 +8,17 @@ Here is the result of "fetch" for the Page with URL https://app.notion.com/p/42a
 <ancestor-5-page url="https://app.notion.com/p/fb4d8127bc5f4155a3312e2046a26377" title="Work "/>
 </ancestor-path>
 <properties>
-{"Bereich":"Online","Freigabe":"Vorschlag","Horizont":"Short-Term","Name":"Gameplay 002","Quelle":"https://app.notion.com/p/429f73ae951f814e898dc202ddf13b11","Status":"Zu besprechen","url":"https://app.notion.com/p/42af73ae951f81deb1e3d69a023c75a2"}
+{"Bereich":"Online","Freigabe":"Bestätigt","Horizont":"Short-Term","Name":"Gameplay 002","Quelle":"https://app.notion.com/p/429f73ae951f814e898dc202ddf13b11","Status":"Umgesetzt","url":"https://app.notion.com/p/42af73ae951f81deb1e3d69a023c75a2"}
 </properties>
 <iconMetadata>{"type":"emoji","emoji":"🎲"}</iconMetadata>
 <content>
+## Fassung 1 freigegeben · <date start="2026-12-02" />
+
+Nutzer hat die konkrete Fassung 1 mit „Freigegeben“ bestätigt. Umsetzung, Prüfungen und Aktualisierung derselben öffentlichen Testseite beauftragt. Frühere ausstehende Freigaben sind historische Planungsstände. Umsetzung, erforderliche Prüfungen und Veröffentlichung abgeschlossen; Nachweis am Seitenende.
+
 ## Idee: Chipstückelung und sichtbare Einsätze · <date start="2026-12-02" />
 
-<b>Stand: vollständiger Umsetzungsprompt Fassung 1 unten hinterlegt; zur Besprechung und ausdrücklichen Freigabe. Noch keine Umsetzungsfreigabe.</b> Eigenständige Weiterentwicklung der Chipmechanik. Die frühere Freigabe von Gameplay 001 umfasst diese neue Regeländerung nicht.
+<b>Stand: Fassung 1 ausdrücklich freigegeben, umgesetzt, geprüft und veröffentlicht. Frühere Vorschläge unten sind durch die freigegebene Fassung konkretisiert.</b> Eigenständige Weiterentwicklung der Chipmechanik. Die frühere Freigabe von Gameplay 001 umfasst diese neue Regeländerung nicht.
 
 ### Nutzeridee
 
@@ -46,7 +50,7 @@ Nur Idee dokumentiert. Spielcode, Regeln, Sites und Render unverändert.
 Ausgangsbasis: <mention url="https://app.notion.com/p/429f73ae951f814e898dc202ddf13b11">Gameplay 001</mention>. Auf Nutzerkorrektur als eigener nächster freier Gameplay-Eintrag geführt.
 
 <toggle>
-<b><u>Definition/Prompt – Fassung 1 zur Freigabe</u></b>
+<b><u>Definition/Prompt – Fassung 1 (freigegeben)</u></b>
 
 # Umsetzungsprompt – Crosspoke Gameplay 002
 
@@ -153,7 +157,25 @@ Gameplay002 Idee/Prompt/Freigabe/Umsetzung/Prüfung/Veröffentlichung getrennt p
 Referenzrecherche vom02.12.2026: BetMGM-Leitfaden nennt Grün25, Schwarz100, Violett500, Gelb1.000 als verbreitetes Schema und dokumentiert abweichende Eventfarben. Das ist Farborientierung, kein universeller Standard und keine Echtgeldfunktion. [https://poker.betmgm.com/en/blog/poker-guides/poker-chip-values-how-much-poker-chips-are-worth/](https://poker.betmgm.com/en/blog/poker-guides/poker-chip-values-how-much-poker-chips-are-worth/)<br />Poker TDA2026 beschreibt Restchips in kleinster Stückelung und getrennte Side Pots; nur dieses Prinzip und bestehende Crosspoke-Reihenfolge übernehmen, keine pauschale vollständige TDA-Konformität oder neue Kartenpokerregeln behaupten. [https://www.pokertda.com/view-poker-tda-rules/](https://www.pokertda.com/view-poker-tda-rules/)<br />Stichwerks lokale Referenzrecherche zu Materialwirkung/Lesbarkeit gelesen; keine neuen Audio-, Video-, Animations- oder Gerätebeobachtungen durchgeführt. Farbcodes, UI-Anordnung und konkrete25er-Regel sind eigene Crosspoke-Vorschläge dieser Freigabefassung.
 </toggle>
 
-Aktueller Stand: vollständiger Umsetzungsprompt Fassung 1 ausgearbeitet. Noch keine Umsetzung, Spieltests oder Veröffentlichung. Ausdrückliche Freigabe dieser Fassung steht aus.
+Historischer Planungsstand: Fassung 1 wurde anschließend ausdrücklich freigegeben und umgesetzt. Aktueller Abschluss siehe unten.
+
+## Umsetzung und Prüfung · <date start="2026-12-02" />
+
+Freigegebene Fassung 1 umgesetzt. Neue Online-Räume: kleinste Chipwerteinheit25; 25grün,100schwarz,500violett,1.000gelb. Automatische wertgenaue Zerlegung ohne endliches Inventar. Farbige Vorrats-/Einsatzgruppen, Zahlen, Muster und Legende. Mobil kompakte repräsentative Scheiben mit exaktem Gesamtwert und zugänglichen Details. Regler/Zahlenfeld/Chipknöpfe, Minimum/Maximum und All-in; keine stillen Rundungen oder automatische Abbuchung.
+
+Server validiert Stückelung; Pots und Restchips in derselben Einheit. Beispiel1.000 bei drei Gewinnern350/325/325. Bestehende Räume ohne Regelmerkmale bleiben Einheit1 einschließlich Lobbys/Revanchen, Restbeträge und vorhandene Ergebnisse. Keine SQL-Migration, kein Auth-/Fragen-/Offline-Umbau.
+
+39 automatisierte Tests bestanden, darin200 vollständige generierte Partien mit Legacy-Einheit1 und200 mit Einheit25. Neue Regel-/Side-Pot-/Restchip-/Kontrasttests; API-Ablehnung263, Replay und tatsächliches SQLite-Schließen/Neuöffnen neuer sowie Legacy-Räume mit263er-Einsatz. Bestehende Sync-/Fragen-/21 Speicherverträge und Worker-Build bestanden. Normale Textkontraste der vier Chipfarben rechnerisch mindestens4,5:1.
+
+Browser-Fixtures:2/4/8 bei1280×720 und390×844, zusätzlich320×568,844×390 und200%-Schrift; keine horizontale Überbreite. Ungültige263 bleibt sichtbar und blockiert Senden, Entwurf325 bleibt bei Reiter/Poll erhalten. Tastatur, kompakte Details, kurze All-in-Option ohne Slider und Legacy-Einerwahl geprüft. Reduzierte Bewegung simuliert statisch. Fixtures sind keine echten Spielerpartien.
+
+Echte lokale getrennte IAB-/Chrome-Clients, Raum21ea37c4a88d: Schätzungen500/600 Liter zu Parmigiano Reggiano, Chipknöpfe setzen225 mit200 Nachzahlung aus25, Gegner callt175; Pot450 und Rundeneinsätze0 beiH1. Pause, Reload, gemeinsame Fortsetzung, bestätigte All-ins1.775/1.775. Referenz550 ergibt Gleichstand, einmaliger Hauptpot4.000 zu2.000/2.000. Kein Chipverlust. Keine echte iPhone-/Safari-/physische Haptik-/Gruppen-/Lastabnahme; optische Endbewertung durch Nutzer.
+
+## Veröffentlichung
+
+[Crosspoke – Testversion1.0](https://crosspoke-test.do-peter.chatgpt.site) erfolgreich aktualisiert. Öffentlich ohne ChatGPT-Anmeldung erhalten; anonyme Start-/Online-Aufrufe HTTP200. Quelle b0c2b094a506bff27cc23e6bde87894a057e033c; Deployment appgdep\_6b100d6c88e88191be85531756c4dc34. Live bestehende Test-Anna/Ben-Partie wiederhergestellt, Chipdarstellung und ausdrücklich erhaltene Einer-Regeln bestätigt. Kein neuer kompletter Live-Mehrclientdurchlauf; dieser Durchlauf fand lokal statt.
+
+Kompatibler Rückkehrstand ist diese neue Version; ältere Engineversion13 darf nach Entstehung25er-Räume nicht als unveränderter Rückweg verwendet werden. Rückkehr nur mit Regeln1+2-kompatiblem Build. Unabhängiger Löschzeitplan und bisherige Geräte-/Gruppen-/Last-/Kostenabnahme bleiben separat offen. Render unverändert.
 </content>
 </page>
 

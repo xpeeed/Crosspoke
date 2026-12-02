@@ -1,5 +1,5 @@
 # Umsetzungsprompt – Crosspoke Gameplay 002
-Fassung 1 · 02.12.2026 · Zur ausdrücklichen Nutzerfreigabe. Noch nicht ausführen.
+Fassung 1 · 02.12.2026 · Vom Nutzer ausdrücklich mit „Freigegeben“ bestätigt. Umsetzung/Prüfung/Veröffentlichung abgeschlossen. Nachfolgender Originalauftrag bleibt als Nachweis erhalten.
 
 ## 1. Ziel, Bestand und Umfang
 
