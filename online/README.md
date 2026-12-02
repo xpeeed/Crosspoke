@@ -1,3 +1,11 @@
+## Gameplay 002 – Ergänzung E1 abgeschlossen · 02.12.2026
+
+E1 ausdrücklich freigegeben, umgesetzt, geprüft und auf derselben öffentlichen Testversion1.0 veröffentlicht: https://crosspoke-test.do-peter.chatgpt.site . Werte25grün/100schwarz/200blau/500violett; nominaler Startmix vor Blinds Quick8/4/2/0, Standard8/4/2/2, Deep8/4/2/6. Vorräte exakt aus Basismix, Einsätze kompakt; kein persistiertes Inventar. Regeln/Startwerte/Engine/Service/Offline und Legacy-Beträge unverändert.
+
+44/44 Tests, bestehende drei Prüfskripte und Build bestanden; responsive Fixtures und echte lokale Zweiclient-Quick-Partie mit Startblinds, Chipknopf/Call und Reload geprüft. Live bestehende Partie nach Reload erhalten. Keine echte Geräte-/Gruppen-/Haptik-/Lastabnahme. Bericht docs/PRUEFBERICHT-GAMEPLAY-002-E1-2026-12-02.md.
+
+Sites-Version15, Quelle1be308f21b17c8dc1f8ef72669fd68e4e663f8d4, Deployment appgdep_6b1018ff78bc81919257aeb32644d061 succeeded. Vision https://app.notion.com/p/42af73ae951f81deb1e3d69a023c75a2 bestätigt/umgesetzt; Change Log https://app.notion.com/p/42af73ae951f81a0bae6d50d4b61db9f . Render unverändert. Frühere offene E1-Freigaben unten sind Historie.
+
 ## Aktueller Stand – Gameplay 002 · 02.12.2026
 
 Öffentlich ohne ChatGPT-Anmeldung; Spiel-Sitzkennung weiterhin erforderlich und nur im HTTPS-JSON-Inhalt. Neue Räume nutzen explizit chipRules2/chipUnit25, Bestandsräume ohne beide Felder weiterLegacy1 auch nach Revanche. online/chips.mjs enthält gemeinsame Stückelung/Farben/Validierung. Kein endliches Chipinventar und keine SQL-Migration. Neben bestehenden Tests tests/chips.test.mjs ausführen.

@@ -1,5 +1,5 @@
 # Ergänzender Umsetzungsprompt – Gameplay 002: Chipwerte und Startmix
-Ergänzung E1 · 02.12.2026 · Zur ausdrücklichen Freigabe. Noch nicht umsetzen.
+Ergänzung E1 · 02.12.2026 · Ausdrücklich freigegeben, umgesetzt, geprüft und veröffentlicht. Prüfbericht: docs/PRUEFBERICHT-GAMEPLAY-002-E1-2026-12-02.md.
 
 ## Ziel und verbindliche Ausgangslage
 

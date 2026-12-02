@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-02",
+  "url": "https://crosspoke-test.do-peter.chatgpt.site",
+  "site_id": "appgprj_6b088e014a708191901daa5359dc984d",
+  "version": 15,
+  "source_sha": "1be308f21b17c8dc1f8ef72669fd68e4e663f8d4",
+  "deployment_id": "appgdep_6b1018ff78bc81919257aeb32644d061",
+  "status": "succeeded",
+  "archive_sha256": "a816933aeb61be31ae2708985da01dd01fe3b04b98ae208f9ef7eb56c73c1af8",
+  "files_sha256": {
+    "online/chips.mjs": "b335bea39beb55a2e97b0fc489de1d1c775efb1a00db3f6152e613f481213a2c",
+    "online/table-view.mjs": "a7b69949d0df2be19b356462f902615a5686bd6528a3d6f55b8d8d29cd8feac0",
+    "online/table-qa.mjs": "7f7e3a44b2f7a74dad5bea16f59a24939c0e0fde9c53d9c52a8e506048f57409",
+    "tests/chips.test.mjs": "93bd896bfc974dbe8c46cb54f1822402f9cc7210992fca172207b400afb13a79",
+    "tests/table-ui.test.mjs": "d6bb59cfe1028e1abd218f158246d8bbc9a9e95ea4b2c6d3655b4534e2008868",
+    "online/artifact/dist/server/index.js": "2f19064a8f78f2159ff292cc79420e556d6e7403403f65269f51b6a4b571137e"
+  }
+}

@@ -1,3 +1,11 @@
+## Gameplay 002 – Ergänzung E1 abgeschlossen · 02.12.2026
+
+E1 ausdrücklich freigegeben, umgesetzt, geprüft und auf derselben öffentlichen Testversion1.0 veröffentlicht: https://crosspoke-test.do-peter.chatgpt.site . Werte25grün/100schwarz/200blau/500violett; nominaler Startmix vor Blinds Quick8/4/2/0, Standard8/4/2/2, Deep8/4/2/6. Vorräte exakt aus Basismix, Einsätze kompakt; kein persistiertes Inventar. Regeln/Startwerte/Engine/Service/Offline und Legacy-Beträge unverändert.
+
+44/44 Tests, bestehende drei Prüfskripte und Build bestanden; responsive Fixtures und echte lokale Zweiclient-Quick-Partie mit Startblinds, Chipknopf/Call und Reload geprüft. Live bestehende Partie nach Reload erhalten. Keine echte Geräte-/Gruppen-/Haptik-/Lastabnahme. Bericht docs/PRUEFBERICHT-GAMEPLAY-002-E1-2026-12-02.md.
+
+Sites-Version15, Quelle1be308f21b17c8dc1f8ef72669fd68e4e663f8d4, Deployment appgdep_6b1018ff78bc81919257aeb32644d061 succeeded. Vision https://app.notion.com/p/42af73ae951f81deb1e3d69a023c75a2 bestätigt/umgesetzt; Change Log https://app.notion.com/p/42af73ae951f81a0bae6d50d4b61db9f . Render unverändert. Frühere offene E1-Freigaben unten sind Historie.
+
 ## Gameplay 002 – Ergänzung E1 zur Freigabe · 02.12.2026
 
 Nutzer beauftragt Aufnahme und ergänzenden Prompt, keine Umsetzung. E1 in https://app.notion.com/p/42af73ae951f81deb1e3d69a023c75a2 und docs/konzept/Gameplay-002-Ergaenzung-E1.md: Werte25grün/100schwarz/200blau/500violett, kein50er/1.000er, StartmixQuick8/4/2/0,Standard8/4/2/2,Deep8/4/2/6 vor Blinds. Rein deterministische virtuelle Vorratsmischung ab Basismix, automatische Wechselzerlegung, kompakte Einsätze. Regeln/ChipUnit/Startwerte und laufende Partien bleiben unverändert. Kein Codeupdate, keine Tests/Veröffentlichung. Fassung1 bleibt veröffentlicht; Status Teilweise umgesetzt/Vorschlag bezieht sich auf offene E1-Freigabe. Render unverändert.

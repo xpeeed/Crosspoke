@@ -1,4 +1,4 @@
-Here is the result of "fetch" for the Page with URL https://app.notion.com/p/42af73ae951f81deb1e3d69a023c75a2 as of 2026-12-02T13:01:28.870Z:
+Here is the result of "fetch" for the Page with URL https://app.notion.com/p/42af73ae951f81deb1e3d69a023c75a2 as of 2026-12-02T13:15:18.203Z:
 <page url="https://app.notion.com/p/42af73ae951f81deb1e3d69a023c75a2" icon="🎲">
 <ancestor-path>
 <parent-data-source url="collection://429f73ae-951f-8197-96c6-000b602c269d" name="Crosspoke – Vision Board"/>
@@ -8,17 +8,21 @@ Here is the result of "fetch" for the Page with URL https://app.notion.com/p/42a
 <ancestor-5-page url="https://app.notion.com/p/fb4d8127bc5f4155a3312e2046a26377" title="Work "/>
 </ancestor-path>
 <properties>
-{"Bereich":"Online","Freigabe":"Vorschlag","Horizont":"Short-Term","Name":"Gameplay 002","Quelle":"https://app.notion.com/p/429f73ae951f814e898dc202ddf13b11","Status":"Teilweise umgesetzt","url":"https://app.notion.com/p/42af73ae951f81deb1e3d69a023c75a2"}
+{"Bereich":"Online","Freigabe":"Bestätigt","Horizont":"Short-Term","Name":"Gameplay 002","Quelle":"https://app.notion.com/p/429f73ae951f814e898dc202ddf13b11","Status":"Umgesetzt","url":"https://app.notion.com/p/42af73ae951f81deb1e3d69a023c75a2"}
 </properties>
 <iconMetadata>{"type":"emoji","emoji":"🎲"}</iconMetadata>
 <content>
+## Ergänzung E1 freigegeben · <date start="2026-12-02" />
+
+Nutzer hat den konkreten ergänzenden Prompt E1 mit „Freigegeben“ bestätigt. Umsetzung und anschließende Aktualisierung derselben öffentlichen Testseite beauftragt. Ergänzung E1 umgesetzt, geprüft und auf derselben öffentlichen Testseite veröffentlicht; Nachweis am Seitenende. Frühere ausstehende E1-Freigaben sind historische Planungsstände.
+
 ## Ergänzungsauftrag: kleinere Chipwerte und ausgewogener Vorrat · <date start="2026-12-02" />
 
 Nutzer möchte die zuletzt besprochene Empfehlung in Gameplay002 aufnehmen und einen ergänzenden Prompt erstellen. Vereinbarte Richtung:25grün,100schwarz,200blau,500violett für alle Presets; kein50er/1.000er. Startwerte bleiben Quick1.000,Standard2.000,Deep4.000. Nominaler Startmix vor Blinds: Quick8×25+4×100+2×200; Standard zusätzlich2×500; Deep zusätzlich6×500.
 
 Nicht nur1.000er durch500er ersetzen: Der verfügbare Vorrat soll aus einem ausgewogenen Basismix exakt neu berechnet werden. Einsätze bleiben kompakt zerlegt, Wechselgeld automatisch, keine endlichen Inventare. Bereits abgezogene Blinds nicht doppelt darstellen. Kleinste Einheit25 und vorhandene Legacy-Regeln bleiben unverändert.
 
-Vollständiger ergänzender Prompt E1 unten hinterlegt. <b>Nur Planung beauftragt; E1 noch nicht zur Umsetzung freigegeben.</b> Fassung1 bleibt als bereits umgesetzter und veröffentlichter Stand erhalten.
+Vollständiger ergänzender Prompt E1 unten hinterlegt. <b>Historischer Planungsstand: E1 wurde anschließend ausdrücklich freigegeben und umgesetzt.</b> Fassung1 bleibt als bereits umgesetzter und veröffentlichter Stand erhalten.
 
 ## Fassung 1 freigegeben · <date start="2026-12-02" />
 
@@ -290,6 +294,14 @@ Dieser ergänzende Prompt E1 bedarf eigener ausdrücklicher Nutzerfreigabe. Die 
 
 Kompatiblen Regeln1+2-Rückkehrstand bewahren; ältere Engineversion13 bleibt ungeeignet für25er-Räume. Prompt E1, Freigabe, tatsächliche Umsetzung, Prüfbericht und Veröffentlichung in Gameplay002 getrennt von bereits erledigter Fassung1 dokumentieren. Frühere Fassung1 und deren Nachweise nicht überschreiben. Mac/GitHub/Notion-Snapshot/HANDOVER/Zusammenfassung abgleichen, Change Log erst den wirklichen Fortschritt melden. Render unverändert; Commits \[skip render\].
 </toggle>
+
+## Ergänzung E1 abgeschlossen · <date start="2026-12-02" />
+
+Ausdrücklich freigegeben, umgesetzt, geprüft und veröffentlicht. Chipwerte jetzt 25 grün / 100 schwarz / 200 blau / 500 violett; keine 50er/1.000er-Scheiben. Ausgewogener nominaler Mix vor Blinds (Anzahlen 25/100/200/500): Quick 8/4/2/0, Standard 8/4/2/2, Deep 8/4/2/6. Vorräte exakt aus Basismix berechnet, Einsätze kompakt zerlegt; keine persistierten Inventare. Startwerte, Engine, Server, Regeln, Legacy-Beträge und Offline unverändert.
+
+44/44 Tests einschließlich bestehender 400 generierter Turniere bestanden; bestehende Fragen-/Synchronitäts-/Wiederherstellungsprüfungen und Build bestanden. Synthetische Ansichten 2/4/8 Spieler, Desktop/Handy/320px/Querformat/200%-Schrift geprüft. Echte lokale Zweiclient-Quick-Partie: Startblinds 975/950, +200 wählt Ziel300 mit Nachzahlung275, Call250 führt Pot600 und je700 Vorrat herbei; Reload ohne Doppelbuchung. Live bestehende Partie nach Reload mit gleichen Beträgen und neuer Mischung bestätigt. Keine neue echte Geräte-, Gruppen-, Haptik- oder Lastabnahme.
+
+[Testversion 1.0 öffnen](https://crosspoke-test.do-peter.chatgpt.site) – bestehende öffentliche URL, keine ChatGPT-Anmeldung. Sites-Version15, Quelle 1be308f21b17c8dc1f8ef72669fd68e4e663f8d4, Deployment appgdep\_6b1018ff78bc81919257aeb32644d061: succeeded. Regeln1+2-kompatibler Rückkehrstand bleibt erforderlich. Prüfbericht lokal: docs/[PRUEFBERICHT-GAMEPLAY-002-E1-2026-12-02.md](http://PRUEFBERICHT-GAMEPLAY-002-E1-2026-12-02.md). Render unverändert.
 </content>
 </page>
 
