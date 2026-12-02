@@ -1,3 +1,11 @@
+## Spieltisch 001 – Idee und Prompt Fassung 1 · 02.12.2026
+
+Besprochene Idee auf Nutzerauftrag in https://app.notion.com/p/42af73ae951f8185a529f6ec0e1ae089 hinterlegt. Online-Spieltisch: Desktop ringsum, eigener Platz unten; Smartphone platzsparend mit voller Inhaltsbreite. Pro Phase aktueller zentraler Inhalt, persönliche Rückblätterfunktion ohne Serveraktion; Einheit/Genauigkeit dauerhaft. Pot zentral, Rundeneinsätze am Sitz, D/SB/BB nach Serverpositionen, goldener umlaufender Zugrahmen mit Text/Reduced Motion.
+
+Konkreter vollständiger Prompt unter Definition/Prompt und docs/konzept/Spieltisch-001-Umsetzungsprompt.md ausgearbeitet, noch NICHT freigegeben. Neue mobile Konkretisierung im Prompt als Vorschlag: obere Gegnerplätze maximal vier Spalten bei 390 px, drei bei 320 px; bei großer Schrift weniger. Existierende Positions-/Inhaltsdaten ausreichend. Stichwerks lokale SVG-Ringlogik gelesen (3 s linear, Zeitbasis erhalten), keine neue Live-/Gerätebeobachtung. Quellcodebeobachtung und Gestaltungsvorschlag getrennt.
+
+Nur Dokumentation; Online-/Offline-Code, Daten, Assets und Sites unverändert. Keine Spieltests oder Veröffentlichung für diesen Schritt. Erst ausdrückliche Freigabe dieser Fassung erlaubt Umsetzung. Render unverändert. Testlink: https://crosspoke-test.do-peter.chatgpt.site .
+
 ## Live-Mehrclientprüfung abgeschlossen · 01.12.2026
 
 Nach ausdrücklicher Nutzerzustimmung normale ChatGPT-Anmeldung im zweiten Browser bestätigt. Zwei unabhängige Browser auf veröffentlichter Site: Einladung, private Schätzungen 2737/0 zur Golden Gate Bridge, Pause, Reload, gemeinsame Fortsetzung, All-in und einmaliger Hauptpot 2.000 Chips an Test Anna bis Turniersieg bestanden. Stale-Fortsetzen korrekt abgewiesen, nach Laden des aktuellen Stands angenommen. Kein Bypass-Token verwendet. Der zuvor offene zweite Live-Anmeldeschritt ist erledigt. Screenshotbelege im outputs-Ordner. Noch offen: reale Geräte-/Gruppen- und größere Last-/Kostenabnahme sowie unabhängig garantierter Löschzeitplan. Sieben Tage Zugangsfrist und Bereinigung bei API-Zugriffen implementiert; kein bestätigter Cron-Auslöser.

@@ -20,3 +20,7 @@ Aktuell Interface 002 (Short-Term), docs/konzept/Interface-002.md und https://ap
 ## Gameplay 001 seit 01.12.2026
 
 Vollständiger Umsetzungsprompt Fassung 1 auf Nutzerantwort „leg los“ freigegeben. Online-Implementierung unter online/; zusätzlich `node --test tests/online*.test.mjs` und `node online/build.mjs` ausführen. site/.openai/hosting.json nutzt jetzt Worker/D1-Bindung DB; aktive Offline-HTML-/Daten-Synchronität weiter bewahren. online/artifact/ ist reproduzierbar und ignoriert. Vor Veröffentlichung README und aktuellen Gameplay-Prüfbericht lesen. Bestehende Sites-Anmeldung erhalten; Spiel-Sitzkennung ausschließlich im HTTPS-JSON-Inhalt, nicht in URL/Authorization/Logs. Keine SIWC-Bypass-Tokens ohne ausdrücklichen separaten Auftrag. Neue Online-Spiele /online?new=1, Fortsetzen /online. Physische Ablaufbereinigung bei API-Zugriffen; unabhängiger Cron-Auslöser nicht bestätigt. Keine automatisch sekundengenaue Datenlöschung oder Geräteabnahme behaupten.
+
+## Aktuelle neue Gestaltung: Spieltisch 001 · 02.12.2026
+
+Idee dokumentiert und konkreter Prompt Fassung 1 ausgearbeitet: docs/konzept/Spieltisch-001-Umsetzungsprompt.md und https://app.notion.com/p/42af73ae951f8185a529f6ec0e1ae089 . Keine Umsetzungsfreigabe. Erst ausdrückliche Freigabe dieser Fassung abwarten. Gilt nur für Online-Spieltisch; kein Regel-/Server-/Offline-/Startseitenumbau.
