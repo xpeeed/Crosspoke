@@ -26,3 +26,5 @@ Vollständiger Umsetzungsprompt Fassung 1 auf Nutzerantwort „leg los“ freige
 Idee dokumentiert und konkreter Prompt Fassung 1 ausgearbeitet: docs/konzept/Spieltisch-001-Umsetzungsprompt.md und https://app.notion.com/p/42af73ae951f8185a529f6ec0e1ae089 . Fassung 1 am 02.12.2026 ausdrücklich mit „Freigegeben“ bestätigt; Umsetzung beauftragt. Gilt nur für Online-Spieltisch; kein Regel-/Server-/Offline-/Startseitenumbau.
 
 Spieltisch 001 seit 02.12.2026 umgesetzt/veröffentlicht. Zusätzlich `node --test tests/table-ui.test.mjs` ausführen. Clientkomposition über online/client-source.mjs, Darstellung online/table-view.mjs und online/table.css; keine Handbearbeitung des generierten online/artifact/. Prüfbericht docs/PRUEFBERICHT-SPIELTISCH-001-2026-12-02.md. Vorherige reine Konzeptaussagen zu Gameplay sind historische Ausgangsstände.
+
+Seit 02.12.2026 auf Nutzerwunsch öffentlicher Zugang wie Stichwerk (Sites access_mode public). ChatGPT-Anmeldung zum Spielen nicht erforderlich. Diesen Zugang bei Updates bewahren. Nachweis docs/ZUGANG.md.
