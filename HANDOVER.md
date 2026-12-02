@@ -1,3 +1,13 @@
+## Spieltisch 001 – umgesetzt und veröffentlicht · 02.12.2026
+
+Fassung 1 ausdrücklich mit „Freigegeben“ bestätigt. Online-Spieltisch mit stabilen ringsum angeordneten Desktop-Sitzen, kompaktem mobilem Gegnerraster, zentralem Pot/Inhaltsreiter, D/SB/BB-Chips und goldenem umlaufendem Zugrahmen umgesetzt. Persönliche Auswahl bleibt über Polls/eigene Aktionen; neue Inhalte wählen neueste Seite. Einheit und nötige Genauigkeit immer sichtbar. Eigene Schätzung/Setzaktionen unten; weitere Aktionen aufklappbar, Fehler sichtbar.
+
+Drei bestehende Prüfskripte, 28 Online-/Clienttests und Build bestanden. Browser-Fixtures 2/4/8 bei Desktop/Handy sowie 320 px, Querformat und 200%-Schrift; echte lokale Zweiclient-Partie mit Pause, Check/Call/Raise/All-in bis 4.000-Chip-Auszahlung. Verbindungsabbruch und Rückkehr erhalten Tisch/Entwurf. Live über normale bestehende Anmeldung neue Ansicht und erhaltene vorige Partie bestätigt. Kein neuer kompletter Live-Mehrclientdurchlauf und keine echte iPhone-/Safari-/Gruppen-/Haptik-/Lastabnahme.
+
+Sites erfolgreich: https://crosspoke-test.do-peter.chatgpt.site . Sichtbar weiter Testversion 1.0; Zugang und Partien erhalten. Quelle 08b5cf88c15ee616288cd7e772f48709433e51a9; Deployment appgdep_6b0fcf1b02c48191a068c3bfbc5966ed. Vollständiger Bericht docs/PRUEFBERICHT-SPIELTISCH-001-2026-12-02.md. Notion Vision bestätigt/umgesetzt https://app.notion.com/p/42af73ae951f8185a529f6ec0e1ae089 ; Change Log https://app.notion.com/p/42af73ae951f81519721c39470da7514 .
+
+Fragen/Offline-/Startseite/Engine/Server/Auth/Schema unverändert; Render unverändert. Frühere Gameplay-Betriebsgrenzen (unabhängiger Löschzeitplan, reale Geräte/Gruppe, Last/Kosten) bleiben offen. Nachfolgende ausstehende Freigaben sind historische Planungsstände.
+
 ## Spieltisch 001 – Idee und Prompt Fassung 1 · 02.12.2026
 
 Besprochene Idee auf Nutzerauftrag in https://app.notion.com/p/42af73ae951f8185a529f6ec0e1ae089 hinterlegt. Online-Spieltisch: Desktop ringsum, eigener Platz unten; Smartphone platzsparend mit voller Inhaltsbreite. Pro Phase aktueller zentraler Inhalt, persönliche Rückblätterfunktion ohne Serveraktion; Einheit/Genauigkeit dauerhaft. Pot zentral, Rundeneinsätze am Sitz, D/SB/BB nach Serverpositionen, goldener umlaufender Zugrahmen mit Text/Reduced Motion.

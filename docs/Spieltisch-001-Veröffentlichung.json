@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-02",
+  "sourceCommit": "08b5cf88c15ee616288cd7e772f48709433e51a9",
+  "deployment": "appgdep_6b0fcf1b02c48191a068c3bfbc5966ed",
+  "status": "succeeded",
+  "url": "https://crosspoke-test.do-peter.chatgpt.site",
+  "sha256": {
+    "online/client.html": "5b15289b2cb110b175b69b41dd24fc7f5c449968fe9c2f9536931c010ceec872",
+    "online/client-source.mjs": "f2a4ef562bfc315c381492b5737cb6397475f09e5b44ab01fece33135c24bcca",
+    "online/table-view.mjs": "e7fc24ff5c076fca32dd8c6779eeb0c0106f3c570709b7e65dfa4363d0f271e0",
+    "online/table.css": "04ac41fd441e4b6485c0a5dce139bf0a179b08b943fba746fe93b71823fd90d4",
+    "online/build.mjs": "079bbb8ee008d11fb6297877af2a60cd5f48963a8d8f85df8fdab947677d0fb1",
+    "online/artifact/dist/server/index.js": "6228583b985cfcb15c0c087c19f1c00dad2ba22775eef497f6ae316285d90e4b"
+  },
+  "notionVision": "https://app.notion.com/p/42af73ae951f8185a529f6ec0e1ae089",
+  "notionChangelog": "https://app.notion.com/p/42af73ae951f81519721c39470da7514"
+}

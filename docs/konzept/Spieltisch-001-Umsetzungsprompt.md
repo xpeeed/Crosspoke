@@ -1,5 +1,5 @@
 # Umsetzungsprompt – Crosspoke Spieltisch 001
-Fassung 1 · 02.12.2026 · Vorschlag zur ausdrücklichen Nutzerfreigabe. Noch nicht ausführen.
+Fassung 1 · 02.12.2026 · Vom Nutzer ausdrücklich mit „Freigegeben“ bestätigt. Umsetzung und Veröffentlichung abgeschlossen; ursprünglicher Prompttext bleibt als Auftragsnachweis erhalten.
 
 ## Ziel, Ausgangslage und Umfang
 Gestalte ausschließlich den Spieltisch der bestehenden Crosspoke-Online-Testversion als gut lesbaren Quiz-Pokertisch. Aktive Mac-Kopie: /Users/peterdo/Documents/ChatGPT/Codex-Gamification/Codex Crosspoke. Lies AGENTS.md, vollständige Projektanweisungen, aktuellen HANDOVER und Zusammenfassung, Spieltisch 001, online/client.html, online/engine.mjs und bisherigen Gameplay-Prüfbericht. Vor Änderungen aktuellen Mac-/GitHub-/Sites-Stand abgleichen.

@@ -1,4 +1,4 @@
-Here is the result of "fetch" for the Page with URL https://app.notion.com/p/42af73ae951f8185a529f6ec0e1ae089 as of 2026-12-02T06:38:15.563Z:
+Here is the result of "fetch" for the Page with URL https://app.notion.com/p/42af73ae951f8185a529f6ec0e1ae089 as of 2026-12-02T07:58:40.665Z:
 <page url="https://app.notion.com/p/42af73ae951f8185a529f6ec0e1ae089" icon="♠️">
 <ancestor-path>
 <parent-data-source url="collection://429f73ae-951f-8197-96c6-000b602c269d" name="Crosspoke – Vision Board"/>
@@ -8,10 +8,14 @@ Here is the result of "fetch" for the Page with URL https://app.notion.com/p/42a
 <ancestor-5-page url="https://app.notion.com/p/fb4d8127bc5f4155a3312e2046a26377" title="Work "/>
 </ancestor-path>
 <properties>
-{"Bereich":"Online","Freigabe":"Vorschlag","Horizont":"Short-Term","Name":"Spieltisch 001","Quelle":"https://app.notion.com/p/429f73ae951f814e898dc202ddf13b11","Status":"Zu besprechen","url":"https://app.notion.com/p/42af73ae951f8185a529f6ec0e1ae089"}
+{"Bereich":"Online","Freigabe":"Bestätigt","Horizont":"Short-Term","Name":"Spieltisch 001","Quelle":"https://app.notion.com/p/429f73ae951f814e898dc202ddf13b11","Status":"Umgesetzt","url":"https://app.notion.com/p/42af73ae951f8185a529f6ec0e1ae089"}
 </properties>
 <iconMetadata>{"type":"emoji","emoji":"♠️"}</iconMetadata>
 <content>
+## Fassung 1 freigegeben · <date start="2026-12-02" />
+
+Nutzer hat auf die konkrete Freigabefrage mit „Freigegeben“ zugestimmt. Umsetzung von Spieltisch 001 gemäß Fassung 1 beauftragt. Clientgestaltung umgesetzt, erforderliche Prüfungen bestanden und bestehende Testseite erfolgreich aktualisiert. Aktueller Abschluss siehe unten; frühere Planungsstände bleiben als Historie erhalten. Frühere ausstehende Freigaben sind historisch.
+
 <b><u>Idee</u></b>
 
 Desktop: Mitspieler rings um einen angedeuteten Pokertisch; eigener Platz unten. Smartphone: platzsparende Anordnung nach dem Prinzip von Stichwerk, zentraler Inhalt bleibt gut lesbar. Die konkrete Smartphone-Anordnung wird im Prompt als Vorschlag festgelegt und vor Umsetzung freigegeben.
@@ -135,7 +139,25 @@ Erst nach ausdrücklicher Freigabe dieser Fassung implementieren. Nach bestanden
 Mac, GitHub, Notion und geprüftes Sites-Artefakt abgleichen. Idee, Prompt, Freigabe, Umsetzung, Prüfung und Veröffentlichung in Spieltisch 001 getrennt pflegen. Change Log nur für tatsächlichen Stand, HANDOVER/Zusammenfassung/Testlink und ehrlichen Prüfbericht aktualisieren. Frühere Gameplay-Betriebsgrenzen wie fehlender unabhängiger Löschzeitplan bleiben davon getrennt und nicht als erledigt markieren.
 </toggle>
 
-Status: Idee hinterlegt und konkrete Fassung 1 ausgearbeitet. Noch keine Codeänderung, neue Assets, Spieltests oder Veröffentlichung. Ausdrückliche Freigabe des Umsetzungsprompts steht aus.
+Historischer Planungsstatus vor der späteren ausdrücklichen Freigabe: Idee und Fassung 1 ausgearbeitet; Umsetzung damals noch offen.
+
+## Umsetzung und Prüfung · <date start="2026-12-02" />
+
+Online-Spieltisch mit Gegnern ringsum am Desktop, kompaktem oberen Raster auf schmalen Ansichten und eigenem Platz unten umgesetzt. Pot zentral, Rundeneinsätze und Chipstände getrennt, D/SB/BB aus Serverpositionen. Lange Namen mobil bis zwei Zeilen, vollständiger Name zugänglich. Benannter Verbindungsindikator.
+
+Persönliche Reiter Frage/H1/H2/Lösung verwenden ausschließlich ausgelieferte Felder. Normale Updates und eigene Aktionen bewahren die Auswahl; neue Hinweise und Hände wählen den neuesten Inhalt. Einheit/Genauigkeit bleiben sichtbar. Eigene Schätzung und bestehende Setz-/All-in-Bedienung darunter; weitere Aktionen aufklappbar, Fehlermeldungen unabhängig sichtbar. Goldener SVG-Zugrahmen mit erhaltener Zeitbasis und statischer Reduced-Motion-Darstellung.
+
+Drei bestehende Prüfskripte bestanden: 186 Fragen, 20 Bildzuordnungen, 744 geschützte Phasenprojektionen, 21 Standalone-Speicherverträge. 21 Online-Tests plus 7 neue Clienttests und Worker-Build bestanden. Engine, Raumdienst, Authentifizierung, Datenbankschema, Fragen und Offline-HTML unverändert.
+
+Browser-Fixtures: 2/4/8 Spieler bei 1280×720 und 390×844, zusätzlich 320×568, 844×390 und 200%-Schrift; keine horizontale Überbreite. Blättern, Tastatur, neue Hinweise, laufender Rahmen nach Neurendern, Pause und simulierte reduzierte Bewegung geprüft. Fixtures sind keine echten Mehrspielerpartien.
+
+Echte lokale Mehrclient-Partie mit getrennten Browserprofilen: private Schätzungen, Check/Call, Erhöhung, H1/H2, unterschiedliche persönliche Ansichten, Pause/Fortsetzen und All-in bis einmaliger Auszahlung von 4.000 Chips bestanden. Revanche setzt Inhalte zurück. Geplanter Verbindungsabbruch erhält Tisch und Eingabeentwurf; Stale-Revision verständlich abgewiesen. Keine echte iPhone-/Safari-, Gruppen-, physische Haptik- oder Lastabnahme.
+
+## Veröffentlichung
+
+[Crosspoke – Testversion 1.0](https://crosspoke-test.do-peter.chatgpt.site) erfolgreich aktualisiert. Bestehende Site und Zugang unverändert. Quelle 08b5cf88c15ee616288cd7e772f48709433e51a9; Deployment appgdep\_6b0fcf1b02c48191a068c3bfbc5966ed. Normal authentifizierter Live-Zugriff über vorhandene Anmeldung erfolgreich: vorhandene Partie wiederhergestellt, neue Tischansicht, Lösung und persönliches Zurückblättern bestätigt. Keine Bypass-Tokens.
+
+Render unverändert. Frühere Gameplay-Betriebsgrenzen (unabhängiger Löschzeitplan, reale Geräte-/Gruppen- und Last-/Kostenabnahme) bleiben offen. Optische Endbewertung durch Nutzer.
 </content>
 </page>
 
