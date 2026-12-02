@@ -32,3 +32,5 @@ Seit 02.12.2026 auf Nutzerwunsch öffentlicher Zugang wie Stichwerk (Sites acces
 ## Gameplay 002 seit 02.12.2026
 
 Fassung1 ausdrücklich freigegeben und veröffentlicht. Neue Räume chipRules2/chipUnit25, fehlende beide Merkmale Legacy1. Nie bestehende Räume/Restchips still umrechnen. Gemeinsames online/chips.mjs für Regeln, Validierung und Darstellung; zusätzlich `node --test tests/chips.test.mjs` ausführen. Vollständige Pflichtprüfung `node --test tests/online*.test.mjs tests/table-ui.test.mjs tests/chips.test.mjs`. Alte Sites-Version13 ist für bereits vorhandene25er-Räume kein kompatibler Rollback; mindestens Regeln1+2 unterstützenden Stand nutzen. Details/Rückkehr docs/PRUEFBERICHT-GAMEPLAY-002-2026-12-02.md.
+
+Gameplay002-Ergänzung E1 seit02.12.2026 als konkreter Prompt zur Freigabe: docs/konzept/Gameplay-002-Ergaenzung-E1.md. Vier kleinere Werte und ausgewogener Startmix. Noch NICHT zur Umsetzung freigegeben; Fassung1 bleibt aktueller veröffentlichter Stand.

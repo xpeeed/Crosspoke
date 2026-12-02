@@ -1,3 +1,7 @@
+## Gameplay 002 – Ergänzung E1 zur Freigabe · 02.12.2026
+
+Nutzer beauftragt Aufnahme und ergänzenden Prompt, keine Umsetzung. E1 in https://app.notion.com/p/42af73ae951f81deb1e3d69a023c75a2 und docs/konzept/Gameplay-002-Ergaenzung-E1.md: Werte25grün/100schwarz/200blau/500violett, kein50er/1.000er, StartmixQuick8/4/2/0,Standard8/4/2/2,Deep8/4/2/6 vor Blinds. Rein deterministische virtuelle Vorratsmischung ab Basismix, automatische Wechselzerlegung, kompakte Einsätze. Regeln/ChipUnit/Startwerte und laufende Partien bleiben unverändert. Kein Codeupdate, keine Tests/Veröffentlichung. Fassung1 bleibt veröffentlicht; Status Teilweise umgesetzt/Vorschlag bezieht sich auf offene E1-Freigabe. Render unverändert.
+
 ## Gameplay 002 – freigegeben, umgesetzt und veröffentlicht · 02.12.2026
 
 Nutzer hat Fassung1 ausdrücklich mit „Freigegeben“ bestätigt. Neue Online-Räume Einheit25;25grün/100schwarz/500violett/1.000gelb, automatische Stückelung, farbige Vorräte/Einsätze, Regler/Zahlenfeld/Chipknöpfe. Server validiert Stückelung und verteilt Pots/Restchips in kleinster Einheit. Bestehende Räume ohne Merkmale bleiben Legacy1 samt alten Lobbys/Revanchen; keine Rundung/Migration. Mobile Kompaktansicht mit vollständigen Details.
