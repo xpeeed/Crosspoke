@@ -1,3 +1,7 @@
+## Gameplay 002 – Prompt Fassung 1 zur Freigabe · 02.12.2026
+
+Vollständiger Prompt unter Definition/Prompt in https://app.notion.com/p/42af73ae951f81deb1e3d69a023c75a2 und docs/konzept/Gameplay-002-Umsetzungsprompt.md. Neue Nutzeranforderung: unterschiedliche pokerorientierte Farben je Chipwert. Konkrete Freigabevorschläge:25 grün/100 schwarz/500 violett/1.000 gelb; neue Räume kleinste Einheit25 einschließlich Potteilung; vorhandene Räume bleiben Legacy1; virtuelle automatische Stückelung statt endlichem Inventar; Regler/Zahlenfeld/Chipknöpfe und sichtbare Einsatz-/Vorratsgruppen. Referenzen BetMGM/TDA geprüft, Farbschema keine universelle Norm, keine neue audiovisuelle/physische Beobachtung. Prüf-/Kompatibilitäts-/Rollback-/Veröffentlichungsplan enthalten. Status Zu besprechen/Vorschlag, noch KEINE Umsetzungsfreigabe. Nur Dokumentation, keine Spieltests/Code-/Sites-/Renderänderung. Öffentlicher Testlink unverändert.
+
 ## Gameplay 002 – Chipidee separat geführt · 02.12.2026
 
 Nummern im Vision Board geprüft: Gameplay 001 war belegt, Gameplay 002 frei. Auf Nutzerkorrektur Chipstückelung und sichtbare Einsatzstapel als eigenen Eintrag Gameplay 002 angelegt: https://app.notion.com/p/42af73ae951f81deb1e3d69a023c75a2 . Den zuvor eingefügten Ideenabschnitt aus Gameplay 001 entfernt, dessen ursprüngliche Inhalte/Status erhalten. Gameplay 002: Short-Term / Zu besprechen / Nur Konzept. Lokal docs/konzept/Gameplay-002-Chipmechanik-Idee.md. Keine Umsetzung, Tests oder Veröffentlichung; Code/Sites/Render unverändert.
