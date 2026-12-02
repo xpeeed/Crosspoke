@@ -1,3 +1,7 @@
+## Gameplay 002 – Chipidee separat geführt · 02.12.2026
+
+Nummern im Vision Board geprüft: Gameplay 001 war belegt, Gameplay 002 frei. Auf Nutzerkorrektur Chipstückelung und sichtbare Einsatzstapel als eigenen Eintrag Gameplay 002 angelegt: https://app.notion.com/p/42af73ae951f81deb1e3d69a023c75a2 . Den zuvor eingefügten Ideenabschnitt aus Gameplay 001 entfernt, dessen ursprüngliche Inhalte/Status erhalten. Gameplay 002: Short-Term / Zu besprechen / Nur Konzept. Lokal docs/konzept/Gameplay-002-Chipmechanik-Idee.md. Keine Umsetzung, Tests oder Veröffentlichung; Code/Sites/Render unverändert.
+
 ## Neue Gameplay-001-Idee: Chipstückelung · 02.12.2026
 
 Im bestehenden Vision-Board-Eintrag https://app.notion.com/p/429f73ae951f814e898dc202ddf13b11 offene Idee zu festen Chipwerten/Setzschritten und sichtbaren Einsatzstapeln ergänzt. Aktuell bereits Mindest-Raise und Stackgrenzen, aber Einer-Schritte. Beispielstückelung 25/100/500/1.000 nur Vorschlag; Auswirkungen auf geteilte Pots, Restchips, All-in und laufende Partien vor Prompt klären. Keine neue Regel-/Umsetzungsfreigabe. Lokal docs/konzept/Gameplay-001-Chipmechanik-Idee.md; Code/Sites/Render unverändert. Keine Spieltests für Dokumentation.
