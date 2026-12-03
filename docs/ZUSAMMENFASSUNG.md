@@ -1,3 +1,7 @@
+## Bot Game 001 – eigene Benennung · 03.12.2026
+
+Auf Nutzerwunsch heißt der bereits angelegte Bot-Vision-Eintrag jetzt Bot Game 001: https://app.notion.com/p/42bf73ae951f8131931cfce31e67d221 . Idee und vollständiger Prompt dort erhalten, weiterhin Vorschlag/Zu besprechen ohne Umsetzungsfreigabe. Frühere Bezeichnung Gameplay003 und entsprechende lokale Dateinamen sind Historie; bestehende Prompt-/Snapshotdateien inhaltlich aktualisiert. Keine Spielcode-/Sites-/Renderänderung.
+
 ## Gameplay 003 – Solo-Testbots zur Freigabe · 03.12.2026
 
 Nutzer möchte allein gegen Bots testen. Vision https://app.notion.com/p/42bf73ae951f8131931cfce31e67d221 neu angelegt, Nummer003 zuvor frei. Vollständiger Prompt Fassung1: docs/konzept/Gameplay-003-Testbots-Umsetzungsprompt.md. Vorschlag: eigener Solo-Testmodus im bestehenden Online-System,1Mensch+1–7 Testbots, Default3/Quick; generische sichtbare Schätzheuristiken ohne verborgene Lösung/fremde Schätzwerte, einfache Risikostile, serverseitig kontrollierte Einzelaktionen beim authentifizierten Poll, CAS/Replay/Reload/Pause und Hoststeuerung erhalten. Keine externe KI, keine gemischten Mehrmenschen-Boträume. Konkrete Informations-/Kompatibilitäts-/Prüf- und Veröffentlichungsgrenzen im Prompt. Status Zu besprechen/Vorschlag, Promptfreigabe offen. Keine Spielcodeänderung, Spieltests oder Veröffentlichung; bestehende öffentliche URL https://crosspoke-test.do-peter.chatgpt.site unverändert. Render unverändert.

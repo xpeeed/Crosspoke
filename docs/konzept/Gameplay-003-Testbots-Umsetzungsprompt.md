@@ -1,10 +1,10 @@
-# Umsetzungsprompt – Crosspoke Gameplay 003: allein mit Testbots
+# Umsetzungsprompt – Crosspoke Bot Game 001: allein mit Testbots
 Fassung1 · 03.12.2026 · Zur ausdrücklichen Nutzerfreigabe. Noch nicht implementieren oder veröffentlichen.
 
 ## 1. Ziel und geprüfter Bestand
 Ermögliche dem Nutzer, Crosspokes aktuelle Online-Spieloberfläche allein gegen1–7 klar markierte Testbots zu spielen, um Tischansicht, Schätzung, Setzen, Hinweise, All-ins, Pots und Wiederherstellung ohne weitere Menschen zu testen. Keine kostenpflichtige KI oder neue Infrastruktur.
 
-Aktive Kopie /Users/peterdo/Documents/ChatGPT/Codex-Gamification/Codex Crosspoke. Vor Umsetzung AGENTS.md, vollständige Projektanweisungen, HANDOVER/Zusammenfassung, Gameplay003, Spieltisch002 und Gameplay002/E1-Prüfberichte lesen; Mac/GitHub/Sites abgleichen. Bisher keine Bots. Engine hat normale Spieler/Commands, Service authentifiziert menschliche Sitze per Token und speichert Raumzustand mit CAS; Clients pollen. Start verlangt derzeit mindestens2 bereite Spieler. Vorhandene View filtert verborgene Hinweise/Lösung und andere Schätzungen. Darauf aufbauen.
+Aktive Kopie /Users/peterdo/Documents/ChatGPT/Codex-Gamification/Codex Crosspoke. Vor Umsetzung AGENTS.md, vollständige Projektanweisungen, HANDOVER/Zusammenfassung, Bot Game 001, Spieltisch002 und Gameplay002/E1-Prüfberichte lesen; Mac/GitHub/Sites abgleichen. Bisher keine Bots. Engine hat normale Spieler/Commands, Service authentifiziert menschliche Sitze per Token und speichert Raumzustand mit CAS; Clients pollen. Start verlangt derzeit mindestens2 bereite Spieler. Vorhandene View filtert verborgene Hinweise/Lösung und andere Schätzungen. Darauf aufbauen.
 
 Vorschlag zur Freigabe: eigenständiger Solo-Testmodus im bestehenden Online-System, genau1 Mensch plusBots. Normale Menschenräume, Offline und laufende Bestandsräume unverändert. Keine gemischten Mehrmenschen-Boträume, Bots als Ersatz abwesender Menschen, ChatGPT-/LLM-Anbindung oder Bot-Schwierigkeitsstufen in Fassung1. Bots heißen ausdrücklich Testbots, kein Versprechen menschlicher Spielstärke oder Schätzqualität.
 

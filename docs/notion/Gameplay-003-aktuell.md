@@ -1,4 +1,4 @@
-Here is the result of "fetch" for the Page with URL https://app.notion.com/p/42bf73ae951f8131931cfce31e67d221 as of 2026-12-03T13:05:56.131Z:
+Here is the result of "fetch" for the Page with URL https://app.notion.com/p/42bf73ae951f8131931cfce31e67d221 as of 2026-12-03T13:09:07.272Z:
 <page url="https://app.notion.com/p/42bf73ae951f8131931cfce31e67d221" icon="🤖">
 <ancestor-path>
 <parent-data-source url="collection://429f73ae-951f-8197-96c6-000b602c269d" name="Crosspoke – Vision Board"/>
@@ -8,13 +8,13 @@ Here is the result of "fetch" for the Page with URL https://app.notion.com/p/42b
 <ancestor-5-page url="https://app.notion.com/p/fb4d8127bc5f4155a3312e2046a26377" title="Work "/>
 </ancestor-path>
 <properties>
-{"Bereich":"Online","Freigabe":"Vorschlag","Horizont":"Short-Term","Name":"Gameplay 003","Quelle":"https://app.notion.com/p/42bf73ae951f81c4af08e22c121832a5","Status":"Zu besprechen","url":"https://app.notion.com/p/42bf73ae951f8131931cfce31e67d221"}
+{"Bereich":"Online","Freigabe":"Vorschlag","Horizont":"Short-Term","Name":"Bot Game 001","Quelle":"https://app.notion.com/p/42bf73ae951f81c4af08e22c121832a5","Status":"Zu besprechen","url":"https://app.notion.com/p/42bf73ae951f8131931cfce31e67d221"}
 </properties>
 <iconMetadata>{"type":"emoji","emoji":"🤖"}</iconMetadata>
 <content>
 ## Idee: allein gegen Testbots spielen
 
-Nutzerauftrag vom <date start="2026-12-03" />: Crosspoke ohne weitere Menschen testen können. Im Vision Board waren Gameplay001 und002 vorhanden;003 war frei.
+Nutzerauftrag vom <date start="2026-12-03" />: Crosspoke ohne weitere Menschen testen können. Auf Nutzerwunsch als eigener Eintrag „Bot Game 001“ geführt; zuvor vorläufig als Gameplay 003 angelegt. Idee und vollständiger Prompt gehören zu Bot Game 001.
 
 Vorschlag: eigener Einstieg „Mit Bots testen“, ein Mensch plus1–7Testbots, voreingestellt3; gleicheOnline-Regeln, Presets und aktuellerSpieltisch. Testbots schätzen, checken, gehenmit, passen und erhöhen automatisch. Serverseitig, ohne externeKI oder neueInfrastruktur. Bestehende Menschenräume unverändert.
 
@@ -25,7 +25,7 @@ Bezug: <mention url="https://app.notion.com/p/42bf73ae951f81c4af08e22c121832a5">
 <toggle>
 Definition/Prompt – Fassung 1 (zur Freigabe)
 
-# Umsetzungsprompt – Crosspoke Gameplay 003: allein mit Testbots
+# Umsetzungsprompt – Crosspoke Bot Game 001: allein mit Testbots
 
 Fassung1 · 03.12.2026 · Zur ausdrücklichen Nutzerfreigabe. Noch nicht implementieren oder veröffentlichen.
 
@@ -33,7 +33,7 @@ Fassung1 · 03.12.2026 · Zur ausdrücklichen Nutzerfreigabe. Noch nicht impleme
 
 Ermögliche dem Nutzer, Crosspokes aktuelle Online-Spieloberfläche allein gegen1–7 klar markierte Testbots zu spielen, um Tischansicht, Schätzung, Setzen, Hinweise, All-ins, Pots und Wiederherstellung ohne weitere Menschen zu testen. Keine kostenpflichtige KI oder neue Infrastruktur.
 
-Aktive Kopie /Users/peterdo/Documents/ChatGPT/Codex-Gamification/Codex Crosspoke. Vor Umsetzung [AGENTS.md](http://AGENTS.md), vollständige Projektanweisungen, HANDOVER/Zusammenfassung, Gameplay003, Spieltisch002 und Gameplay002/E1-Prüfberichte lesen; Mac/GitHub/Sites abgleichen. Bisher keine Bots. Engine hat normale Spieler/Commands, Service authentifiziert menschliche Sitze per Token und speichert Raumzustand mit CAS; Clients pollen. Start verlangt derzeit mindestens2 bereite Spieler. Vorhandene View filtert verborgene Hinweise/Lösung und andere Schätzungen. Darauf aufbauen.
+Aktive Kopie /Users/peterdo/Documents/ChatGPT/Codex-Gamification/Codex Crosspoke. Vor Umsetzung [AGENTS.md](http://AGENTS.md), vollständige Projektanweisungen, HANDOVER/Zusammenfassung, Bot Game 001, Spieltisch002 und Gameplay002/E1-Prüfberichte lesen; Mac/GitHub/Sites abgleichen. Bisher keine Bots. Engine hat normale Spieler/Commands, Service authentifiziert menschliche Sitze per Token und speichert Raumzustand mit CAS; Clients pollen. Start verlangt derzeit mindestens2 bereite Spieler. Vorhandene View filtert verborgene Hinweise/Lösung und andere Schätzungen. Darauf aufbauen.
 
 Vorschlag zur Freigabe: eigenständiger Solo-Testmodus im bestehenden Online-System, genau1 Mensch plusBots. Normale Menschenräume, Offline und laufende Bestandsräume unverändert. Keine gemischten Mehrmenschen-Boträume, Bots als Ersatz abwesender Menschen, ChatGPT-/LLM-Anbindung oder Bot-Schwierigkeitsstufen in Fassung1. Bots heißen ausdrücklich Testbots, kein Versprechen menschlicher Spielstärke oder Schätzqualität.
 
