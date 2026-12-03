@@ -1,3 +1,7 @@
+## Gameplay 003 – Solo-Testbots zur Freigabe · 03.12.2026
+
+Nutzer möchte allein gegen Bots testen. Vision https://app.notion.com/p/42bf73ae951f8131931cfce31e67d221 neu angelegt, Nummer003 zuvor frei. Vollständiger Prompt Fassung1: docs/konzept/Gameplay-003-Testbots-Umsetzungsprompt.md. Vorschlag: eigener Solo-Testmodus im bestehenden Online-System,1Mensch+1–7 Testbots, Default3/Quick; generische sichtbare Schätzheuristiken ohne verborgene Lösung/fremde Schätzwerte, einfache Risikostile, serverseitig kontrollierte Einzelaktionen beim authentifizierten Poll, CAS/Replay/Reload/Pause und Hoststeuerung erhalten. Keine externe KI, keine gemischten Mehrmenschen-Boträume. Konkrete Informations-/Kompatibilitäts-/Prüf- und Veröffentlichungsgrenzen im Prompt. Status Zu besprechen/Vorschlag, Promptfreigabe offen. Keine Spielcodeänderung, Spieltests oder Veröffentlichung; bestehende öffentliche URL https://crosspoke-test.do-peter.chatgpt.site unverändert. Render unverändert.
+
 ## Spieltisch 002 abgeschlossen · 03.12.2026
 
 Fassung1 ausdrücklich freigegeben, umgesetzt, geprüft und unter https://crosspoke-test.do-peter.chatgpt.site veröffentlicht. Mobiler Sitzring3oben/2links/2rechts/eigener Platzunten; kompakte Felder, exakte Einsätze, untere Bedienleiste, ausklappbares Erhöhen, Leseansicht und Fallback. Runde statt Hand, Sitzfolge/D-SB-BB erhalten. Keine Engine-/Service-/Regel-/Offlineänderung.
