@@ -1,3 +1,9 @@
+## Bot Game 001 abgeschlossen · 03.12.2026
+
+Fassung 1 ausdrücklich freigegeben, umgesetzt, geprüft und auf https://crosspoke-test.do-peter.chatgpt.site veröffentlicht (gleiche Testversion 1.0, intern Sites-Version 18). Einstieg „Mit Bots testen“: ein Mensch plus 1–7 Testbots, voreingestellt 3/Quick. Generische Schätzheuristiken ohne verborgene Lösung oder fremde Schätzungen; einfache Risikostile, serverseitig maximal eine Botaktion pro authentifiziertem Poll, CAS und persistierter Seed/Counter. Pause, Reload, nächste Runde und Beobachten nach eigenem Ausscheiden geprüft. Fortschritt benötigt geöffnete Seite; keine externe KI.
+
+58/58 Tests einschließlich 90 vollständiger Botturniere bestanden; bestehende 400 Engine-Simulationen separat, drei Prüfskripte/Build/Diffprüfung bestanden. Tatsächlicher Browserablauf gegen 1/7 Bots sowie Zweimenschenregression, mobile Browseransicht und Desktop; Live-3-Botraum nach Reload erhalten und pausiert. Keine physische Geräte-/Tastatur-/Haptik-/Balancingabnahme. Bericht docs/PRUEFBERICHT-BOT-GAME-001-2026-12-03.md. Vision https://app.notion.com/p/42bf73ae951f8131931cfce31e67d221 umgesetzt/bestätigt; Change Log https://app.notion.com/p/42bf73ae951f814facccc62bcf274b8d . Render unverändert. Frühere offene Planungsangaben sind Historie.
+
 ## Bot Game 001 – eigene Benennung · 03.12.2026
 
 Auf Nutzerwunsch heißt der bereits angelegte Bot-Vision-Eintrag jetzt Bot Game 001: https://app.notion.com/p/42bf73ae951f8131931cfce31e67d221 . Idee und vollständiger Prompt dort erhalten, weiterhin Vorschlag/Zu besprechen ohne Umsetzungsfreigabe. Frühere Bezeichnung Gameplay003 und entsprechende lokale Dateinamen sind Historie; bestehende Prompt-/Snapshotdateien inhaltlich aktualisiert. Keine Spielcode-/Sites-/Renderänderung.

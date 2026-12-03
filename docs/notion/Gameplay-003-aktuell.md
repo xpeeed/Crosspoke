@@ -1,4 +1,4 @@
-Here is the result of "fetch" for the Page with URL https://app.notion.com/p/42bf73ae951f8131931cfce31e67d221 as of 2026-12-03T13:09:07.272Z:
+Here is the result of "fetch" for the Page with URL https://app.notion.com/p/42bf73ae951f8131931cfce31e67d221 as of 2026-12-03T13:44:14.772Z:
 <page url="https://app.notion.com/p/42bf73ae951f8131931cfce31e67d221" icon="🤖">
 <ancestor-path>
 <parent-data-source url="collection://429f73ae-951f-8197-96c6-000b602c269d" name="Crosspoke – Vision Board"/>
@@ -8,10 +8,14 @@ Here is the result of "fetch" for the Page with URL https://app.notion.com/p/42b
 <ancestor-5-page url="https://app.notion.com/p/fb4d8127bc5f4155a3312e2046a26377" title="Work "/>
 </ancestor-path>
 <properties>
-{"Bereich":"Online","Freigabe":"Vorschlag","Horizont":"Short-Term","Name":"Bot Game 001","Quelle":"https://app.notion.com/p/42bf73ae951f81c4af08e22c121832a5","Status":"Zu besprechen","url":"https://app.notion.com/p/42bf73ae951f8131931cfce31e67d221"}
+{"Bereich":"Online","Freigabe":"Bestätigt","Horizont":"Short-Term","Name":"Bot Game 001","Quelle":"https://app.notion.com/p/42bf73ae951f81c4af08e22c121832a5","Status":"Umgesetzt","url":"https://app.notion.com/p/42bf73ae951f8131931cfce31e67d221"}
 </properties>
 <iconMetadata>{"type":"emoji","emoji":"🤖"}</iconMetadata>
 <content>
+## Fassung 1 freigegeben · <date start="2026-12-03" />
+
+Nutzer hat die vollständige Fassung1 von Bot Game001 ausdrücklich mit „Freigegeben“ bestätigt. Umsetzung, Prüfung und Aktualisierung derselben öffentlichen Testseite beauftragt. Frühere ausstehende Freigaben sind historische Planungsstände. Umsetzung, Prüfung und Veröffentlichung abgeschlossen. Der nachfolgende ursprüngliche Prompt bleibt als Freigabebeleg erhalten; offene Formulierungen darin sind historische Planungsstände.
+
 ## Idee: allein gegen Testbots spielen
 
 Nutzerauftrag vom <date start="2026-12-03" />: Crosspoke ohne weitere Menschen testen können. Auf Nutzerwunsch als eigener Eintrag „Bot Game 001“ geführt; zuvor vorläufig als Gameplay 003 angelegt. Idee und vollständiger Prompt gehören zu Bot Game 001.
@@ -125,7 +129,15 @@ Erst nachausdrücklicherFreigabe dieser vollständigenFassung implementieren. Da
 Rückkehrstrategie beachten: alteSpielstände dürfen keinen unbekanntenBotraum als normalenMenschenraum abarbeiten. VorRelease Kompatibilität/Versionsguard für neueBoträume festlegen und testen; Rückkehr nur aufBot-kompatiblenStand oder nach nachweisbar sicherem Umgang mitvorhandenenTestboträumen. Keine stillenRaumlöschungen/Umrechnungen.
 </toggle>
 
-Nur Planung/Prompt erstellt; keine Spielcodeänderung oder Veröffentlichung.
+## Umsetzung und Veröffentlichung · <date start="2026-12-03" />
+
+Freigegebene Fassung 1 umgesetzt. Einstieg „Mit Bots testen“, 1–7 Testbots (Standard 3), Quick voreingestellt. Serverseitige Einzelaktionen über authentifizierte Polls mit CAS; keine externe KI. Bots erhalten ausschließlich ihre gefilterte Sicht und lesen keine verborgenen Lösungen oder fremden Schätzungen. Pause, Wiederherstellung, explizite nächste Runde und Beobachten nach eigenem Ausscheiden sind enthalten.
+
+Prüfung: 58/58 automatisierte Tests einschließlich 90 vollständiger deterministischer Botturniere (1/3/7 Bots × Quick/Standard/Deep × 10 Seeds). Bestehende Engine-Simulationen (400) separat erhalten. Drei bestehende Prüfskripte, Build und Diffprüfung bestanden. Tatsächlicher lokaler Browserablauf gegen 1 und 7 Bots, Sidepots/All-in, Pause/Reload/nächste Runde/Beobachten sowie normale Zweimenschenpartie geprüft. Mobile Browseransicht 390×844, kleiner Fallback 320×568 und Desktop geprüft; keine physische Handy-/Tastatur-/Haptik- oder Balancingabnahme.
+
+Dieselbe öffentliche [Testversion 1.0](https://crosspoke-test.do-peter.chatgpt.site) aktualisiert, Sites-Version 18, Veröffentlichung erfolgreich. Live ohne Anmeldung: Raum mit 3 Bots erstellt, automatische Schätzungen, eigener Zug und Schätzung 17 Zentimeter nach Reload erhalten, danach pausiert. HTTP 200 anonym bestätigt.
+
+Quelle Sites 0257c04b15a699c981e2871de528e92d8412703f; Deployment appgdep\_6b1171081dec819190df2f42a21f5383. Neue Boträume Schema 2, Menschenräume unverändert Schema 1; frühere Stände verweigern unbekannte Boträume sicher. Rückkehr bevorzugt auf Bot-kompatiblen Stand. Render unverändert. Generische Testbots prüfen Abläufe und Oberfläche, keine menschliche Wissensqualität; Fortschritt benötigt geöffnetes Spiel.
 </content>
 </page>
 

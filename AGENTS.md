@@ -37,3 +37,6 @@ Gameplay002-Ergänzung E1 seit02.12.2026 ausdrücklich freigegeben, umgesetzt un
 
 ## Spieltisch 002 seit03.12.2026
 Fassung1 ausdrücklich freigegeben, umgesetzt und veröffentlicht. Mobile Ringansicht, reservierter eigener Bedienbereich, lokale exklusive Panels und Leseansicht. Code/TablePanels/roundNumber in online/table-view.mjs; keine Engine-/Serveränderung. Prompt docs/konzept/Spieltisch-002-Umsetzungsprompt.md, Bericht docs/PRUEFBERICHT-SPIELTISCH-002-2026-12-03.md. Normal390×844 ohne Seitenscroll; kleine Viewports/große Schrift mit zugänglichem Fallback. Reale OS-Bildschirmtastatur/physische Geräteabnahme offen.
+
+## Bot Game 001 · 03.12.2026
+Solo-Testmodus: Schema 2/mode solo-test/botVersion 1, ein Mensch + 1–7 Bots. Normale Räume Schema 1 erhalten. Botentscheidungen nur aus gefilterter View, Seed/Counter/Plan privat, maximal eine fällige Aktion pro authentifiziertem Poll mit CAS. Keine externe KI. Nächste Runde/Rematch nur nach Menschenschritt; ausgeschiedener Host darf beobachten/fortsetzen, nicht setzen. Rückkehr nur botkompatibel oder sicher verweigern. Bericht docs/PRUEFBERICHT-BOT-GAME-001-2026-12-03.md.

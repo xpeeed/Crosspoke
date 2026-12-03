@@ -41,3 +41,7 @@ body.is-table.large-ui,body.is-table.keyboard-open{height:auto;overflow:auto;min
 @media(max-width:999px){.result-view .table-controls{max-height:34dvh;overflow:auto;overscroll-behavior:contain}.result-view .table-controls .actions{position:sticky;bottom:0;background:#102438;padding:5px 0}.table-player .seat-bet:has(.chip-group):after{letter-spacing:-.03em}}
 
 @media(max-width:999px){.table-player .seat-info{flex-shrink:0}.table-player .seat-state.waiting{display:none}.table-player .seat-bet:has(.chip-group):after{content:"komp.";white-space:nowrap;letter-spacing:normal}}
+
+.seat-presence.bot:before{display:none}.seat-presence.bot{display:none!important}
+
+@media(max-width:999px){.solo-estimate-view .table-player .bet-visual,.solo-estimate-view .table-player .seat-bet:after{display:none!important}}

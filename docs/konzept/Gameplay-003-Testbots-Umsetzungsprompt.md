@@ -1,5 +1,5 @@
 # Umsetzungsprompt – Crosspoke Bot Game 001: allein mit Testbots
-Fassung1 · 03.12.2026 · Zur ausdrücklichen Nutzerfreigabe. Noch nicht implementieren oder veröffentlichen.
+Fassung 1 · 03.12.2026 · Ausdrücklich freigegeben, umgesetzt, geprüft und veröffentlicht. Ursprünglicher Prompt als Freigabebeleg; offene Formulierungen unten sind historisch. Nachweis: docs/PRUEFBERICHT-BOT-GAME-001-2026-12-03.md.
 
 ## 1. Ziel und geprüfter Bestand
 Ermögliche dem Nutzer, Crosspokes aktuelle Online-Spieloberfläche allein gegen1–7 klar markierte Testbots zu spielen, um Tischansicht, Schätzung, Setzen, Hinweise, All-ins, Pots und Wiederherstellung ohne weitere Menschen zu testen. Keine kostenpflichtige KI oder neue Infrastruktur.
