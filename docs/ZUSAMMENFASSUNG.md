@@ -1,3 +1,7 @@
+## Spieltisch 002 – Prompt Fassung1 zur Freigabe · 03.12.2026
+
+Vision https://app.notion.com/p/42bf73ae951f81c4af08e22c121832a5 mit allen Handyideen und vollständigem Prompt ergänzt.3oben/2links/2rechts/eigener Platz unten; feste Sitzfolge/D-SB-BB; Runde statt Hand; kompakte Felder, Einsätze nach innen, reservierte Aktionsleiste, ausklappbares Erhöhen, lokale Leseansicht und barrierearmer Fallback. Definition docs/konzept/Spieltisch-002-Umsetzungsprompt.md, Notion-Snapshot docs/notion/Spieltisch-002-aktuell.md. Status Zu besprechen/Vorschlag, konkrete Promptfreigabe offen. Keine Spielcodeänderung, Spieltests oder Veröffentlichung. Öffentliche Testversion https://crosspoke-test.do-peter.chatgpt.site unverändert, Render unverändert.
+
 ## Gameplay 002 – Ergänzung E1 abgeschlossen · 02.12.2026
 
 E1 ausdrücklich freigegeben, umgesetzt, geprüft und auf derselben öffentlichen Testversion1.0 veröffentlicht: https://crosspoke-test.do-peter.chatgpt.site . Werte25grün/100schwarz/200blau/500violett; nominaler Startmix vor Blinds Quick8/4/2/0, Standard8/4/2/2, Deep8/4/2/6. Vorräte exakt aus Basismix, Einsätze kompakt; kein persistiertes Inventar. Regeln/Startwerte/Engine/Service/Offline und Legacy-Beträge unverändert.
