@@ -1,3 +1,11 @@
+## Spieltisch 002 abgeschlossen · 03.12.2026
+
+Fassung1 ausdrücklich freigegeben, umgesetzt, geprüft und unter https://crosspoke-test.do-peter.chatgpt.site veröffentlicht. Mobiler Sitzring3oben/2links/2rechts/eigener Platzunten; kompakte Felder, exakte Einsätze, untere Bedienleiste, ausklappbares Erhöhen, Leseansicht und Fallback. Runde statt Hand, Sitzfolge/D-SB-BB erhalten. Keine Engine-/Service-/Regel-/Offlineänderung.
+
+48/48 Tests, bestehende drei Prüfskripte/Build bestanden; responsive Fixtures und echte lokale Zweiclient-Partie mit privater Schätzung, Raise/Call, Reload, Pause/Resume undAll-in bisAuszahlung2.000 geprüft. Livebestandsitz erhalten. Keine physische Geräte-/Bildschirmtastatur-/Gruppen-/Haptik-/Lastabnahme. Bericht docs/PRUEFBERICHT-SPIELTISCH-002-2026-12-03.md.
+
+Final Sites-Version17, Quelle6109e93aeaec2b5b35595c64a8dfc24b7dba9f7b, Deployment appgdep_6b115a9c7abc81918729d72c7ae408eb succeeded. Notion https://app.notion.com/p/42bf73ae951f81c4af08e22c121832a5 bestätigt/umgesetzt, ChangeLog https://app.notion.com/p/42bf73ae951f818abe6ff16563329a17 . Render unverändert. Frühere offene Planungsangaben sind Historie.
+
 ## Gameplay 002 – Ergänzung E1 abgeschlossen · 02.12.2026
 
 E1 ausdrücklich freigegeben, umgesetzt, geprüft und auf derselben öffentlichen Testversion1.0 veröffentlicht: https://crosspoke-test.do-peter.chatgpt.site . Werte25grün/100schwarz/200blau/500violett; nominaler Startmix vor Blinds Quick8/4/2/0, Standard8/4/2/2, Deep8/4/2/6. Vorräte exakt aus Basismix, Einsätze kompakt; kein persistiertes Inventar. Regeln/Startwerte/Engine/Service/Offline und Legacy-Beträge unverändert.

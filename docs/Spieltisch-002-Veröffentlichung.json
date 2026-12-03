@@ -1,0 +1,43 @@
+{
+  "saved": {
+    "id": "appgprj_6b088e014a708191901daa5359dc984d~appgver_d49c02a494d88191a914a0103d5c69aa",
+    "project_id": "appgprj_6b088e014a708191901daa5359dc984d",
+    "version_number": 17,
+    "source": {
+      "commit_sha": "6109e93aeaec2b5b35595c64a8dfc24b7dba9f7b"
+    },
+    "archive_storage": {
+      "archive_format": "tar",
+      "sediment_file_id": "file_00000000490882109c705259cdf596a1",
+      "content_hash": "sha256:7eb987269ad84c5f9946de72cb22e6559880c6644ec4173cf2e1788d7e3970d7",
+      "size_bytes": 23439360,
+      "file_count": 101
+    },
+    "screenshot_url": null,
+    "deployment_id": null
+  },
+  "deployment": {
+    "id": "appgdep_6b115a9c7abc81918729d72c7ae408eb",
+    "project_id": "appgprj_6b088e014a708191901daa5359dc984d",
+    "title": "Crosspoke – Testversion",
+    "version_id": "appgprj_6b088e014a708191901daa5359dc984d~appgver_d49c02a494d88191a914a0103d5c69aa",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://crosspoke-test.do-peter.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "release---826e1be24c048191b5092d1d7cd49654",
+    "failure_message": null,
+    "env_set_revision": 0,
+    "updated_at": "2026-12-03T12:03:54.765758+00:00"
+  },
+  "file_sha256": {
+    "online/client-source.mjs": "bddd8df472ff0df00c2cddf10c18664156fe85ceb2267bcdcb91f19592895e45",
+    "online/client.html": "cc90edcbbc2cda68b8ac03a083cfe3e458c18c382f32197b2c96b2195f4e2503",
+    "online/table-view.mjs": "e5f49c1bbd3d55dfcb7d1b228ce65b214156dc0dc0aad0642ceb861449f8bc1c",
+    "online/table.css": "58f6f74b21cf042bb1e411adb301c314562be55ba54db8a7cf447f676856b6f7",
+    "online/table-qa.mjs": "a949debc68466c3d5d90f52bca463fc624364602d26cd29e496988ea8657d80e",
+    "tests/table-ui.test.mjs": "cfc59a8e4a06b45f9daed415c809a4de80c9565d781612b21340d3abd2b665fa",
+    "online/artifact/dist/server/index.js": "bb61c3b9761c51111be3ea4eeec5483c3ce732791b5e10c869f0e631acff8395"
+  }
+}

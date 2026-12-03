@@ -1,4 +1,4 @@
-Here is the result of "fetch" for the Page with URL https://app.notion.com/p/42bf73ae951f81c4af08e22c121832a5 as of 2026-12-03T11:04:50.022Z:
+Here is the result of "fetch" for the Page with URL https://app.notion.com/p/42bf73ae951f81c4af08e22c121832a5 as of 2026-12-03T12:05:01.590Z:
 <page url="https://app.notion.com/p/42bf73ae951f81c4af08e22c121832a5" icon="📱">
 <ancestor-path>
 <parent-data-source url="collection://429f73ae-951f-8197-96c6-000b602c269d" name="Crosspoke – Vision Board"/>
@@ -8,10 +8,14 @@ Here is the result of "fetch" for the Page with URL https://app.notion.com/p/42b
 <ancestor-5-page url="https://app.notion.com/p/fb4d8127bc5f4155a3312e2046a26377" title="Work "/>
 </ancestor-path>
 <properties>
-{"Bereich":"Online","Freigabe":"Vorschlag","Horizont":"Short-Term","Name":"Spieltisch 002","Quelle":"https://app.notion.com/p/42af73ae951f8185a529f6ec0e1ae089","Status":"Zu besprechen","url":"https://app.notion.com/p/42bf73ae951f81c4af08e22c121832a5"}
+{"Bereich":"Online","Freigabe":"Bestätigt","Horizont":"Short-Term","Name":"Spieltisch 002","Quelle":"https://app.notion.com/p/42af73ae951f8185a529f6ec0e1ae089","Status":"Umgesetzt","url":"https://app.notion.com/p/42bf73ae951f81c4af08e22c121832a5"}
 </properties>
 <iconMetadata>{"type":"emoji","emoji":"📱"}</iconMetadata>
 <content>
+## Fassung 1 freigegeben · <date start="2026-12-03" />
+
+Nutzer hat den vollständigen Umsetzungsprompt Fassung1 ausdrücklich mit „Freigegeben“ bestätigt. Umsetzung, Prüfung und Aktualisierung derselben öffentlichen Testseite beauftragt. Frühere ausstehende Freigaben sind historische Planungsstände. Umsetzung, notwendige Prüfungen und Veröffentlichung abgeschlossen. Nachweis und Grenzen am Seitenende. Frühere offene Planungsangaben sind Historie.
+
 ## Idee: kompakter Online-Spieltisch am Handy
 
 Auftrag vom <date start="2026-12-03" />: neue eigene Vision für die mobile Verbesserung anlegen. <mention url="https://app.notion.com/p/42af73ae951f8185a529f6ec0e1ae089">Spieltisch 001</mention> ist bereits umgesetzt; Spieltisch 002 war die nächste freie Nummer.
@@ -169,6 +173,20 @@ Nach Veröffentlichung öffentlichen Start/Online-Zugriff sowie vorhandene Sitzr
 </toggle>
 
 Nur Idee/Planung dokumentiert. Keine Codeänderung oder Veröffentlichung durch diesen Eintrag.
+
+## Umsetzung und Veröffentlichung abgeschlossen · <date start="2026-12-03" />
+
+Freigegebene Fassung1 umgesetzt: mobiler Sitzring mit3oben/2links/2rechts/eigenem Platz unten, feste Sitzfolge und korrekte D/SB/BB-Zuordnung, Runde statt Hand, flache Spielerfelder und Einsatzchips nach innen. Eigener Status/Schätzung/Aktionen in reservierter unterer Leiste; Erhöhen als expliziter lokaler Entwurf mit Chipknöpfen, Ziel/Nachzahlung und Bestätigung. Breite Leseansicht, exakte Chipdetails und Weitere Aktionen als lokale Panels. Lange Inhalte/Ergebnislisten intern scrollbar, kleine Displays/Querformat/große Schrift mit lesbarem Fallback. Reguläres „Wartet“ mobil ausgeblendet, besondere Zustände erhalten; kompakte Einsatzgrafik als „komp.“ bezeichnet. Desktopvorräte erhalten.
+
+48/48 Tests samt bestehender400 generierter Turniere, drei vorhandene Prüfskripte und finaler Build bestanden. Engine, Service, Regeln, Authentifizierung, Datenbankschema, Fragen/Offline unverändert. Kein neuer Sound oder Gerätehaptik.
+
+Browser:390×844 mit8 Spielern inklusive Schätzen und Aktionen ohne Seitenscroll; 14px relevante Labels und44px Aktionshöhen gemessen. 2/3/4/8,420px,360px,320×568,Querformat,200%-Schrift und Desktop repräsentativ geprüft.320px/Querformat/200%-Schrift dürfen normal scrollen; Gegnerübersicht dann horizontal innerhalb ihres Bereichs erreichbar, keine horizontale Seitenüberbreite. Persönliches Blättern, Entwurfserhalt über Neurendern, ungültige263-Eingabe, Legacy263, kurzer All-in und statischer Reduced-Motion-Rahmen geprüft. Achtspieleransichten sind synthetische Fixtures.
+
+Echte lokale Zweiclient-Quick-Partie6af4b9f04d44: private Schätzungen77/80 zur Mona-Lisa-Höhe, Ziel300 mit Nachzahlung275, Call250, Pot600, beide700. Reload erhält Zustand; H1 und persönliche Frageansicht unabhängig, Rundennummer1 konstant. Pause/zusammen Fortsetzen und beidseitiges All-in bis einmaliger Auszahlung2.000 an A bestanden. Stale-Ready wurde korrekt abgelehnt und nach Laden des aktuellen Stands wiederholt. Live bestehende Legacy-Partie mitAnna2.000/Ben0 und eigener Schätzung0 nach Reload erhalten.
+
+[Öffentliche Testversion1.0](https://crosspoke-test.do-peter.chatgpt.site) – gleiche URL und weiterhin ohne ChatGPT-Anmeldung. Final Sites-Version17, Quelle6109e93aeaec2b5b35595c64a8dfc24b7dba9f7b, Deployment appgdep\_6b115a9c7abc81918729d72c7ae408eb succeeded. Interne Sicherungsversion16 enthielt die erste Umsetzung;17 ergänzt die geprüfte Umbruchkorrektur. Keine neue sichtbare Spielversion.
+
+Keine physische Smartphone-/Bildschirmtastatur-/Gerätehaptik-/Gruppen-/Lastabnahme. Viewportgrößen sind Browserprüfungen; subjektives Spielgefühl bleibt durch Nutzer zu bewerten. Prüfbericht lokal docs/[PRUEFBERICHT-SPIELTISCH-002-2026-12-03.md](http://PRUEFBERICHT-SPIELTISCH-002-2026-12-03.md), tatsächliche Screenshots im Gesprächsausgabeordner. Render unverändert. Kompatibler Regeln1+2-Rückkehrstand bleibt erforderlich.
 </content>
 </page>
 

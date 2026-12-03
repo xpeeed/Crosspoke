@@ -1,5 +1,5 @@
 # Umsetzungsprompt – Crosspoke Spieltisch 002
-Fassung 1 · 03.12.2026 · Zur ausdrücklichen Nutzerfreigabe. Noch nicht implementieren oder veröffentlichen.
+Fassung 1 · 03.12.2026 · Ausdrücklich freigegeben, umgesetzt, geprüft und veröffentlicht. Prüfbericht docs/PRUEFBERICHT-SPIELTISCH-002-2026-12-03.md; ursprüngliche Anforderungen unten erhalten.
 
 ## 1. Ziel und geprüfte Ausgangslage
 Optimiere ausschließlich den bestehenden Online-Spieltisch für Smartphones: räumlicher Pokertisch mit acht Plätzen, gut lesbare Frage und ohne Seitenscroll erreichbare normale Spielaktionen. Grundlage sind Spieltisch001 und Gameplay002 einschließlich E1. Aktive Kopie: /Users/peterdo/Documents/ChatGPT/Codex-Gamification/Codex Crosspoke. Vor Umsetzung AGENTS.md, vollständige Projektanweisungen, HANDOVER/Zusammenfassung, diese Vision, aktuelle Prüfberichte und betroffene Quellen lesen; Mac/GitHub/Sites erneut abgleichen.
