@@ -1,0 +1,23 @@
+# Prüfbericht Bot Game 002 · 04.12.2026
+
+## Umsetzung, Prüfung und Veröffentlichung · 04.12.2026
+
+Freigegebene Fassung 1 umgesetzt: Haus und Drei-Punkte-Aktionen im Header, kompakte Chipdetails als Symbol, kein unterer Aktionsbutton, kein sichtbarer redundanter Synchronisierungs-/Dezimalhilfetext und keine separate Schätz-Wartekarte. Wichtige Fehler-/Verbindungsmeldungen bleiben sichtbar. Seitliche Botnamen kurz und eindeutig; Status kompakt, genaue Einsätze erhalten. Mindesthöhe 120px für ausgewählten Inhalt, platzabhängiger Fallback mit Spielerleiste und vertikalem Scrollen.
+
+Fehler lokal reproduziert: Achtspieler-Schätzphase 390×680, Fragebereich 6px, Dock 319,7px. Nachher bei gleicher einfacher Frage 131,2px Fragebereich und 178,8px Dock; kein horizontaler Seitenscroll oder überlappende Sitzkarten. Ring bei 390×844/740/680 und 430×800, Fallback bei 375×667 und 320×568. Lange Frage/Bild, lange Einheit, Nachkommastellen, große Zahlen und 200% Schrift geprüft; einen dabei gefundenen Großschriftüberlauf des Chipdetails-Buttons korrigiert. Desktop 1280×720 und 2-/4-/8-Spieler-UI-Fixtures geprüft; Desktop darf weiterhin vertikal scrollen.
+
+59/59 automatisierte Tests einschließlich bestehender 90 vollständiger Botturniere bestanden; drei bestehende Prüfskripte, Build und Diffprüfung bestanden. Tatsächlicher lokaler SQLite-Serverraum 713b98fb7227: 7 Bots, eigene Schätzung 40 Felder, automatische Schätzungen/Setzen bis eigenem Zug; Erhöhen-Menü, Wechsel zum Aktionsmenü, Escape/Fokusrückgabe, Pause/Fortsetzen und Reload mit gleicher Schätzung/Einsätzen geprüft. Ergebnis-/Beobachteransicht zusätzlich als lokale UI-Fixtures geprüft. Keine neue echte Zweimenschenpartie, physische Handy-/OS-Tastatur-/Haptik-/Gruppen- oder Lastabnahme; reduzierte Höhe 390×400 prüft nur Fallback, keine echte Tastatur. Lange Inhalte bleiben intern scrollbar.
+
+Dieselbe öffentliche [Testversion 1.0](https://crosspoke-test.do-peter.chatgpt.site) aktualisiert, intern Sites-Version 19. Quelle 6db41284aabc892558c54bc334f5816e86df65f5; Deployment appgdep_6b126663b8d4819182142f09320df0d4 erfolgreich. Kein Regel-/Engine-/Service-/Schema-/Offline-/Fragenwechsel. Render unverändert. Change Log auf ausdrücklichen Nutzerwunsch unverändert; Abschluss nur hier im Vision Board. Technische Nachweise lokal/GitHub in docs/PRUEFBERICHT-BOT-GAME-002-2026-12-04.md.
+
+## Abnahme und Grenzen
+
+Geometrische Stichproben der acht Sitze meldeten keine Kartenüberschneidungen und keine abgeschnittenen Stack-/Einsatzwerte in den geprüften Ansichten. Bei normaler Schrift in 390×680 Fragebereich 131,2px; bei 390×740 191,2px, bei 390×844 295,2px. Bei 375×667 und 320×568 Fallback 136px mit vertikalem Seitenscroll. Große Beträge/lange Einheit/Bildfrage im Fallback 220px Inhaltsbereich. 200% Schrift nach Korrektur kein horizontaler Seitenscroll (375px Scrollbreite bei 375px Viewport); vertikaler Scroll bewusst erlaubt. Screenshotbelege im outputs-Ordner, darunter tatsächliche Serverpartie (keine Fixture) Bot-Game-002-Spielansicht.jpg.
+
+Die vorherige Browserprüfung war angesichts des Nutzerfotos unzureichend. Neue Ergebnisse sind lokale Desktopbrowser-Viewportprüfungen, keine physische iPhoneabnahme. Echte OS-Tastatur weiterhin offen. Netzwerkfehlermeldungen bleiben im vorhandenen Fehlerpfad/CSS sichtbar; kein separater neuer Netzwerkabbruchtet im Browser durchgeführt. Layout nutzt nur bereits sichtbare DOM-Inhalte und Größen, keine neue Telemetrie. Server/Engine/Botpolicy/Chips/Offline und Fragen unverändert; keine neue Sicherheits-/Speichermigration. Rückkehr auf vorherigen botkompatiblen Sites-Stand 18 möglich. Keine erneute Live-Spielpartie nach Veröffentlichung behauptet; veröffentlicht wurde exakt das lokal geprüfte Workerartefakt.
+
+## Befehle und Build
+
+node --test tests/online*.test.mjs tests/table-ui.test.mjs tests/chips.test.mjs: 59/59. Bestehende Tests enthalten 90 vollständige Botturniere und bestehende Engine-Simulationen; keine zusätzliche Massensimulationsmatrix für UI. node scripts/check-sync.cjs, check-question-update.cjs, check-restoration.cjs: bestanden, letzteres 21 Memory-Verträge statt realer IndexedDB-Abnahme. node online/build.mjs: sourceBytes 11009179, gzipBytes 6959673, 97 Assets. git diff --check bestanden. Worker lokal/Sites-Quelle bytegleich. Archiv SHA256 4775965c9ab8416ce8b6f06994f6fff74649e12eafcc473f67b264516b83f18f (101 Dateien, 23459840 Bytes).
+
+Testanpassung: bisheriger Stringvergleich „Einsatz 25“ auf semantisch gleiches getrenntes Zahlen-Markup geändert; neuer Vertrag für Headeraktionen/kompakte Status ohne Geheimdaten. Keine Engineassertion abgeschwächt. QA-Fixtures sind nur lokal und werden nicht veröffentlicht.

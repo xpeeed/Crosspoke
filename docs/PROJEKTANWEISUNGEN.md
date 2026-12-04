@@ -72,3 +72,6 @@ Aufnahmeprüfung und anschließende Behebung der Fehler/Rundungen sowie Aktualis
 ## Notion-Struktur seit 01.12.2026
 
 Hauptseite als Projektzentrale mit eingebettetem Vision Board (Ziele/Horizont/Status/Freigabe) und Change Log (tatsächliche Änderungen/Datum/Veröffentlichung/Nachweis). Sachbezogene Karten pflegen statt fortlaufender großer Statusblöcke auf der Hauptseite. Neue Vorschläge nicht als Umsetzungsfreigabe markieren; Online nur Konzept. Alter Hauptseitentext vollständig im datierten Gesamtbestand-Archiv, nicht als aktuelle Aufgabenlage lesen und nicht überschreiben. Original-Fragenbank und Dokument-Unterseiten bleiben maßgeblich. Technische IDs/Views: docs/NOTION-PROJEKTORGANISATION.md. Dokumentationsänderungen benötigen keine erneute Sites-Veröffentlichung.
+
+## Nutzerpräferenz seit 04.12.2026: Notion nur Vision Board
+Neue Ideen, Erweiterungen, Freigaben, Umsetzung und Prüfnachweise ausschließlich im jeweiligen Vision-Board-Eintrag anlegen/bearbeiten. Das Notion Change Log pflegt der Nutzer selbst: dort keine Einträge anlegen, bearbeiten oder verschieben. Diese neuere Vorgabe ersetzt ältere Change-Log-Pflichten. Bestehende Einträge unverändert lassen. Lokale technische Übergabe und GitHub-/Sites-Abgleich bleiben erhalten.

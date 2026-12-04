@@ -1,3 +1,7 @@
+## Bot Game 002 abgeschlossen · 04.12.2026
+
+Fassung 1 ausdrücklich freigegeben, umgesetzt, geprüft und auf https://crosspoke-test.do-peter.chatgpt.site veröffentlicht (intern Sites-Version 19, sichtbare Testversion 1.0). Haus/Drei-Punkte-Menü oben, kompakter eigener Bereich und Chipsymbol; redundante Status-/Hilfs-/Wartekarten entfernt. Frage mindestens 120px, gemessener platzabhängiger Fallback; eindeutige mobile Botnamen/Status, genaue Beträge. Bei 390×680 Vorher 6px Frage/320px Dock, Nachher 131px/179px. 59/59 Tests und bestehende Prüfskripte/Build bestanden; reale lokale 7-Botpartie mit Menü, Pause/Fortsetzen und Reload geprüft. Bericht docs/PRUEFBERICHT-BOT-GAME-002-2026-12-04.md. Keine physische Handy-/Tastaturabnahme. Vision https://app.notion.com/p/42cf73ae951f812faf1ed0b6d7b6b708 umgesetzt/bestätigt. Change Log wird ab jetzt ausschließlich vom Nutzer gepflegt und blieb unangetastet; Render unverändert.
+
 ## Bot Game 001 abgeschlossen · 03.12.2026
 
 Fassung 1 ausdrücklich freigegeben, umgesetzt, geprüft und auf https://crosspoke-test.do-peter.chatgpt.site veröffentlicht (gleiche Testversion 1.0, intern Sites-Version 18). Einstieg „Mit Bots testen“: ein Mensch plus 1–7 Testbots, voreingestellt 3/Quick. Generische Schätzheuristiken ohne verborgene Lösung oder fremde Schätzungen; einfache Risikostile, serverseitig maximal eine Botaktion pro authentifiziertem Poll, CAS und persistierter Seed/Counter. Pause, Reload, nächste Runde und Beobachten nach eigenem Ausscheiden geprüft. Fortschritt benötigt geöffnete Seite; keine externe KI.
