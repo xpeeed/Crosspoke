@@ -43,3 +43,6 @@ Solo-Testmodus: Schema 2/mode solo-test/botVersion 1, ein Mensch + 1–7 Bots. N
 
 ## Nutzerpräferenz seit 04.12.2026: Notion nur Vision Board
 Neue Ideen, Erweiterungen, Freigaben, Umsetzung und Prüfnachweise ausschließlich im jeweiligen Vision-Board-Eintrag anlegen/bearbeiten. Das Notion Change Log pflegt der Nutzer selbst: dort keine Einträge anlegen, bearbeiten oder verschieben. Diese neuere Vorgabe ersetzt ältere Change-Log-Pflichten. Bestehende Einträge unverändert lassen. Lokale technische Übergabe und GitHub-/Sites-Abgleich bleiben erhalten.
+
+## Bot Game 002 E1 seit04.12.2026
+E1 Fassung2 freigegeben/veröffentlicht. Manueller Lesemodus entfernt, automatischer Fallback erhalten. ContentScroll im Tischmodul trennt flüchtige Scrollstände pro öffentlicher Inhaltsseite und aktueller Raum/Hand/Fragenidentität; beim Rendern alten DOM-Inhalt vor Pagerwechsel sichern. Neue Inhalte oben, Polls erhalten Lesestand. Vierzeiliges Zentrum mit dekorativem bedingtem Scrollverlauf und adaptiven proportionalen Bildern. Bericht docs/PRUEFBERICHT-BOT-GAME-002-E1-2026-12-04.md.
