@@ -1,0 +1,144 @@
+{
+  "GEO-0029": {
+    "recommendation": "Behördenbezug beibehalten; abweichende Messungen transparent erklären.",
+    "question": "Wie lang ist der Panamakanal laut Kanalbehörde ungefähr?",
+    "answer": 80,
+    "unit": "Kilometer, ungefähr",
+    "hint1": "Er verbindet Atlantik und Pazifik über Schleusen und einen See.",
+    "hint2": "Die gesamte Strecke ist kürzer als hundert Kilometer.",
+    "note": "Die gerundete Betreiberangabe von 80 Kilometern ist bereits ausdrücklich bezeichnet. Ein Wortlautwechsel ist deshalb nicht nötig. In der Auflösung wird die abweichende Angabe von rund 82 Kilometern transparent genannt. Zu entscheiden bleibt, ob dieser mögliche Quellenstreit den Gegenstand rechtfertigt oder eine andere Geografiefrage sinnvoller wäre.",
+    "source": "https://pancanal.com/en/history-of-the-panama-canal/",
+    "action": "Behalten, Erklärung ergänzen",
+    "status": "Vorschlag, noch nicht in Frageeigenschaften übernommen",
+    "notionUrl": "https://app.notion.com/p/43ef73ae951f8154815ecbdccb9e4418?pvs=204"
+  },
+  "SCI-0029": {
+    "recommendation": "Die technische Achsenfrage durch eine leichter vorstellbare Mars-Dauer ersetzen.",
+    "question": "Wie viele Stunden dauert eine vollständige Eigendrehung des Mars, auf ganze Stunden gerundet?",
+    "answer": 25,
+    "unit": "Stunden",
+    "hint1": "Eine Erdumdrehung dauert knapp vierundzwanzig Stunden; die Marsrotation dauert etwas länger.",
+    "hint2": "Eine Umdrehung des Mars bleibt unter dreißig Stunden.",
+    "note": "Die NASA nennt für die Eigendrehung 24,6 Stunden, auf ganze Stunden gerundet also 25. Ein Sonnentag ist ein anderer Bezug; deshalb ausdrücklich die Rotation fragen. Die neue Marsjahrfrage verwendet eine andere Messgröße und sollte nicht direkt daneben erscheinen.",
+    "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+    "action": "Ersetzen",
+    "status": "Vorschlag, noch nicht in Frageeigenschaften übernommen",
+    "notionUrl": "https://app.notion.com/p/43ef73ae951f810a92ded20dff93ee3c?pvs=204"
+  },
+  "TEC-0028": {
+    "recommendation": "Die korrekte DVD-Frage kürzer formulieren und vorläufig als Mittelschwer einstufen.",
+    "question": "Welche Nennkapazität hat eine einseitige einschichtige 12-Zentimeter-DVD-R in dezimalen Gigabyte?",
+    "answer": 4.7,
+    "unit": "Gigabyte, eine Nachkommastelle",
+    "hint1": "Eine übliche CD-R wird mit siebenhundert Megabyte beworben; diese DVD-R bietet mehr Platz.",
+    "hint2": "Die Nennkapazität liegt zwischen vier und fünf Gigabyte.",
+    "note": "4,7 GB ist die dezimale Herstellerangabe. Eine bekannte Produktbezeichnung allein macht technische Kapazitätsfragen noch nicht leicht. Der CD-Vergleich liefert eine vertraute Größenordnung und vermeidet eine Rechnung aus GiB.",
+    "source": "https://www.verbatim.com/en/dvd/products/97176-dvd-r-life-series-47gb-16x-50pk-spindle",
+    "action": "Formulierung und Einstufung ändern",
+    "status": "Vorschlag, noch nicht in Frageeigenschaften übernommen",
+    "additionalSources": [
+      "https://www.verbatim.com/en/cd/products/97488-cd-r-80min-700mb-52x-50pk-wrap?country=US"
+    ],
+    "notionUrl": "https://app.notion.com/p/43ef73ae951f81c49fa6c20ef1d45f49?pvs=204"
+  },
+  "TEC-0030": {
+    "recommendation": "Die interne MP3-Namensfestlegung durch den vertrauteren App-Store-Start ersetzen.",
+    "question": "In welchem Jahr öffnete Apples App Store erstmals?",
+    "answer": 2008,
+    "unit": "Jahr",
+    "hint1": "Das erste iPad wurde 2010 vorgestellt; der App Store öffnete vorher.",
+    "hint2": "Der Start liegt in der zweiten Hälfte der Zweitausenderjahre.",
+    "note": "Apple datiert die Eröffnung auf den 10. Juli 2008. Der Start des App Stores ist vom ersten iPhone 2007 zu unterscheiden. Die eigene Smartphone-Erinnerung bietet eine bessere Erstorientierung als ein interner Benennungsbeschluss.",
+    "source": "https://www.apple.com/newsroom/2018/07/app-store-turns-10/",
+    "action": "Ersetzen",
+    "status": "Vorschlag, noch nicht in Frageeigenschaften übernommen",
+    "additionalSources": [
+      "https://www.apple.com/newsroom/2010/01/27Apple-Launches-iPad/"
+    ],
+    "notionUrl": "https://app.notion.com/p/43ef73ae951f812fb3d7ffd479cc6d0a?pvs=204"
+  },
+  "SPO-0025": {
+    "recommendation": "Die im Wort Elfmeter steckende Antwort durch die Torraumtiefe ersetzen.",
+    "question": "Wie tief reicht der Torraum beim Fußball von der Torlinie ins Feld?",
+    "answer": 5.5,
+    "unit": "Meter, eine Nachkommastelle",
+    "hint1": "Der Elfmeterpunkt liegt elf Meter vor der Torlinie; der Torraum reicht nicht bis dorthin.",
+    "hint2": "Die Tiefe ist größer als drei und kleiner als acht Meter.",
+    "note": "IFAB definiert die Torraumtiefe mit 5,5 Metern. Torraum und Strafraum sind verschiedene Rechtecke. Kein Bild mit maßstäblich ableitbarer Halbierung des im Hinweis genannten Elfmeterabstands verwenden.",
+    "source": "https://theifab.com/laws/2025-26/the-field-of-play/",
+    "action": "Ersetzen",
+    "status": "Vorschlag, noch nicht in Frageeigenschaften übernommen",
+    "notionUrl": "https://app.notion.com/p/43ef73ae951f81e7831bc7b3d4fe36f3?pvs=204"
+  },
+  "SPO-0026": {
+    "recommendation": "Snooker-Spezialwissen durch die maximale Bowlingpunktzahl ersetzen.",
+    "question": "Wie viele Punkte sind in einem perfekten normalen Zehn-Pin-Bowlingspiel möglich?",
+    "answer": 300,
+    "unit": "Punkte",
+    "hint1": "Ein normales Spiel besteht aus zehn Frames, bei denen Bonuswürfe eine Rolle spielen.",
+    "hint2": "Ein Strike zählt durch die Folgewürfe mehr als nur die zehn gefallenen Pins.",
+    "note": "USBC nennt 300 Punkte bei zwölf aufeinanderfolgenden Strikes. Die vollständige Bonusformel wird in H1/H2 nicht offengelegt. Die bereits vorhandene Frage zum Bowlingkugelgewicht verwendet eine andere Messgröße.",
+    "source": "https://bowl.com/getmedia/004237d3-3d9a-4f03-8cf2-91c916df8d79/hsguide.pdf",
+    "action": "Ersetzen",
+    "status": "Vorschlag, noch nicht in Frageeigenschaften übernommen",
+    "notionUrl": "https://app.notion.com/p/43ef73ae951f8189abfeea7312327e11?pvs=204"
+  },
+  "HUM-0028": {
+    "recommendation": "Die Lungenlappen-Zählung durch einen vertrauteren Bewegungsrichtwert ersetzen.",
+    "question": "Wie viele Minuten mäßig anstrengende Ausdauerbewegung empfiehlt die WHO Erwachsenen mindestens pro Woche?",
+    "answer": 150,
+    "unit": "Minuten pro Woche",
+    "hint1": "Bei stärker anstrengender Bewegung nennt die WHO eine geringere wöchentliche Mindestdauer.",
+    "hint2": "Die gesuchte Untergrenze liegt zwischen zwei und drei Stunden pro Woche.",
+    "note": "Die WHO nennt 150 bis 300 Minuten mäßig anstrengende oder 75 bis 150 Minuten intensive Ausdauerbewegung pro Woche. Gefragt ist die Untergrenze von 150 Minuten bei mäßiger Intensität. Es handelt sich um eine klar bezeichnete allgemeine Empfehlung.",
+    "source": "https://www.who.int/europe/news-room/fact-sheets/item/physical-activity",
+    "action": "Ersetzen",
+    "status": "Vorschlag, noch nicht in Frageeigenschaften übernommen",
+    "notionUrl": "https://app.notion.com/p/43ef73ae951f812296dfff400aeb00c6?pvs=204"
+  },
+  "HUM-0030": {
+    "recommendation": "Die Augenmuskel-Fachzählung durch die empfohlene Zahnputzdauer ersetzen.",
+    "question": "Wie viele Sekunden empfiehlt der NHS ungefähr für einen Zahnputzdurchgang?",
+    "answer": 120,
+    "unit": "Sekunden, ungefähr",
+    "hint1": "Die CDC nennt zwanzig Sekunden Reibezeit beim Händewaschen; Zähneputzen dauert länger.",
+    "hint2": "Ein Durchgang liegt über einer und unter drei Minuten.",
+    "note": "Der NHS nennt ungefähr zwei Minuten pro Putzdurchgang, entsprechend 120 Sekunden. Die empfohlenen zwei täglichen Durchgänge werden nicht addiert. Die zwanzig Sekunden der CDC beziehen sich ausdrücklich auf das Reiben eingeseifter Hände.",
+    "source": "https://www.nhs.uk/live-well/healthy-teeth-and-gums/how-to-keep-your-teeth-clean/",
+    "action": "Ersetzen",
+    "status": "Vorschlag, noch nicht in Frageeigenschaften übernommen",
+    "additionalSources": [
+      "https://www.cdc.gov/clean-hands/faq/"
+    ],
+    "notionUrl": "https://app.notion.com/p/43ef73ae951f81878425e218c10ef1c6?pvs=204"
+  },
+  "CUR-0027": {
+    "recommendation": "Die editionsabhängige UNO-Kartenanzahl durch die Startkarten pro Spieler ersetzen.",
+    "question": "Mit wie vielen Karten beginnt jeder Spieler eine klassische UNO-Partie?",
+    "answer": 7,
+    "unit": "Karten pro Spieler",
+    "hint1": "Beim klassischen Skat erhält jeder aktive Spieler zehn Karten; bei UNO sind es weniger.",
+    "hint2": "Alle erhalten gleich viele; die persönliche Starthand umfasst mehr als fünf Karten.",
+    "note": "Mattels klassische Regel nennt sieben Startkarten. Die erste offen ausgelegte Karte zählt nicht zur persönlichen Hand. Der kleine Zahlenraum bleibt bewusst leicht und sollte auf Gleichstände im Playtest beobachtet werden.",
+    "source": "https://service.mattel.com/instruction_sheets/g7942-0720.pdf",
+    "action": "Ersetzen",
+    "status": "Vorschlag, noch nicht in Frageeigenschaften übernommen",
+    "additionalSources": [
+      "https://www.tchibo.de/service/documents/00fbec31481526248638be34335cb9f4875fbb147cc722c3d970b5109f91fe69/anleitung.pdf"
+    ],
+    "notionUrl": "https://app.notion.com/p/43ef73ae951f81ee93f4d52c660b5812?pvs=204"
+  },
+  "CUR-0029": {
+    "recommendation": "Als seltene leichte Wissensfrage behalten, H2 weniger eng formulieren.",
+    "question": "Wie viele Ecken hat das normale deutsche STOP-Verkehrsschild?",
+    "answer": 8,
+    "unit": "Ecken",
+    "hint1": "Die besondere Umrissform bleibt auch von hinten erkennbar, selbst ohne die Aufschrift.",
+    "hint2": "Es hat mehr Ecken als ein dreieckiges Vorfahrt-gewähren-Schild.",
+    "note": "Eine bekannte exakte Antwort ist ausdrücklich kein Ausschlussgrund. Zu eng war das bisherige H2 mit praktisch nur sieben, acht oder neun als Möglichkeiten. Das breitere H2 und der Hinweis auf die Umrissform erhalten mehr Spielraum. Ein Bild würde die Ecken unmittelbar zählbar machen.",
+    "source": "https://www.gesetze-im-internet.de/stvo_2013/anlage_2.html",
+    "action": "Behalten, H2 ändern",
+    "status": "Vorschlag, noch nicht in Frageeigenschaften übernommen",
+    "notionUrl": "https://app.notion.com/p/43ef73ae951f81259025dfdf3eb2ad38?pvs=204"
+  }
+}
