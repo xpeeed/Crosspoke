@@ -1,8 +1,8 @@
 # Crosspoke
 
-Table Mode **Testversion 1.0**, Fragenbestand **v0.9** (186 Testfragen, kein Release).
+Table Mode **Testversion 1.0**, Fragenbestand **v0.9** (290 Testfragen, kein Release).
 
-- [Sites-Testversion](https://crosspoke-test.do-peter.chatgpt.site) – bestehender Zugang; Testversion 1.0 erfolgreich veröffentlicht (succeeded); 186 Fragen, 20 gezielt ausgewählte Bilder.
+- [Sites-Testversion](https://crosspoke-test.do-peter.chatgpt.site) – bestehender Zugang; Testversion 1.0 erfolgreich veröffentlicht (succeeded); 290 Fragen, 20 gezielt ausgewählte Bilder.
 - [Notion](https://app.notion.com/p/424f73ae951f8142944ff6f38e741eb7)
 - [GitHub](https://github.com/xpeeed/Crosspoke)
 

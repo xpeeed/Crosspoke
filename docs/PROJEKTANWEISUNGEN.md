@@ -75,3 +75,8 @@ Hauptseite als Projektzentrale mit eingebettetem Vision Board (Ziele/Horizont/St
 
 ## Nutzerpräferenz seit 04.12.2026: Notion nur Vision Board
 Neue Ideen, Erweiterungen, Freigaben, Umsetzung und Prüfnachweise ausschließlich im jeweiligen Vision-Board-Eintrag anlegen/bearbeiten. Das Notion Change Log pflegt der Nutzer selbst: dort keine Einträge anlegen, bearbeiten oder verschieben. Diese neuere Vorgabe ersetzt ältere Change-Log-Pflichten. Bestehende Einträge unverändert lassen. Lokale technische Übergabe und GitHub-/Sites-Abgleich bleiben erhalten.
+
+
+## Testfragen-Update 001 · 22.12.2026
+
+Die neuere Nutzerentscheidung „lass die 10 problemfälle einfach weg.. Dann kannts du zu bestehende testversion aktualisieren übergehen“ autorisiert den begrenzten Import der übrigen 104 Fragen und Veröffentlichung auf derselben öffentlichen Testversion1.0. Insgesamt290 Testfragen, zwölf von302 Notion-Einträgen ausgeschlossen; keine Ersatzfragen. Konkrete Umsetzung und Grenzen im Vision-Eintrag Release-Fragenpool sowie docs/konzept/Testfragen-Update-001.md. Fünf Einheitenfelder fachlich unverändert ohne redundant angehängte Präzisionswörter, notwendige Genauigkeit separat. Keine Regel-/Bot-/Schema-/Authentifizierungsänderung. Frühere186/188-Zahlen bleiben historische Ausgangsstände.

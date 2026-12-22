@@ -5,13 +5,19 @@ assert.deepEqual(JSON.parse(html.match(/const DATA\s*=\s*(\{[\s\S]*?\});\s*const
 for(const f of ['index.html','questions-v0.9.json','questions-v0.8.json'])assert.equal(read(f),read('site/dist/'+f));
 assert.equal(read('questions-v0.9.json'),read('data/questions-v0.9.json'));
 assert.equal(read('questions-v0.8.json'),read('data/questions-v0.8.json'));
-assert.equal(data.questions.length,186);assert.equal(new Set(data.questions.map(q=>q.id)).size,186);assert.equal(data.releaseReady,false);
+const update=JSON.parse(read('data/testfragen-update-001.json'));
+assert.equal(update.playableCount,290);assert.equal(update.addedCount,104);assert.equal(update.excludedNewIds.length,10);
+assert.equal(data.questions.length,update.playableCount);assert.equal(new Set(data.questions.map(q=>q.id)).size,update.playableCount);assert.equal(data.releaseReady,false);
+assert.deepEqual(data.questions.slice(0,186),JSON.parse(read('docs/redaktion/testfragen-update-001-2026-12-22/bestand-vorher-186.json')).questions,'Alle 186 bisherigen Fragen unverändert');
+assert.deepEqual(data.questions.map(q=>q.id),[...update.baselineIds,...update.addedIds]);
 for(let i=0;i<30;i++){for(const k of ['id','question','answerValue','unit'])assert.deepEqual(data.questions[i][k],previous.questions[i][k]);if(data.questions[i].id!=='HUM-0001')assert.deepEqual(data.questions[i],previous.questions[i]);}
-const rows=JSON.parse(read('docs/notion/rows.json')).results;assert.equal(rows.length,188);
+const rows=JSON.parse(read('docs/notion/rows.json')).results;assert.equal(rows.length,302);assert.equal(new Set(rows.map(r=>r['Fragen-ID'])).size,302);
 const fields={'Frage':'question','Hinweis 1':'hint1','Hinweis 2':'hint2','Antwortwert':'answerValue','Einheit':'unit','Revision':'revision','Fragekontext':'questionContext','Antworterklärung':'answerExplanation','Kategorie':'category','Qualitätsstatus':'qualityStatus','Playtest':'playtestStatus','Hinweisprüfung':'hintReviewStatus','Bezugsdatum':'referenceDate'};
 for(const q of data.questions){const r=rows.find(r=>r['Fragen-ID']===q.id);assert.ok(r);for(const [a,b] of Object.entries(fields))assert.equal(r[a]??'',q[b]??'',q.id+' '+a);assert.equal(r.Quelle,q.source.url);}
-for(const id of ['CUR-0012','CUR-0013'])assert.ok(!data.questions.some(q=>q.id===id),'Zurückgestellt: '+id);
-console.log('PASS: 188 Notion-Einträge, 186 Testfragen, 30 bestehende Fragen (eine frühere Notion-Hinweisrevision nachgezogen); JSON, HTML und Sites-Artefakte konsistent.');
+for(const id of update.excludedIds)assert.ok(!data.questions.some(q=>q.id===id),'Zurückgestellt: '+id);
+assert.equal(update.excludedIds.length,12);
+for(const id of update.addedIds){const q=data.questions.find(q=>q.id===id);assert.equal(q.qualityStatus,'source_checked');assert.equal(q.hintReviewStatus,'passed');assert.equal(q.playtestStatus,'pending');assert.equal(q.questionContext,null);}
+console.log('PASS: 302 Notion-Einträge, 290 Testfragen (186 unverändert + 104 neue), zwölf ausgeschlossene IDs; JSON, HTML und Sites-Artefakte konsistent.');
 
 const images=JSON.parse(read('data/question-images.json'));assert.equal(Object.keys(images).length,20);
 const decision=JSON.parse(read('docs/redaktion/2026-11-28-bildauswahl.json'));

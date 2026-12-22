@@ -64,3 +64,8 @@ Die Testübernahme v0.9 umfasst 186 Fragen, zwei offene Einträge bleiben in Not
 - Q50 – Sachliche und visuelle Qualität – Sachlich korrekte, eindeutig erkennbare Bilder verwenden; Modell-/Variantenmerkmale, Körperteile, Kartenverläufe und qualitative Vergleichsproportionen anhand geeigneter Referenzen prüfen. KI-Motivstudien nicht als exakte Produkt-, Architektur- oder historische Belege ausgeben. Keine erfundenen ersten/letzten Modelle oder Zustände. Karten so zuschneiden, dass der relevante Raum am Handy erkennbar ist; irrelevante Umgebung reduzieren, ohne Geografie irreführend zu verändern. Herkunft und Nutzungsrechte klären. Darstellung auf Handy und gemeinsamem Bildschirm prüfen; das Bild darf Frage und aufgedeckte Hinweise nicht unnötig verdrängen. Vergrößerung darf keine zusätzlichen Lösungshinweise offenlegen.
 
 Vollständiger Entscheidungsverlauf und Nutzerbewertungen: docs/redaktion/2026-11-27-bildregeln-nutzerfeedback.md. Q47 und Q49 bleiben unverändert. Keine bloßen Tierporträts oder bekannten Objekte ohne fragebezogenen Mehrwert. Qualitative Größenvergleiche sind erlaubt; reale Proportionen prüfen, Größe nicht mit Gewicht gleichsetzen.
+
+
+## Testfragen-Update 001 · 22.12.2026
+
+Auf ausdrücklichen Nutzerauftrag zehn neue Problemfälle auslassen, 104 geprüfte Fragen übernehmen. Technischer Testpool jetzt 290; Notion weiterhin 302 Datensätze einschließlich zwölf ausgeschlossener Fragen. Keine Ersatzfassungen übernommen. source_checked und pending bleiben redaktioneller Teststatus; releaseReady=false. Fünf neue Präzisionsangaben getrennt vom Einheitenfeld, einschließlich Marathon mit drei Nachkommastellen. 20 vorhandene Bilder, keine neuen Assets. Original-Redaktion bleibt historisch erhalten.

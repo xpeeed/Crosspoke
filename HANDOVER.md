@@ -1,3 +1,11 @@
+## Testfragen-Update 001 veröffentlicht · 22.12.2026
+
+Bestehende öffentliche Testversion1.0 unter https://crosspoke-test.do-peter.chatgpt.site erfolgreich mit290 Fragen aktualisiert (186 unverändert+104neu). Auf ausdrücklichen Nutzerwunsch zehn Problemfälle und ihre Ersatzfassungen ausgeschlossen; zusammen mit zwei alten Zurückstellungen zwölf ausgeschlossene IDs von302 Notion-Einträgen. Notion-Entscheidung an zehn Seiten dokumentiert. Auswahlmanifest data/testfragen-update-001.json, alter186er-Bestand und Veröffentlichungsevidenz docs/redaktion/testfragen-update-001-2026-12-22/, aktueller Snapshot docs/notion/rows.json.
+
+Einheiten/Präzision getrennt, drei Nachkommastellen offline unterstützt,20 vorhandene Bilder und Regeln/Engine/Bots/Server/D1 erhalten. Alle bestehenden61Online-/Bot-/Chip-/Tischtests,21Memory-Wiederherstellungsverträge und drei bestehende Prüfscripte bestanden; zusätzliche290Online-Ziehpositionen und1160Tischprojektionen geprüft. Echter lokaler Browser:290er-Startanzeige/Reload-Fortsetzen, neueMarathonfrage im390×844-Format durch allePhasen samt42,195/Erklärung. Keine neue physische Geräte-/Gruppen-/Produktionsspielrunde, Playtests pending/releaseReady=false.
+
+Sites21, Quelle35f94fbb6d3a5ea2ffecf6e21c41936261ff4f1c, Deployment appgdep_6b2ad34daedc8191840a4250646c71e1 succeeded. VorherigeSites20 als botkompatibler Rückkehrpunkt. Bericht docs/PRUEFBERICHT-TESTFRAGEN-UPDATE-001-2026-12-22.md. Vision https://app.notion.com/p/429f73ae951f81399438d7030e6e9976 aktuell, Change Log/Render unverändert. Frühere186/188-Angaben nachfolgend historisch.
+
 ## Fragenausbau auf 300 Kandidaten · 08.12.2026
 
 114 neue Fragen auf ausdrücklichen Nutzerauftrag direkt in der bestehenden Notion-Datenbank angelegt. Jetzt 302 eindeutige Datensätze: 300 Kandidaten plus zwei alte Zurückstellungen; 30 Kandidaten je Kategorie. Neue Fragen: 104 source_checked, zehn draft/needs_revision, alle Playtests pending, keine neue Frage approved. Fünf redaktionelle Prüfperspektiven und Q01–Q58 je Frage dokumentiert; 114 Datensätze/2394 Feldwerte abschließend ohne Abweichung rückgelesen. Kein unabhängiger Quellen-Endprüfer, Gruppen-/Geräteplaytest oder neues Bildasset behauptet.

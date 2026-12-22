@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-22",
+  "saved": {
+    "id": "appgprj_6b088e014a708191901daa5359dc984d~appgver_8c55bc8afcb88191846f17227994abd4",
+    "project_id": "appgprj_6b088e014a708191901daa5359dc984d",
+    "version_number": 21,
+    "source": {
+      "commit_sha": "35f94fbb6d3a5ea2ffecf6e21c41936261ff4f1c"
+    },
+    "archive_storage": {
+      "archive_format": "tar",
+      "sediment_file_id": "file_00000000415c8210b89118f9feadd6a1",
+      "content_hash": "sha256:5b268b3f3d39ed12730ec6d659fd8608a679fe8143212c29747c63ee5d47ff0e",
+      "size_bytes": 24084480,
+      "file_count": 101
+    },
+    "screenshot_url": null,
+    "deployment_id": null
+  },
+  "deployment": {
+    "id": "appgdep_6b2ad34daedc8191840a4250646c71e1",
+    "project_id": "appgprj_6b088e014a708191901daa5359dc984d",
+    "title": "Crosspoke – Testversion",
+    "version_id": "appgprj_6b088e014a708191901daa5359dc984d~appgver_8c55bc8afcb88191846f17227994abd4",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://crosspoke-test.do-peter.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "release---826e1be24c048191b5092d1d7cd49654",
+    "failure_message": null,
+    "env_set_revision": 0,
+    "updated_at": "2026-12-22T19:45:30.269940+00:00"
+  },
+  "source": {
+    "project_id": "appgprj_6b088e014a708191901daa5359dc984d",
+    "checkout_path": "/private/tmp/crosspoke-q290/site-checkout/.sites-checkout",
+    "commit_sha": "35f94fbb6d3a5ea2ffecf6e21c41936261ff4f1c",
+    "archive": "/tmp/crosspoke-q290/crosspoke-290.tar.gz"
+  },
+  "precisionReadback": [
+    "FOD-0029",
+    "SCI-0024",
+    "SPO-0020",
+    "SPO-0021",
+    "SPO-0023"
+  ],
+  "checks": {
+    "existingOnlineTests": 61,
+    "persistenceMemoryContracts": 21,
+    "offlineProjections": 1160,
+    "onlineProjections": 1160,
+    "baselineUnchanged": 186,
+    "newQuestions": 104,
+    "excluded": 12
+  },
+  "browser": {
+    "actualLocalStandalone": true,
+    "restoreHint1AfterReload": true,
+    "marathonFixture": {
+      "viewport": "390x844",
+      "width": 390,
+      "unit": "Kilometer · 3 Nachkommastellen",
+      "answer": "42,195",
+      "fourPhases": true,
+      "explanation": true
+    },
+    "physicalDevice": false,
+    "groupPlaytest": false
+  }
+}

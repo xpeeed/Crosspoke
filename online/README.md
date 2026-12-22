@@ -43,7 +43,7 @@ Eigenständige JavaScript-Online-Domain, HTTP-Raumdienst und zugweise Pokeroberf
 - service.mjs: D1-Raumrevisionen, atomarer CAS plus Command-Belege, gehashte Sitzkennung, Präsenz, Hostübergabe und Ablauf.
 - client.html: Lobby, private Schätzungen, Einsatzregler/Zahlenfeld, Bestätigung und Polling.
 - drizzle/: additive SQL-Migration und Journal. Keine Tabellenanlage im Requesthandler.
-- build.mjs: reproduzierbarer Worker mit bestehender Offline-Seite, 186 Fragen und allen historischen statischen Routen. Bildbytes dedupliziert, nicht verändert.
+- build.mjs: reproduzierbarer Worker mit bestehender Offline-Seite, 290 Fragen und allen historischen statischen Routen. Bildbytes dedupliziert, nicht verändert.
 - local-db.mjs/dev.mjs: nur lokale SQLite-QA; keine Produktionsmigration im Request. Lokale QA-Datei in /tmp, niemals im Deployment.
 
 Prüfen: `node --test tests/online*.test.mjs` und die drei vorhandenen Skripte check-sync, check-question-update, check-restoration. Bauen: `node online/build.mjs`. Vorschau: `node online/dev.mjs` → http://127.0.0.1:8915 . Die lokale Route /qa-online-large ist ausschließlich im Devserver vorhanden.
