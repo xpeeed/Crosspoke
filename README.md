@@ -29,3 +29,10 @@ Die sichtbare Bezeichnung bleibt bei normalen Updates **Crosspoke – Testversio
 [Online-Gesamtkonzept](docs/konzept/Online-Gesamtkonzept.md) – hypothetischer Entwurf, noch keine Umsetzung oder Freigabe.
 
 Notion-Projektzentrale mit [Vision Board](https://app.notion.com/p/429f73ae951f81ae985cf4ebeb467d54), [Change Log](https://app.notion.com/p/429f73ae951f813383cbfb3c350bdace) und [gesichertem bisherigen Verlauf](https://app.notion.com/p/429f73ae951f811084abda324edf1008). Details: [Notion-Struktur](docs/NOTION-PROJEKTORGANISATION.md).
+
+
+## Sprache001 – Deutsch und Vietnamesisch im Offline-Modus
+
+Freigegebenes Sprachupdate:290 vorab redaktionell geprüfte vietnamesische Übersetzungen in data/questions-vi.json, gebunden an ID/Quellrevision/Original-Feldsatz. Offline-Knopf zeigt Vietnamesisch zusätzlich, proPartie gespeichert, neuePartie zunächst Deutsch. Keine Änderung deutscher Werte, Regeln oder Online-/Bot-Ansichten. Keine unabhängige Muttersprachler-/Gruppenabnahme behauptet.
+
+UI-Hilfen: offline/bilingual.cjs; Einbettung synchronisieren mit node scripts/sync-bilingual.cjs, anschließend bestehende Prüfungen und node scripts/check-bilingual.cjs. Keine Handbearbeitung des eingebetteten Übersetzungsabschnitts. Bei deutschen Inhaltsrevisionen Übersetzung in Notion/JSON mitprüfen; unpassende Quellstände werden nicht angezeigt. Veröffentlichungsevidenz im aktuellen Sprache001-Prüfbericht.

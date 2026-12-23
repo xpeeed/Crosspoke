@@ -1,7 +1,7 @@
 const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
 const root=path.resolve(__dirname,'..'),read=p=>fs.readFileSync(path.join(root,p),'utf8');
 const html=read('index.html'),data=JSON.parse(read('questions-v0.9.json')),previous=JSON.parse(read('questions-v0.8.json'));
-assert.deepEqual(JSON.parse(html.match(/const DATA\s*=\s*(\{[\s\S]*?\});\s*const main=/)[1]),data);
+assert.deepEqual(JSON.parse(html.match(/const DATA\s*=\s*(\{[\s\S]*?\});\s*\/\* BILINGUAL_START \*\//)[1]),data);
 for(const f of ['index.html','questions-v0.9.json','questions-v0.8.json'])assert.equal(read(f),read('site/dist/'+f));
 assert.equal(read('questions-v0.9.json'),read('data/questions-v0.9.json'));
 assert.equal(read('questions-v0.8.json'),read('data/questions-v0.8.json'));

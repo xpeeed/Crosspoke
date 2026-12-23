@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-23",
+  "actualBrowser": "Chrome on Mac, local current-source fixtures",
+  "marathon": {
+    "viewport": "390x844",
+    "phases": [
+      "question",
+      "hint1",
+      "hint2",
+      "answer"
+    ],
+    "answer": "42,195",
+    "precisionDE": 3,
+    "precisionVI": 3,
+    "reloadContinuePreserved": true,
+    "togglePreservedOpenExplanation": true,
+    "offLeavesNoVietnameseDOM": true,
+    "focusPreserved": true
+  },
+  "harp": {
+    "viewport": "320x568",
+    "scrollWidth": 320,
+    "imageCount": 1,
+    "imageNaturalWidth": 225,
+    "imageRenderedWidth": 276,
+    "imageRenderedHeight": 150,
+    "buttonHeight": 44,
+    "translatedQuestionFontSize": 20,
+    "desktopViewport": "1280x720",
+    "desktopScrollWidth": 1280,
+    "diacriticsVisuallyInspected": true
+  },
+  "longQuestion": {
+    "id": "HUM-0013",
+    "viewport": "390x844",
+    "fontScale": 2,
+    "translatedFontSize": 40,
+    "scrollWidth": 390,
+    "buttonHeight": 108.390625,
+    "pauseNoVietnameseDOM": true,
+    "resumePreservedLanguage": true
+  },
+  "physicalDevice": false,
+  "independentNativeReview": false,
+  "groupPlaytest": false
+}

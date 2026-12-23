@@ -1,0 +1,60 @@
+{
+  "date": "2026-12-23",
+  "notionReadback": {
+    "rows": 302,
+    "translated": 290,
+    "fieldValues": 2320,
+    "mismatches": []
+  },
+  "saved": {
+    "id": "appgprj_6b088e014a708191901daa5359dc984d~appgver_ee3d4cbd061081918a5ce007caf6ecac",
+    "project_id": "appgprj_6b088e014a708191901daa5359dc984d",
+    "version_number": 22,
+    "source": {
+      "commit_sha": "f05d48dc621f49d16bad283dec59e4d505b5ca10"
+    },
+    "archive_storage": {
+      "archive_format": "tar",
+      "sediment_file_id": "file_0000000010189210b60db4afe8023052",
+      "content_hash": "sha256:fb1fcfa9a13eb42bf6780ef126c88a798a571f69b79288a11363348ac7a9df7f",
+      "size_bytes": 25251840,
+      "file_count": 101
+    },
+    "screenshot_url": null,
+    "deployment_id": null
+  },
+  "deployment": {
+    "id": "appgdep_6b2b9e220cf481918f9bbb03e50a6f95",
+    "project_id": "appgprj_6b088e014a708191901daa5359dc984d",
+    "title": "Crosspoke – Testversion",
+    "version_id": "appgprj_6b088e014a708191901daa5359dc984d~appgver_ee3d4cbd061081918a5ce007caf6ecac",
+    "type": "publish",
+    "status": "succeeded",
+    "url": "https://crosspoke-test.do-peter.chatgpt.site",
+    "has_mcp": false,
+    "screenshot_asset_pointer": null,
+    "provider_deployment_id": "release---826e1be24c048191b5092d1d7cd49654",
+    "failure_message": null,
+    "env_set_revision": 0,
+    "updated_at": "2026-12-23T10:10:54.366414+00:00"
+  },
+  "source": {
+    "project_id": "appgprj_6b088e014a708191901daa5359dc984d",
+    "checkout_path": "/private/tmp/crosspoke-vi/site-source/.sites-checkout",
+    "commit_sha": "f05d48dc621f49d16bad283dec59e4d505b5ca10",
+    "archive": "/tmp/crosspoke-vi/crosspoke-sprache-001.tar.gz"
+  },
+  "rollback": {
+    "sitesVersion": 21,
+    "source": "35f94fbb6d3a5ea2ffecf6e21c41936261ff4f1c"
+  },
+  "checks": {
+    "translatedQuestions": 290,
+    "offlineProjectionChecks": 1450,
+    "actualHTMLRendererCases": 2320,
+    "existingOnlineTests": 61,
+    "restorationContracts": 21,
+    "physicalDevice": false,
+    "independentNativeReview": false
+  }
+}

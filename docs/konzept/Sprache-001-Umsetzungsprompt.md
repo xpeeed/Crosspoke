@@ -1,3 +1,7 @@
+## Ausdrückliche Freigabe · 23.12.2026
+
+Der Nutzer hat Fassung1 mit „freigegeben“ bestätigt; die unten unverändert erhaltene Promptfassung ist zur Umsetzung und Veröffentlichung freigegeben. Frühere Hinweise auf ausstehende Freigabe sind historisch.
+
 # Sprache 001 – Deutsch + Vietnamesisch (Offline)
 
 Stand: 23.12.2026. Vision: https://app.notion.com/p/43ff73ae951f8100b7a9f8e99a1bc51f . Fassung1 zur ausdrücklichen Nutzerfreigabe; keine Implementierung.

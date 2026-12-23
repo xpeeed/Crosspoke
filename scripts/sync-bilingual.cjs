@@ -1,0 +1,12 @@
+const fs=require('node:fs'),path=require('node:path');
+const root=path.resolve(__dirname,'..'),read=p=>fs.readFileSync(path.join(root,p),'utf8');
+const moduleSource=read('offline/bilingual.cjs').replace('module.exports=createBilingualHelpers();','const Bilingual=createBilingualHelpers();');
+const translations=read('data/questions-vi.json').trim().replaceAll('</','<\\/');
+const section='/* BILINGUAL_START */\n'+moduleSource+'\nconst VI_DATA='+translations+';\n/* BILINGUAL_END */\n';
+let html=read('index.html');
+if(html.includes('/* BILINGUAL_START */'))html=html.replace(/\/\* BILINGUAL_START \*\/[\s\S]*?\/\* BILINGUAL_END \*\/\n/,section);
+else html=html.replace("const main=document.querySelector('#main')",section+"const main=document.querySelector('#main')");
+fs.writeFileSync(path.join(root,'index.html'),html);
+fs.copyFileSync(path.join(root,'index.html'),path.join(root,'site/dist/index.html'));
+fs.copyFileSync(path.join(root,'data/questions-vi.json'),path.join(root,'site/dist/questions-vi.json'));
+console.log('Offline bilingual source/data embedded and Site copies synchronized.');

@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-23",
+  "questionCount": 290,
+  "unchangedGermanCount": 290,
+  "offlineProjectionChecks": 1450,
+  "actualHTMLRendererCases": 2320,
+  "restorationContracts": 21,
+  "existingOnlineTests": 61,
+  "buildSourceBytes": 12802609,
+  "buildGzipBytes": 7393810,
+  "assetRoutes": 98,
+  "sourceIntegrityFields": [
+    "question",
+    "hint1",
+    "hint2",
+    "unit",
+    "questionContext",
+    "answerExplanation",
+    "referenceDate",
+    "answerValue"
+  ],
+  "rulesEngineBotsOnlineUIUnchanged": true,
+  "independentNativeReview": false,
+  "publication": "succeeded",
+  "sitesVersion": 22,
+  "notionRecordsRead": 302,
+  "translationFieldsMatched": 2320,
+  "translationMismatches": 0
+}
