@@ -46,3 +46,8 @@ Neue Ideen, Erweiterungen, Freigaben, Umsetzung und Prüfnachweise ausschließli
 
 ## Bot Game 002 E1 seit04.12.2026
 E1 Fassung2 freigegeben/veröffentlicht. Manueller Lesemodus entfernt, automatischer Fallback erhalten. ContentScroll im Tischmodul trennt flüchtige Scrollstände pro öffentlicher Inhaltsseite und aktueller Raum/Hand/Fragenidentität; beim Rendern alten DOM-Inhalt vor Pagerwechsel sichern. Neue Inhalte oben, Polls erhalten Lesestand. Vierzeiliges Zentrum mit dekorativem bedingtem Scrollverlauf und adaptiven proportionalen Bildern. Bericht docs/PRUEFBERICHT-BOT-GAME-002-E1-2026-12-04.md.
+
+
+## Sprache 001 · 23.12.2026
+
+Idee für zusätzliche vietnamesische Offline-Inhalte bestätigt. Vollständiger Prompt Fassung1 in docs/konzept/Sprache-001-Umsetzungsprompt.md und https://app.notion.com/p/43ff73ae951f8100b7a9f8e99a1bc51f . Konkrete Nutzerfreigabe offen, noch nicht implementieren. Nur290 aktiveFragen, Deutsch bleibt sichtbar, Vietnamesisch auf Knopfdruck, gleiche Aufdecklogik, proPartie gehalten. Keine Online-/Bot-/Regelübersetzung und keine Live-Übersetzungs-API. Aktuelle Testversion unverändert.

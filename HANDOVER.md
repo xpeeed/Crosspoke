@@ -1,3 +1,9 @@
+## Sprache 001 – Prompt Fassung1 zur Freigabe · 23.12.2026
+
+Nutzer hat Vietnamesisch ausdrücklich als gewünschte Zweitsprache bestätigt und Idee/konkreten Umsetzungsprompt beauftragt. Neue Vision https://app.notion.com/p/43ff73ae951f8100b7a9f8e99a1bc51f : Sprache001 – Deutsch+Vietnamesisch (Offline), Short-Term/Zu besprechen/Vorschlag. Vollständiger Prompt docs/konzept/Sprache-001-Umsetzungsprompt.md. Button an der Offline-Frage blendet Vietnamesisch zusätzlich unter Deutsch ein; für dieselbe Partie erhalten, neue Partie deutsch. Alle290 aktiven Fragen/Hinweise/Einheiten/Erklärungen/optionalen Kontexte, keine zwölf ausgeschlossenen Fragen. Numerische Werte/Phasen/Regeln erhalten, vorab geprüfte lokale Übersetzungsdatei mit Quellstandkontrolle und zusätzliche Felder in denselben Notion-Fragedatensätzen vorgesehen. Kein Online-/Bot-/Regelübersetzungsauftrag.
+
+Idee gestartet, konkrete Promptfreigabe offen; noch keine Übersetzungen erstellt/übernommen, keine Spielcodeänderung oder Veröffentlichung. Bestehende öffentliche Testversion https://crosspoke-test.do-peter.chatgpt.site mit290 Fragen/20Bildern unverändert. Change Log und Render unverändert. Reine Dokumentation, keine Spieltests erforderlich.
+
 ## Testfragen-Update 001 veröffentlicht · 22.12.2026
 
 Bestehende öffentliche Testversion1.0 unter https://crosspoke-test.do-peter.chatgpt.site erfolgreich mit290 Fragen aktualisiert (186 unverändert+104neu). Auf ausdrücklichen Nutzerwunsch zehn Problemfälle und ihre Ersatzfassungen ausgeschlossen; zusammen mit zwei alten Zurückstellungen zwölf ausgeschlossene IDs von302 Notion-Einträgen. Notion-Entscheidung an zehn Seiten dokumentiert. Auswahlmanifest data/testfragen-update-001.json, alter186er-Bestand und Veröffentlichungsevidenz docs/redaktion/testfragen-update-001-2026-12-22/, aktueller Snapshot docs/notion/rows.json.
