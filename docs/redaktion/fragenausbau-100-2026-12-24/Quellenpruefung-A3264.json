@@ -1,0 +1,24 @@
+{
+  "source": "https://instructions.hasbro.com/api/download/A3264_en-us_Battleship-Classic-Board-Game-Strategy-Game.pdf",
+  "checkedOn": "2026-12-24",
+  "bytes": 1935963,
+  "sha256": "06437b5841a4bdb22c346f2ae3ea651f15ea3f10083362c4e7000738101326ca",
+  "pageInspected": 1,
+  "renderWidthOrHeightPixels": 1800,
+  "editionMarker": "A3264",
+  "observations": {
+    "gridRows": "A–J, also zehn",
+    "gridColumns": "1–10, also zehn",
+    "gridCells": 100,
+    "shipLengths": [
+      5,
+      4,
+      3,
+      3,
+      2
+    ],
+    "occupiedCellsPerFleet": 17
+  },
+  "method": "Original-PDF direkt gelesen, erste Seite gerendert und visuell geprüft; kein unabhängiger Prüfer.",
+  "copyright": "Original-PDF und Seitendarstellung nur temporär zur Quellenprüfung; nicht als Spielasset oder Download im Paket übernommen."
+}

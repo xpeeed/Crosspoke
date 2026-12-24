@@ -1,0 +1,146 @@
+{
+  "count": 100,
+  "byCategory": {
+    "GEO": 10,
+    "HIS": 10,
+    "FOD": 10,
+    "SCI": 10,
+    "TEC": 10,
+    "SPO": 10,
+    "ECO": 10,
+    "ENT": 10,
+    "HUM": 10,
+    "CUR": 10
+  },
+  "difficulty": {
+    "Leicht": 80,
+    "Mittelschwer": 20
+  },
+  "duplicateIdsWith302": 0,
+  "exactQuestionDuplicatesWith302": 0,
+  "uniqueQuestionTexts": 100,
+  "criteriaPerQuestion": 58,
+  "imageRecommendations": {
+    "Weglassen": 94,
+    "Optional": 2,
+    "Empfohlen": 4
+  },
+  "sourceGateOpen": [],
+  "longTexts": [],
+  "timezoneChecks": {
+    "Asia/Tokyo": {
+      "berlin": "2026-01-15T12:00:00+01:00",
+      "local": "2026-01-15T20:00:00+09:00",
+      "offsetDifferenceHours": 8.0
+    },
+    "Australia/Sydney": {
+      "berlin": "2026-01-15T12:00:00+01:00",
+      "local": "2026-01-15T22:00:00+11:00",
+      "offsetDifferenceHours": 10.0
+    },
+    "America/Argentina/Buenos_Aires": {
+      "berlin": "2026-01-15T12:00:00+01:00",
+      "local": "2026-01-15T08:00:00-03:00",
+      "offsetDifferenceHours": -4.0
+    },
+    "America/Los_Angeles": {
+      "berlin": "2026-01-15T12:00:00+01:00",
+      "local": "2026-01-15T03:00:00-08:00",
+      "offsetDifferenceHours": -9.0
+    }
+  },
+  "arithmeticChecks": [
+    {
+      "id": "GEO-0035",
+      "passed": true
+    },
+    {
+      "id": "GEO-0036",
+      "passed": true
+    },
+    {
+      "id": "GEO-0037",
+      "passed": true
+    },
+    {
+      "id": "GEO-0038",
+      "passed": true
+    },
+    {
+      "id": "GEO-0039",
+      "passed": true
+    },
+    {
+      "id": "FOD-0033",
+      "passed": true
+    },
+    {
+      "id": "FOD-0034",
+      "passed": true
+    },
+    {
+      "id": "FOD-0036",
+      "passed": true
+    },
+    {
+      "id": "FOD-0037",
+      "passed": true
+    },
+    {
+      "id": "FOD-0039",
+      "passed": true
+    },
+    {
+      "id": "SCI-0031",
+      "passed": true
+    },
+    {
+      "id": "SCI-0034",
+      "passed": true
+    },
+    {
+      "id": "SCI-0035",
+      "passed": true
+    },
+    {
+      "id": "SCI-0037",
+      "passed": true
+    },
+    {
+      "id": "SCI-0040",
+      "passed": true
+    },
+    {
+      "id": "TEC-0033",
+      "passed": true
+    },
+    {
+      "id": "TEC-0040",
+      "passed": true
+    },
+    {
+      "id": "HUM-0033",
+      "passed": true
+    },
+    {
+      "id": "HUM-0037",
+      "passed": true
+    },
+    {
+      "id": "HUM-0040",
+      "passed": true
+    },
+    {
+      "id": "CUR-0037",
+      "passed": true
+    },
+    {
+      "id": "CUR-0038",
+      "passed": true
+    },
+    {
+      "id": "CUR-0041",
+      "passed": true
+    }
+  ]
+}

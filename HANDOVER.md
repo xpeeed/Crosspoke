@@ -1,3 +1,11 @@
+## Fragenausbau 002 – 100 Entwürfe · 24.12.2026
+
+Zehn neue Fragen je Kategorie ausgearbeitet: insgesamt 80 leicht und 20 mittelschwer, keine neue anspruchsvolle Frage. Vollständige Fragen, H1/H2, Antworten, Einheiten, Erklärungen, Quellen, erster Schätzansatz, Hinweiseffekte und 58 Einzelstatus unter docs/redaktion/fragenausbau-100-2026-12-24/. Vier Bildempfehlungen, zwei optionale Karten, 94 ohne Bild; keine Assets erstellt. Letzte Quellenlücke A3264 durch direkten Original-PDF-Abruf und visuelle Prüfung geschlossen. 23 Rechenfälle, vier datierte Zeitzonendifferenzen sowie Dubletten-, ID- und Textlängenprüfung bestanden. Notion: 100 IDs und 600 Felder ohne Abweichung zurückgelesen; zwei Fettformatierungen automatisch normalisiert.
+
+Vision: https://app.notion.com/p/440f73ae951f81328e65d06c9c3202f3 (Zu besprechen/Vorschlag). Nur Entwürfe; aktive Fragenbank weiterhin 302 Datensätze, 290 spielbare Fragen und zwölf Ausschlüsse. Nach späterer Freigabe und Übernahme aller 100 wären es 390 spielbare Fragen. Keine ausgeschlossenen Ersatzfragen wieder aufgenommen. Nutzerfreigabe, unabhängige Quellen-Endfreigabe, Playtest, echte Spielansicht und 100 vietnamesische Zusatzfassungen noch offen.
+
+Keine Spielcode-, Daten-, Bot- oder UI-Änderung. Für reine Redaktion keine Spieltests oder Veröffentlichung nötig; bestehende öffentliche Testversion 1.0 unverändert: https://crosspoke-test.do-peter.chatgpt.site . Change Log und Render unverändert.
+
 ## Sprache001 veröffentlicht · 23.12.2026
 
 Fassung1 ausdrücklich freigegeben, umgesetzt und auf derselben öffentlichen Testversion1.0 veröffentlicht: https://crosspoke-test.do-peter.chatgpt.site .290 vollständige vorab redaktionell geprüfte vietnamesische Übersetzungen zusätzlich zu Deutsch, proPartie-Anzeigeknopf, Reload/Fortsetzen/Pause erhalten. NeuePartie deutsch; passende Quellrevision und Original-Feldsatz erforderlich. Deutsche Werte/Phasen/Regeln,20Bilder und Online-/Bot-/D1 unverändert. Keine unabhängige Muttersprachler-/Gruppen-/physische Geräteabnahme.
