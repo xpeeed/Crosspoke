@@ -1,7 +1,9 @@
 const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),assert=require('node:assert/strict');
 const root=path.resolve(__dirname,'..'),read=p=>fs.readFileSync(path.join(root,p),'utf8');
 const B=require('../offline/bilingual.cjs'),data=JSON.parse(read('questions-v0.9.json')),vi=JSON.parse(read('data/questions-vi.json')),html=read('index.html');
-assert.equal(data.questions.length,290);assert.deepEqual(Object.keys(vi.questions).sort(),data.questions.map(q=>q.id).sort());
+assert.equal(data.questions.length,390);assert.deepEqual(Object.keys(vi.questions).sort(),data.questions.map(q=>q.id).sort());
+const oldVi=JSON.parse(read('docs/redaktion/fragen-update-002-2026-12-24/vietnamesisch-vorher-290.json'));
+for(const [id,entry]of Object.entries(oldVi.questions))assert.deepEqual(vi.questions[id],entry,id+' bestehende Übersetzung unverändert');
 assert.equal(read('data/questions-vi.json'),read('site/dist/questions-vi.json'));
 assert.deepEqual(JSON.parse(html.match(/const VI_DATA=(\{[\s\S]*?\});\n\/\* BILINGUAL_END \*\//)[1]),vi);
 assert.ok(html.includes(read('offline/bilingual.cjs').replace('module.exports=createBilingualHelpers();','const Bilingual=createBilingualHelpers();')));
@@ -61,4 +63,4 @@ for(const q of data.questions){
  g.status='active';g.hand.phase='settled';g.hand.foldedAt='question';vm.runInContext('render()',renderContext);assert.ok(!main.innerHTML.includes(esc(vi.questions[q.id].vi.answerExplanation)));
  g.hand.earlyAnswerViewed=true;vm.runInContext('render()',renderContext);assert.ok(main.innerHTML.includes(esc(vi.questions[q.id].vi.answerExplanation)));
 }
-console.log(`PASS: 290 complete Vietnamese entries, ${projections} gated projections, ${rendered} actual HTML renderer cases plus pause/fold/optional answer, stale sources, precision, preference/reload/storage failures; embedded modules/data byte-consistent.`);
+console.log(`PASS: ${data.questions.length} complete Vietnamese entries, ${projections} gated projections, ${rendered} actual HTML renderer cases plus pause/fold/optional answer, stale sources, precision, preference/reload/storage failures; embedded modules/data byte-consistent.`);

@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-24",
+  "actualBrowser": "Chrome on Mac, local isolated fixtures",
+  "homepageQuestions": 390,
+  "cases": [
+    {
+      "id": "GEO-0034",
+      "width": 390,
+      "height": 844,
+      "checks": [
+        "German+Vietnamese",
+        "unit+precision",
+        "question/hint1/hint2/answer phase gating",
+        "50,5 result",
+        "reload+resume+language retained"
+      ]
+    },
+    {
+      "id": "TEC-0040",
+      "width": 320,
+      "height": 844,
+      "checks": [
+        "German+Vietnamese long text",
+        "diacritics",
+        "visible controls",
+        "no visible horizontal clipping"
+      ]
+    },
+    {
+      "id": "FOD-0039",
+      "viewport": "desktop",
+      "checks": [
+        "German+Vietnamese",
+        "historical reference",
+        "precision"
+      ]
+    }
+  ],
+  "indexedDbCasesPassed": 26,
+  "physicalDeviceOrNativeSpeakerApproval": false
+}

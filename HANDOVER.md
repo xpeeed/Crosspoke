@@ -1,3 +1,13 @@
+## Fragenausbau 002 übernommen und veröffentlicht · 24.12.2026
+
+Ausdrückliche Nutzerfreigabe umgesetzt: 100 neue Fragen (zehn je Kategorie, 80 leicht / 20 mittelschwer) in derselben Notion-Fragenbank und Testversion 1.0. Jetzt 402 Notion-Einträge, davon 390 spielbar; zwölf ausgeschlossene IDs und ihre unfreigegebenen Ersatzfassungen bleiben ausgeschlossen. Alle bisherigen 290 deutschen Fragen und deren vietnamesische Fassungen unverändert. Alle 100 neuen Fragen zusätzlich auf Vietnamesisch im Offline-Modus. Kein neues Bildasset; 20 bestehende Zuordnungen erhalten.
+
+Aktuelle öffentliche Testversion: https://crosspoke-test.do-peter.chatgpt.site . Sites23 erfolgreich veröffentlicht, Quelle98f4345cf2fb42ac26f2af3342d7dbc5710ca120, Deployment appgdep_6b2d46d76ef08191888379ff78332041. Sichtbare Version unverändert1.0, öffentlicher Zugang erhalten. Auswahlmanifest data/testfragen-update-002.json; aktueller Snapshot docs/notion/rows.json. Vision: https://app.notion.com/p/440f73ae951f81328e65d06c9c3202f3 . Notion Change Log und Render nicht aktualisiert.
+
+2.900 neue Notion-Eigenschaftswerte vollständig ohne Abweichung zurückgelesen; alle302 alten Datensätze unverändert. Fünf bestehende Prüfscripte,61 bestehende Online-/Bot-/Chip-/Tischtests und Build bestanden. 390 eindeutige Offline-/Online-Ziehpositionen,1.560 phasengeschützte Ansichten,1.950 Sprachprojektionen,3.120 tatsächliche HTML-Rendererfälle sowie26 echte IndexedDB-Browserfälle geprüft. Neue Fragen lokal in320-/390-Pixel-Ansichten und am Desktop betrachtet, Aufdeckphasen/Einheit/Dezimalangabe/Sprachwahl/Reload/Fortsetzen kontrolliert. Einzelheiten und Grenzen: docs/PRUEFBERICHT-TESTFRAGEN-UPDATE-002-2026-12-24.md.
+
+Neue Fragen bleiben source_checked, Hinweise passed, Playtest pending; releaseReady=false. Keine unabhängige Quellen-Endfreigabe, muttersprachliche Abnahme oder physische Geräte-/Gruppenabnahme behauptet. Schwierigkeit ist eine redaktionelle Einschätzung. Die folgenden datierten Abschnitte sind historische Ausgangsstände.
+
 ## Fragenausbau 002 – 100 Entwürfe · 24.12.2026
 
 Zehn neue Fragen je Kategorie ausgearbeitet: insgesamt 80 leicht und 20 mittelschwer, keine neue anspruchsvolle Frage. Vollständige Fragen, H1/H2, Antworten, Einheiten, Erklärungen, Quellen, erster Schätzansatz, Hinweiseffekte und 58 Einzelstatus unter docs/redaktion/fragenausbau-100-2026-12-24/. Vier Bildempfehlungen, zwei optionale Karten, 94 ohne Bild; keine Assets erstellt. Letzte Quellenlücke A3264 durch direkten Original-PDF-Abruf und visuelle Prüfung geschlossen. 23 Rechenfälle, vier datierte Zeitzonendifferenzen sowie Dubletten-, ID- und Textlängenprüfung bestanden. Notion: 100 IDs und 600 Felder ohne Abweichung zurückgelesen; zwei Fettformatierungen automatisch normalisiert.

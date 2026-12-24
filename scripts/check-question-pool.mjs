@@ -4,8 +4,8 @@ import {newRoom,join,command,view} from '../online/engine.mjs';
 import {ContentPager,renderTable} from '../online/table-view.mjs';
 
 const read=p=>JSON.parse(fs.readFileSync(new URL('../'+p,import.meta.url)));
-const data=read('questions-v0.9.json'),precision=read('data/answer-precision.json'),images=read('data/question-images.json'),manifest=read('data/testfragen-update-001.json');
-assert.equal(data.questions.length,290);
+const data=read('questions-v0.9.json'),precision=read('data/answer-precision.json'),images=read('data/question-images.json'),manifest=read('data/testfragen-update-002.json');
+assert.equal(data.questions.length,390);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let projections=0;
 for(let index=0;index<data.questions.length;index++){
@@ -34,4 +34,4 @@ for(let index=0;index<data.questions.length;index++){
  }
  assert.deepEqual(room.hand.question,snapshot,'Phasenprojektion verändert keinen gespeicherten Frage-Snapshot');
 }
-console.log(`PASS: 290 Online-Ziehpositionen aus echtem Pool, ${projections} phasengeschützte Ansichten/Tischdarstellungen, Einheiten/Genauigkeit/Erklärungen und zwölf Ausschlüsse.`);
+console.log(`PASS: ${data.questions.length} Online-Ziehpositionen aus echtem Pool, ${projections} phasengeschützte Ansichten/Tischdarstellungen, Einheiten/Genauigkeit/Erklärungen und zwölf Ausschlüsse.`);

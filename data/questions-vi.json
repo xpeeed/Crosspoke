@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "language": "vi",
   "sourceLanguage": "de-DE",
-  "reviewedOn": "2026-12-23",
-  "scope": "290 active offline questions; no online localization",
+  "reviewedOn": "2026-12-24",
+  "scope": "390 active offline questions; no online localization",
   "categories": {
     "GEO": "Địa lý",
     "HIS": "Lịch sử",
@@ -6685,6 +6685,2306 @@
         "answerExplanation": "Kệ BILLY cao bản tiêu chuẩn rộng 80 xentimét được chỉ định cao 202 xentimét. Mẫu thấp và phần nối thêm làm thay đổi chiều cao nên không tính ở đây.",
         "questionContext": null,
         "unit": "xentimét"
+      }
+    },
+    "GEO-0031": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie hoch ist der Berliner Fernsehturm einschließlich Antenne?",
+        "hint1": "Der Kölner Dom erreicht rund 157 Meter; der Fernsehturm ist höher.",
+        "hint2": "Die Aussichtsetage liegt bei 203 Metern; darüber folgen noch Restaurant, Schaft und Antenne.",
+        "unit": "Meter",
+        "questionContext": null,
+        "answerExplanation": "Der Betreiber nennt 368 Meter Gesamthöhe. Die Aussichtsetage ist deutlich niedriger als die Turmspitze.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 368
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Tháp truyền hình Berlin cao bao nhiêu, tính cả ăng-ten?",
+        "hint1": "Nhà thờ lớn Köln cao khoảng 157 mét; tháp truyền hình cao hơn.",
+        "hint2": "Tầng ngắm cảnh nằm ở độ cao 203 mét; phía trên vẫn còn nhà hàng, thân tháp và ăng-ten.",
+        "unit": "mét",
+        "answerExplanation": "Đơn vị vận hành công bố tổng chiều cao là 368 mét. Tầng ngắm cảnh nằm thấp hơn đáng kể so với đỉnh tháp.",
+        "questionContext": null
+      }
+    },
+    "GEO-0032": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie viele Stunden ist Tokio Berlin am 15. Januar 2026 zeitlich voraus?",
+        "hint1": "Buenos Aires liegt dann vier Stunden hinter Berlin; Tokios Abstand zu Berlin ist größer.",
+        "hint2": "Wenn Berlin an diesem Tag Mittag hat, ist in Tokio bereits Abend.",
+        "unit": "Stunden",
+        "questionContext": null,
+        "answerExplanation": "Berlin nutzt an diesem Tag UTC+1, Tokio UTC+9. Die Differenz beträgt acht Stunden; Tokio ist voraus.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 8
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Ngày 15 tháng 1 năm 2026, Tokyo đi trước Berlin bao nhiêu giờ?",
+        "hint1": "Khi đó Buenos Aires chậm hơn Berlin bốn giờ; khoảng cách giờ giữa Tokyo và Berlin lớn hơn.",
+        "hint2": "Khi ở Berlin là buổi trưa ngày hôm đó, ở Tokyo đã là buổi tối.",
+        "unit": "giờ",
+        "answerExplanation": "Hôm đó Berlin dùng UTC+1, còn Tokyo dùng UTC+9. Chênh lệch là tám giờ; Tokyo đi trước.",
+        "questionContext": null
+      }
+    },
+    "GEO-0033": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie viele Stunden ist Sydney Berlin am 15. Januar 2026 zeitlich voraus?",
+        "hint1": "Buenos Aires liegt dann vier Stunden hinter Berlin; Sydneys Abstand zu Berlin ist größer.",
+        "hint2": "Die Differenz übertrifft Berlins neun Stunden Abstand zu Los Angeles an diesem Tag.",
+        "unit": "Stunden",
+        "questionContext": null,
+        "answerExplanation": "Sydney nutzt im Januar UTC+11, Berlin UTC+1. Die australische Sommerzeit ist hier bereits berücksichtigt.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 10
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Ngày 15 tháng 1 năm 2026, Sydney đi trước Berlin bao nhiêu giờ?",
+        "hint1": "Khi đó Buenos Aires chậm hơn Berlin bốn giờ; khoảng cách giờ giữa Sydney và Berlin lớn hơn.",
+        "hint2": "Chênh lệch này còn lớn hơn khoảng cách chín giờ giữa Berlin và Los Angeles vào hôm đó.",
+        "unit": "giờ",
+        "answerExplanation": "Tháng 1, Sydney dùng UTC+11, còn Berlin dùng UTC+1. Giờ mùa hè của Australia đã được tính vào chênh lệch mười giờ này.",
+        "questionContext": null
+      }
+    },
+    "GEO-0034": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie lang ist der gesamte Eurotunnel laut Betreiber, mit einer Nachkommastelle?",
+        "hint1": "Der Gotthard-Straßentunnel ist rund 16,9 Kilometer lang; der Eurotunnel ist länger.",
+        "hint2": "Etwa 38 Kilometer verlaufen unter dem Meer; Landabschnitte kommen noch hinzu.",
+        "unit": "Kilometer",
+        "questionContext": null,
+        "answerExplanation": "LeShuttle nennt 50,5 Kilometer Gesamtlänge und rund 38 Kilometer unterseeischen Abschnitt. Gesucht ist nicht nur der Teil unter dem Ärmelkanal.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 50.5
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Theo đơn vị vận hành, toàn bộ đường hầm Eurotunnel dài bao nhiêu, lấy một chữ số thập phân?",
+        "hint1": "Đường hầm đường bộ Gotthard dài khoảng 16,9 kilômét; Eurotunnel dài hơn.",
+        "hint2": "Khoảng 38 kilômét nằm dưới biển; còn phải cộng thêm các đoạn trên đất liền.",
+        "unit": "kilômét",
+        "answerExplanation": "LeShuttle công bố tổng chiều dài là 50,5 kilômét, trong đó khoảng 38 kilômét nằm dưới biển. Câu hỏi không chỉ tính phần dưới eo biển Manche.",
+        "questionContext": null
+      }
+    },
+    "GEO-0035": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Welche Höhe nennt Niagara Parks für die kanadischen Horseshoe Falls?",
+        "hint1": "Das London Eye ist 135 Meter hoch; diese Wasserfälle sind niedriger.",
+        "hint2": "Fünf gedachte Zehn-Meter-Sprungtürme übereinander wären noch etwas niedriger.",
+        "unit": "Meter",
+        "questionContext": null,
+        "answerExplanation": "Niagara Parks gibt 57 Meter an. Andere Angaben zu den Niagarafällen können sich auf andere Teilfälle oder Bezugspunkte beziehen.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 57
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Niagara Parks công bố thác Horseshoe Falls phía Canada cao bao nhiêu?",
+        "hint1": "Vòng quay London Eye cao 135 mét; thác này thấp hơn.",
+        "hint2": "Giả sử chồng năm bục nhảy cao mười mét lên nhau thì vẫn còn thấp hơn một chút.",
+        "unit": "mét",
+        "answerExplanation": "Niagara Parks công bố chiều cao 57 mét. Các con số khác về thác Niagara có thể nói đến nhánh thác hoặc mốc đo khác.",
+        "questionContext": null
+      }
+    },
+    "GEO-0036": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie hoch ist der Mount Everest nach der gemeinsamen Messung von 2020, auf volle Meter gerundet?",
+        "hint1": "Die Zugspitze erreicht 2.962 Meter; der Everest ist deutlich höher.",
+        "hint2": "Selbst zwei gedachte Zugspitzen übereinander wären noch niedriger.",
+        "unit": "Meter",
+        "questionContext": null,
+        "answerExplanation": "China und Nepal veröffentlichten 8.848,86 Meter einschließlich Schneekappe. Auf volle Meter gerundet lautet die Referenz 8.849 Meter.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 8849
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Theo phép đo chung năm 2020, Everest cao bao nhiêu, làm tròn đến mét?",
+        "hint1": "Đỉnh Zugspitze cao 2.962 mét; Everest cao hơn nhiều.",
+        "hint2": "Ngay cả hai ngọn Zugspitze giả định chồng lên nhau cũng vẫn thấp hơn.",
+        "unit": "mét",
+        "answerExplanation": "Trung Quốc và Nepal công bố chiều cao 8.848,86 mét, tính cả lớp tuyết trên đỉnh. Làm tròn đến mét được 8.849 mét.",
+        "questionContext": null
+      }
+    },
+    "GEO-0037": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie viele Mitgliedstaaten hatten die Vereinten Nationen Ende 2025?",
+        "hint1": "Bei ihrer Gründung 1945 hatte die UNO erst 51 Mitglieder.",
+        "hint2": "Die 54 afrikanischen Mitgliedstaaten stellen mehr als ein Viertel der Gesamtzahl.",
+        "unit": "Mitgliedstaaten",
+        "questionContext": null,
+        "answerExplanation": "Ende 2025 waren es 193 Mitglieder. Die beiden Beobachterstaaten Heiliger Stuhl und Palästina sind dabei nicht mitgezählt.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 193
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Cuối năm 2025, Liên Hợp Quốc có bao nhiêu quốc gia thành viên?",
+        "hint1": "Khi thành lập năm 1945, Liên Hợp Quốc mới có 51 thành viên.",
+        "hint2": "54 quốc gia thành viên châu Phi chiếm hơn một phần tư tổng số.",
+        "unit": "quốc gia thành viên",
+        "answerExplanation": "Cuối năm 2025 có 193 thành viên. Hai nhà nước quan sát viên là Tòa Thánh và Palestine không được tính vào đây.",
+        "questionContext": null
+      }
+    },
+    "GEO-0038": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "In wie viele Regionen ist Italien politisch gegliedert?",
+        "hint1": "Österreich hat neun Bundesländer; Italien hat mehr Regionen.",
+        "hint2": "Fünf italienische Regionen haben ein Sonderstatut; sie bilden weniger als ein Drittel aller Regionen.",
+        "unit": "Regionen",
+        "questionContext": null,
+        "answerExplanation": "Artikel 131 der italienischen Verfassung zählt 20 Regionen auf. Artikel 116 nennt die fünf Regionen mit Sonderstatut.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 20
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Về hành chính, Italy được chia thành bao nhiêu vùng?",
+        "hint1": "Áo có chín bang; Italy có nhiều vùng hơn.",
+        "hint2": "Năm vùng của Italy có quy chế đặc biệt; chúng chiếm chưa đến một phần ba tổng số vùng.",
+        "unit": "vùng",
+        "answerExplanation": "Điều 131 của Hiến pháp Italy liệt kê 20 vùng. Điều 116 nêu năm vùng có quy chế đặc biệt.",
+        "questionContext": null
+      }
+    },
+    "GEO-0039": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Mit wie vielen Kilometern Gesamtlänge wirbt die Großglockner Hochalpenstraße?",
+        "hint1": "Der Gotthard-Straßentunnel ist rund 16,9 Kilometer lang; die gesamte Erlebnisstraße ist länger.",
+        "hint2": "Die Straße hat 36 Kehren; auch ihre Gesamtlänge übersteigt 36 Kilometer.",
+        "unit": "Kilometer",
+        "questionContext": null,
+        "answerExplanation": "Der Betreiber nennt für die Erlebnisstraße 48 Kilometer und 36 Kehren. Gemeint ist dessen Gesamtlängenangabe, nicht eine frei gewählte Anreise; aus einer Kehre wird nicht pauschal ein Kilometer abgeleitet.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 48
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Đường đèo Großglockner Hochalpenstraße quảng bá tổng chiều dài bao nhiêu kilômét?",
+        "hint1": "Đường hầm đường bộ Gotthard dài khoảng 16,9 kilômét; toàn bộ tuyến đường tham quan dài hơn.",
+        "hint2": "Đường có 36 khúc cua tay áo; tổng chiều dài cũng vượt 36 kilômét.",
+        "unit": "kilômét",
+        "answerExplanation": "Đơn vị vận hành công bố chiều dài 48 kilômét và 36 khúc cua tay áo. Đây là tổng chiều dài họ công bố, không phải một hành trình tự chọn; không được suy ra mỗi khúc cua tương ứng một kilômét.",
+        "questionContext": null
+      }
+    },
+    "GEO-0040": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie hoch ist der Kölner Dom, auf volle Meter gerundet?",
+        "hint1": "Der Berliner Fernsehturm erreicht 368 Meter; der Dom bleibt deutlich darunter.",
+        "hint2": "Die Aussichtsplattform des Südturms liegt knapp unter 100 Metern; die Turmspitze liegt deutlich höher.",
+        "unit": "Meter",
+        "questionContext": null,
+        "answerExplanation": "Die aktuelle Zahlenseite des Doms nennt 157,22 Meter für den Südturm und 157,18 Meter für den Nordturm. Beide ergeben gerundet 157 Meter; ältere Zentimeterangaben unterscheiden sich.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 157
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Nhà thờ lớn Köln cao bao nhiêu, làm tròn đến mét?",
+        "hint1": "Tháp truyền hình Berlin cao 368 mét; nhà thờ thấp hơn nhiều.",
+        "hint2": "Đài ngắm cảnh ở tháp phía nam nằm dưới 100 mét một chút; đỉnh tháp còn cao hơn đáng kể.",
+        "unit": "mét",
+        "answerExplanation": "Trang số liệu hiện tại của nhà thờ nêu tháp phía nam cao 157,22 mét và tháp phía bắc cao 157,18 mét. Cả hai đều làm tròn thành 157 mét; các số liệu cũ có phần xentimét khác nhau.",
+        "questionContext": null
+      }
+    },
+    "HIS-0031": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "In welchem Jahr wurde die D-Mark in den westlichen Besatzungszonen eingeführt?",
+        "hint1": "Der Erste Weltkrieg endete 1918; die Währungsreform kam später.",
+        "hint2": "Bei der Gründung der Bundesrepublik 1949 war die D-Mark bereits eingeführt.",
+        "unit": "Jahr",
+        "questionContext": null,
+        "answerExplanation": "Die westdeutsche Währungsreform trat am 20. Juni 1948 in Kraft. Die ostdeutsche Währungsreform ist hier nicht gemeint.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 1948
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Đồng Mác Đức được đưa vào lưu hành ở các khu vực chiếm đóng phía Tây vào năm nào?",
+        "hint1": "Chiến tranh thế giới thứ nhất kết thúc năm 1918; cuộc cải cách tiền tệ diễn ra sau đó.",
+        "hint2": "Khi Cộng hòa Liên bang Đức thành lập năm 1949, đồng Mác Đức đã được đưa vào lưu hành.",
+        "unit": "năm",
+        "answerExplanation": "Cuộc cải cách tiền tệ ở miền Tây nước Đức có hiệu lực ngày 20 tháng 6 năm 1948. Câu hỏi không nói đến cuộc cải cách tiền tệ ở miền Đông.",
+        "questionContext": null
+      }
+    },
+    "HIS-0032": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "In welchem Jahr begann der reguläre ICE-Verkehr in Deutschland?",
+        "hint1": "Die Berliner Mauer fiel 1989; der ICE-Regelverkehr begann später.",
+        "hint2": "Als 2002 Euro-Bargeld eingeführt wurde, fuhr der ICE bereits.",
+        "unit": "Jahr",
+        "questionContext": null,
+        "answerExplanation": "Der reguläre ICE-Verkehr begann am 2. Juni 1991 mit dem ICE 1. Versuchsfahrten und Rekorde zuvor zählen nicht als Regelbetrieb.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 1991
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Dịch vụ tàu ICE chạy theo lịch trình thường lệ ở Đức bắt đầu vào năm nào?",
+        "hint1": "Bức tường Berlin mở cửa năm 1989; dịch vụ ICE thường lệ bắt đầu sau đó.",
+        "hint2": "Khi tiền euro giấy và xu ra mắt năm 2002, ICE đã hoạt động.",
+        "unit": "năm",
+        "answerExplanation": "Dịch vụ ICE thường lệ bắt đầu ngày 2 tháng 6 năm 1991 với ICE 1. Các chuyến thử nghiệm và kỷ lục trước đó không được tính là vận hành thường lệ.",
+        "questionContext": null
+      }
+    },
+    "HIS-0033": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "In welchem Jahr begann der reguläre TGV-Verkehr zwischen Paris und Lyon?",
+        "hint1": "Das westdeutsche Farbfernsehen startete 1967; der TGV folgte später.",
+        "hint2": "Der deutsche ICE startete 1991; der TGV fuhr schon vorher.",
+        "unit": "Jahr",
+        "questionContext": null,
+        "answerExplanation": "1981 begann der kommerzielle TGV-Verkehr auf der Verbindung Paris–Lyon. Der genaue Tag der Einweihung und der Fahrplanstart liegen im selben Jahr.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 1981
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Dịch vụ TGV thường lệ giữa Paris và Lyon bắt đầu vào năm nào?",
+        "hint1": "Truyền hình màu thường lệ ở Tây Đức bắt đầu năm 1967; TGV xuất hiện sau đó.",
+        "hint2": "ICE của Đức bắt đầu năm 1991; TGV đã chạy trước thời điểm đó.",
+        "unit": "năm",
+        "answerExplanation": "Năm 1981, dịch vụ TGV thương mại bắt đầu trên tuyến Paris–Lyon. Lễ khánh thành và ngày bắt đầu chạy theo lịch trình đều nằm trong năm này.",
+        "questionContext": null
+      }
+    },
+    "HIS-0034": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "In welchem Jahr fuhr die erste deutsche Dampfeisenbahn zwischen Nürnberg und Fürth?",
+        "hint1": "Das erste Münchner Oktoberfest fand 1810 statt; die Eisenbahnfahrt war später.",
+        "hint2": "Bei der deutschen Reichsgründung 1871 lag die Premiere bereits zurück.",
+        "unit": "Jahr",
+        "questionContext": null,
+        "answerExplanation": "Die erste offizielle Adler-Fahrt fand am 7. Dezember 1835 statt. Gefragt ist die öffentliche Dampfeisenbahn, nicht eine frühere Grubenbahn.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 1835
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Tàu hỏa hơi nước đầu tiên của Đức chạy giữa Nürnberg và Fürth vào năm nào?",
+        "hint1": "Lễ hội Oktoberfest đầu tiên ở München diễn ra năm 1810; chuyến tàu đến sau đó.",
+        "hint2": "Khi Đế quốc Đức thành lập năm 1871, chuyến tàu đầu tiên đã là chuyện quá khứ.",
+        "unit": "năm",
+        "answerExplanation": "Chuyến chạy chính thức đầu tiên của đầu máy Adler diễn ra ngày 7 tháng 12 năm 1835. Câu hỏi nói đến đường sắt hơi nước công cộng, không phải đường sắt trong mỏ xuất hiện trước đó.",
+        "questionContext": null
+      }
+    },
+    "HIS-0035": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "In welchem Jahr kam der erste VW Golf in den Handel?",
+        "hint1": "Die erste bemannte Mondlandung war 1969; der Golf erschien später.",
+        "hint2": "1983 kam bereits der Golf II auf den Markt.",
+        "unit": "Jahr",
+        "questionContext": null,
+        "answerExplanation": "Volkswagen produzierte den Golf I ab März 1974; ab Mai stand er bei den Händlern. Der erste Golf GTI folgte erst später.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 1974
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Chiếc VW Golf đầu tiên được bán ra vào năm nào?",
+        "hint1": "Con người lần đầu đặt chân lên Mặt Trăng năm 1969; Golf xuất hiện sau đó.",
+        "hint2": "Năm 1983, Golf II đã ra thị trường.",
+        "unit": "năm",
+        "answerExplanation": "Volkswagen bắt đầu sản xuất Golf I từ tháng 3 năm 1974; xe có mặt tại đại lý từ tháng 5. Golf GTI đầu tiên ra mắt muộn hơn.",
+        "questionContext": null
+      }
+    },
+    "HIS-0036": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "In welchem Jahr brachte JVC den ersten VHS-Heimvideorekorder in Japan heraus?",
+        "hint1": "Das westdeutsche Farbfernsehen startete 1967; VHS kam später.",
+        "hint2": "Sony brachte den ersten Walkman 1979 heraus; VHS gab es schon vorher.",
+        "unit": "Jahr",
+        "questionContext": null,
+        "answerExplanation": "JVC führte den HR-3300 im Jahr 1976 ein. Es geht um den japanischen Marktstart, nicht um die spätere Verbreitung in Deutschland.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 1976
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "JVC đưa đầu ghi video gia đình VHS đầu tiên ra thị trường Nhật Bản vào năm nào?",
+        "hint1": "Truyền hình màu thường lệ ở Tây Đức bắt đầu năm 1967; VHS xuất hiện sau đó.",
+        "hint2": "Sony ra mắt Walkman đầu tiên năm 1979; VHS đã có trước đó.",
+        "unit": "năm",
+        "answerExplanation": "JVC giới thiệu HR-3300 vào năm 1976. Câu hỏi nói đến lần ra mắt ở Nhật Bản, không phải thời điểm VHS phổ biến tại Đức sau này.",
+        "questionContext": null
+      }
+    },
+    "HIS-0037": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "In welchem Jahr wurde die amerikanische Unabhängigkeitserklärung angenommen?",
+        "hint1": "Mozart wurde 1756 geboren; die Erklärung kam später.",
+        "hint2": "Die Französische Revolution begann 1789; die Erklärung war früher.",
+        "unit": "Jahr",
+        "questionContext": null,
+        "answerExplanation": "Der Kontinentalkongress nahm die Erklärung am 4. Juli 1776 an. Die Unterzeichnung aller Exemplare ist kein eigener gesuchter Zeitpunkt.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 1776
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Tuyên ngôn Độc lập Hoa Kỳ được thông qua vào năm nào?",
+        "hint1": "Mozart sinh năm 1756; bản tuyên ngôn xuất hiện sau đó.",
+        "hint2": "Cách mạng Pháp bắt đầu năm 1789; bản tuyên ngôn có trước đó.",
+        "unit": "năm",
+        "answerExplanation": "Quốc hội Lục địa thông qua bản tuyên ngôn ngày 4 tháng 7 năm 1776. Thời điểm ký tất cả các bản không phải điều đang được hỏi.",
+        "questionContext": null
+      }
+    },
+    "HIS-0038": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie alt wurde Albert Einstein in vollendeten Lebensjahren?",
+        "hint1": "Mozart wurde 35 Jahre alt; Einstein lebte deutlich länger.",
+        "hint2": "Bei seiner Nobelpreiszuerkennung war Einstein über 40; danach lebte er noch mehr als 30 Jahre.",
+        "unit": "Jahre",
+        "questionContext": null,
+        "answerExplanation": "Einstein lebte vom 14. März 1879 bis zum 18. April 1955. Seinen Nobelpreis für 1921 erhielt er erst 1922 zuerkannt.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 76
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Albert Einstein sống được bao nhiêu tuổi tròn?",
+        "hint1": "Mozart sống đến 35 tuổi; Einstein sống lâu hơn nhiều.",
+        "hint2": "Khi được trao giải Nobel, Einstein đã hơn 40 tuổi; sau đó ông còn sống hơn 30 năm.",
+        "unit": "tuổi",
+        "answerExplanation": "Einstein sinh ngày 14 tháng 3 năm 1879 và mất ngày 18 tháng 4 năm 1955. Giải Nobel mang niên hiệu 1921 của ông thực tế được trao vào năm 1922.",
+        "questionContext": null
+      }
+    },
+    "HIS-0039": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "In welchem Jahr endete der Zweite Weltkrieg in Europa?",
+        "hint1": "Das NS-Regime kam 1933 an die Macht; das Kriegsende war später.",
+        "hint2": "Bei der Gründung der Bundesrepublik 1949 war der Krieg in Europa bereits vorbei.",
+        "unit": "Jahr",
+        "questionContext": null,
+        "answerExplanation": "In Europa endete der Krieg im Mai 1945. Das spätere Kriegsende im Pazifik fällt ebenfalls in dieses Jahr, ist hier aber nicht der gesuchte Bezug.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 1945
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Chiến tranh thế giới thứ hai ở châu Âu kết thúc vào năm nào?",
+        "hint1": "Chế độ Quốc xã lên nắm quyền năm 1933; chiến tranh kết thúc sau đó.",
+        "hint2": "Khi Cộng hòa Liên bang Đức thành lập năm 1949, chiến tranh ở châu Âu đã kết thúc.",
+        "unit": "năm",
+        "answerExplanation": "Chiến tranh ở châu Âu kết thúc vào tháng 5 năm 1945. Chiến tranh ở Thái Bình Dương kết thúc muộn hơn trong cùng năm, nhưng không phải mốc được hỏi ở đây.",
+        "questionContext": null
+      }
+    },
+    "HIS-0040": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "In welchem Jahr erhielt Marie Curie ihren ersten Nobelpreis?",
+        "hint1": "Die ersten Nobelpreise wurden 1901 vergeben; ihr erster Preis kam später.",
+        "hint2": "Beim Beginn des Ersten Weltkriegs 1914 hatte sie bereits ihren ersten Nobelpreis.",
+        "unit": "Jahr",
+        "questionContext": null,
+        "answerExplanation": "Marie Curie erhielt 1903 den Physik-Nobelpreis gemeinsam mit Pierre Curie und Henri Becquerel. Ihr zweiter Nobelpreis war 1911 in Chemie.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 1903
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Marie Curie nhận giải Nobel đầu tiên vào năm nào?",
+        "hint1": "Các giải Nobel đầu tiên được trao năm 1901; giải đầu tiên của bà đến sau đó.",
+        "hint2": "Khi Chiến tranh thế giới thứ nhất bắt đầu năm 1914, bà đã có giải Nobel đầu tiên.",
+        "unit": "năm",
+        "answerExplanation": "Marie Curie nhận giải Nobel Vật lý năm 1903 cùng Pierre Curie và Henri Becquerel. Giải Nobel thứ hai của bà là giải Hóa học năm 1911.",
+        "questionContext": null
+      }
+    },
+    "FOD-0031": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie viele Milliliter umfasst ein zertifizierter italienischer Espresso ungefähr einschließlich Crema?",
+        "hint1": "Die dafür vorgesehene Tasse fasst 50 bis 100 Milliliter; der Espresso füllt sie nicht aus.",
+        "hint2": "Ein gedachter Schluck von 20 Millilitern wäre noch etwas kleiner.",
+        "unit": "Milliliter",
+        "questionContext": null,
+        "answerExplanation": "Das italienische Espresso-Institut nennt 25 Milliliter mit einer Toleranz von 2,5 Millilitern. Gemeint ist diese zertifizierte Portion, nicht jede Café-Zubereitung.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 25
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Một phần espresso Ý được chứng nhận có thể tích khoảng bao nhiêu, tính cả lớp crema?",
+        "hint1": "Tách dành cho loại này chứa được 50 đến 100 mililít; phần espresso không đầy tách.",
+        "hint2": "Một ngụm giả định 20 mililít vẫn còn ít hơn một chút.",
+        "unit": "mililít",
+        "answerExplanation": "Viện Espresso Italy quy định 25 mililít với sai số cho phép 2,5 mililít. Đây là phần theo tiêu chuẩn chứng nhận này, không phải mọi cách pha tại quán.",
+        "questionContext": null
+      }
+    },
+    "FOD-0032": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie viel Alkohol enthält Guinness Draught laut Hersteller?",
+        "hint1": "Baileys Original hat 17 Volumenprozent; das Stout liegt deutlich darunter.",
+        "hint2": "Guinness Draught ist sogar schwächer als ein gedachtes Bier mit fünf Volumenprozent.",
+        "unit": "Volumenprozent",
+        "questionContext": null,
+        "answerExplanation": "Für Guinness Draught nennt der Hersteller 4,2 Volumenprozent. Guinness Foreign Extra und andere Varianten sind damit nicht gemeint.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 4.2
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Theo nhà sản xuất, Guinness Draught có nồng độ cồn bao nhiêu?",
+        "hint1": "Baileys Original có 17 phần trăm thể tích cồn; loại bia đen này thấp hơn nhiều.",
+        "hint2": "Guinness Draught còn nhẹ hơn một loại bia giả định có năm phần trăm thể tích cồn.",
+        "unit": "phần trăm thể tích",
+        "answerExplanation": "Nhà sản xuất công bố Guinness Draught có 4,2 phần trăm thể tích cồn. Câu hỏi không nói đến Guinness Foreign Extra hay các biến thể khác.",
+        "questionContext": null
+      }
+    },
+    "FOD-0033": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie schwer ist ein Würfel frische Hefe von Dr. Oetker?",
+        "hint1": "Eine einzelne AAA-Batterie Energizer E92 wiegt 11,5 Gramm; der Hefewürfel ist schwerer.",
+        "hint2": "Selbst ein halber Würfel wiegt noch mehr als 20 Gramm.",
+        "unit": "Gramm",
+        "questionContext": null,
+        "answerExplanation": "Die Füllmenge beträgt 42 Gramm. Ein halber Würfel wiegt damit 21 Gramm; andere Hefeverpackungen können abweichen.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 42
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Một khối men tươi Dr. Oetker nặng bao nhiêu?",
+        "hint1": "Một pin AAA Energizer E92 nặng 11,5 gam; khối men nặng hơn.",
+        "hint2": "Ngay cả nửa khối men cũng nặng hơn 20 gam.",
+        "unit": "gam",
+        "answerExplanation": "Khối men có khối lượng tịnh 42 gam. Vì vậy nửa khối nặng 21 gam; các cách đóng gói men khác có thể có khối lượng khác.",
+        "questionContext": null
+      }
+    },
+    "FOD-0034": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie viele Pralinen enthält die klassische 200-Gramm-Packung Ferrero Rocher?",
+        "hint1": "15 Toffifee stecken in 125 Gramm; eine Rocher-Praline ist im Schnitt schwerer.",
+        "hint2": "Eine einzelne Rocher-Praline wiegt mehr als zehn Gramm.",
+        "unit": "Pralinen",
+        "questionContext": null,
+        "answerExplanation": "Die abgegrenzte Packung enthält 16 Stück. Ihr Stückgewicht liegt rechnerisch bei 12,5 Gramm; dieser exakte Divisor steht bewusst erst in der Auflösung.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 16
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Hộp Ferrero Rocher cổ điển 200 gam có bao nhiêu viên sô-cô-la?",
+        "hint1": "15 viên Toffifee nặng 125 gam; trung bình một viên Rocher nặng hơn.",
+        "hint2": "Một viên Rocher nặng hơn mười gam.",
+        "unit": "viên",
+        "answerExplanation": "Hộp được xác định trong câu hỏi có 16 viên. Tính ra mỗi viên nặng 12,5 gam; số chia chính xác này chỉ được nêu khi mở đáp án.",
+        "questionContext": null
+      }
+    },
+    "FOD-0035": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie viel Koffein enthält eine 250-Milliliter-Dose des klassischen Red Bull?",
+        "hint1": "Der Hersteller nennt für 250 Milliliter Cola ungefähr 28 Milligramm; Red Bull enthält mehr.",
+        "hint2": "Für gleich viel Filterkaffee nennt der Vergleich etwa 113 Milligramm; Red Bull liegt darunter.",
+        "unit": "Milligramm",
+        "questionContext": null,
+        "answerExplanation": "Die Dose enthält 80 Milligramm Koffein. Die Vergleichswerte für Cola und Filterkaffee sind ungefähre Werte aus der Herstellerdarstellung, keine Festwerte jeder Zubereitung.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 80
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Một lon Red Bull loại nguyên bản 250 mililít chứa bao nhiêu caffeine?",
+        "hint1": "Nhà sản xuất so sánh 250 mililít cola chứa khoảng 28 miligam; Red Bull nhiều hơn.",
+        "hint2": "Cùng lượng cà phê lọc được nêu khoảng 113 miligam; Red Bull thấp hơn.",
+        "unit": "miligam",
+        "answerExplanation": "Một lon chứa 80 miligam caffeine. Các số liệu so sánh về cola và cà phê lọc là giá trị gần đúng trong thông tin nhà sản xuất, không phải hằng số cho mọi cách pha.",
+        "questionContext": null
+      }
+    },
+    "FOD-0036": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie viel Alkohol enthält Baileys Original Irish Cream?",
+        "hint1": "Guinness Draught hat 4,2 Volumenprozent; der Sahnelikör liegt darüber.",
+        "hint2": "Ein gedachtes 50-Milliliter-Gläschen enthält weniger als zehn Milliliter reinen Alkohol.",
+        "unit": "Volumenprozent",
+        "questionContext": null,
+        "answerExplanation": "Baileys Original enthält 17 Volumenprozent Alkohol. Andere Produkte der Marke sind nicht automatisch gleich stark.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 17
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Baileys Original Irish Cream có nồng độ cồn bao nhiêu?",
+        "hint1": "Guinness Draught có 4,2 phần trăm thể tích cồn; rượu kem này cao hơn.",
+        "hint2": "Một ly giả định 50 mililít chứa chưa đến mười mililít cồn nguyên chất.",
+        "unit": "phần trăm thể tích",
+        "answerExplanation": "Baileys Original có 17 phần trăm thể tích cồn. Các sản phẩm khác cùng thương hiệu không nhất thiết có cùng nồng độ.",
+        "questionContext": null
+      }
+    },
+    "FOD-0037": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie hoch ist der Fettanteil der Weihenstephan-Schlagsahne in der wiederverschließbaren Frische-Packung?",
+        "hint1": "Fettarme Milch mit 1,5 Prozent Fett liegt deutlich darunter.",
+        "hint2": "Weihenstephan-Butter enthält 82 Prozent Fett; selbst die Hälfte davon wäre noch mehr.",
+        "unit": "Prozent",
+        "questionContext": null,
+        "answerExplanation": "Der Hersteller nennt für diese Schlagsahne 32 Prozent Fett. Ein allgemeiner Wert für alle Schlagsahne-Produkte wäre nicht eindeutig.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 32
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Kem tươi đánh bông Weihenstephan trong hộp có nắp đóng lại được chứa bao nhiêu phần trăm chất béo?",
+        "hint1": "Sữa ít béo với 1,5 phần trăm chất béo thấp hơn nhiều.",
+        "hint2": "Bơ Weihenstephan chứa 82 phần trăm chất béo; ngay cả một nửa tỷ lệ đó cũng cao hơn.",
+        "unit": "phần trăm",
+        "answerExplanation": "Nhà sản xuất công bố loại kem tươi đánh bông này chứa 32 phần trăm chất béo. Không thể áp dụng một con số chung cho mọi sản phẩm kem đánh bông.",
+        "questionContext": null
+      }
+    },
+    "FOD-0038": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie viele Kilokalorien werden bei Nährwertangaben pro Gramm Eiweiß angesetzt?",
+        "hint1": "Für ein Gramm Fett werden neun Kilokalorien angesetzt; Eiweiß liegt darunter.",
+        "hint2": "Auch Alkohol liefert mit sieben Kilokalorien pro Gramm mehr.",
+        "unit": "Kilokalorien",
+        "questionContext": null,
+        "answerExplanation": "Die EU-Verordnung setzt für Eiweiß 17 Kilojoule beziehungsweise vier Kilokalorien je Gramm an. Gemeint ist der Kennzeichnungsfaktor, nicht der Energiegehalt eines ganzen Lebensmittels.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 4
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Khi ghi thông tin dinh dưỡng, mỗi gam protein được tính bao nhiêu kilocalo?",
+        "hint1": "Mỗi gam chất béo được tính chín kilocalo; protein thấp hơn.",
+        "hint2": "Cồn cũng cung cấp nhiều hơn, với bảy kilocalo mỗi gam.",
+        "unit": "kilocalo",
+        "answerExplanation": "Quy định EU dùng hệ số 17 kilojoule, tương ứng bốn kilocalo cho mỗi gam protein. Đây là hệ số ghi nhãn, không phải năng lượng của cả một loại thực phẩm.",
+        "questionContext": null
+      }
+    },
+    "FOD-0039": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie schwer ist ein originaler HARIBO-Goldbär laut Jubiläums-Factsheet 2022 ungefähr?",
+        "hint1": "Eine Ein-Euro-Münze wiegt 7,5 Gramm; ein Goldbär ist leichter.",
+        "hint2": "Zehn gedachte Goldbären wären zusammen schwerer als 20 Gramm.",
+        "unit": "Gramm",
+        "questionContext": null,
+        "answerExplanation": "HARIBO nennt für das Original 2,3 Gramm. Es ist eine ungefähre Produktangabe, kein garantiertes Gewicht jedes einzelnen Fruchtgummis.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 2.3
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Theo bảng thông tin kỷ niệm năm 2022, một viên HARIBO Goldbär nguyên bản nặng khoảng bao nhiêu?",
+        "hint1": "Đồng xu một euro nặng 7,5 gam; một viên kẹo gấu nhẹ hơn.",
+        "hint2": "Mười viên kẹo gấu giả định cộng lại sẽ nặng hơn 20 gam.",
+        "unit": "gam",
+        "answerExplanation": "HARIBO nêu khối lượng của viên nguyên bản là 2,3 gam. Đây là thông số sản phẩm gần đúng, không phải khối lượng được bảo đảm cho từng viên kẹo riêng lẻ.",
+        "questionContext": null
+      }
+    },
+    "FOD-0040": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie viel Kakaobutter muss weiße Schokolade nach EU-Vorgabe mindestens enthalten?",
+        "hint1": "Weihenstephan-Butter enthält 82 Prozent Fett; die gesuchte Kakaobutter-Mindestquote liegt deutlich darunter.",
+        "hint2": "Mindestens 14 Prozent Milchtrockenmasse sind vorgeschrieben; die Kakaobutter-Mindestquote ist höher.",
+        "unit": "Prozent",
+        "questionContext": null,
+        "answerExplanation": "Die EU-Richtlinie nennt mindestens 20 Prozent Kakaobutter und 14 Prozent Milchtrockenmasse. Kakaobutter und Milchfett sind unterschiedliche Bestandteile; dunkle Kakaobestandteile sind für weiße Schokolade nicht vorgeschrieben.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 20
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Theo quy định EU, sô-cô-la trắng phải chứa tối thiểu bao nhiêu phần trăm bơ ca cao?",
+        "hint1": "Bơ Weihenstephan chứa 82 phần trăm chất béo; mức tối thiểu bơ ca cao cần tìm thấp hơn nhiều.",
+        "hint2": "Phải có ít nhất 14 phần trăm chất khô từ sữa; mức tối thiểu bơ ca cao cao hơn.",
+        "unit": "phần trăm",
+        "answerExplanation": "Chỉ thị EU quy định tối thiểu 20 phần trăm bơ ca cao và 14 phần trăm chất khô từ sữa. Bơ ca cao và chất béo sữa là các thành phần khác nhau; sô-cô-la trắng không bắt buộc chứa phần ca cao sẫm màu.",
+        "questionContext": null
+      }
+    },
+    "SCI-0031": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie schnell ist Licht im Vakuum, auf Tausend Kilometer pro Sekunde gerundet?",
+        "hint1": "Licht schafft pro Sekunde mehr als fünf Erdumrundungen à rund 40.000 Kilometer.",
+        "hint2": "Der Mond ist im Mittel 384.400 Kilometer entfernt; Licht braucht dafür mehr als eine Sekunde.",
+        "unit": "Kilometer pro Sekunde",
+        "questionContext": null,
+        "answerExplanation": "Der definierte Wert beträgt 299.792,458 Kilometer pro Sekunde. Auf Tausender gerundet ergibt das 300.000; die beiden Vergleiche liefern bewusst nur eine Größenordnung.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 300000
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Ánh sáng truyền trong chân không nhanh bao nhiêu, làm tròn đến hàng nghìn kilômét mỗi giây?",
+        "hint1": "Trong một giây, ánh sáng đi xa hơn năm vòng quanh Trái Đất, mỗi vòng khoảng 40.000 kilômét.",
+        "hint2": "Mặt Trăng cách trung bình 384.400 kilômét; ánh sáng cần hơn một giây để đi hết quãng đường đó.",
+        "unit": "kilômét mỗi giây",
+        "answerExplanation": "Giá trị được định nghĩa là 299.792,458 kilômét mỗi giây. Làm tròn đến hàng nghìn được 300.000; hai phép so sánh chỉ nhằm gợi ý độ lớn.",
+        "questionContext": null
+      }
+    },
+    "SCI-0032": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Bei welcher Temperatur siedet reines Wasser unter Normaldruck auf Meereshöhe?",
+        "hint1": "Ein auf 180 Grad eingestellter Backofen ist heißer.",
+        "hint2": "Reiner Alkohol siedet schon bei ungefähr 78 Grad; Wasser braucht mehr.",
+        "unit": "Grad Celsius",
+        "questionContext": null,
+        "answerExplanation": "Unter Normaldruck liegt der übliche Siedepunkt bei 100 Grad Celsius. Auf Bergen und bei anderem Druck gilt dieser Wert nicht allgemein.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 100
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Nước tinh khiết sôi ở nhiệt độ bao nhiêu dưới áp suất tiêu chuẩn tại mực nước biển?",
+        "hint1": "Một lò nướng được đặt ở 180 độ nóng hơn.",
+        "hint2": "Cồn nguyên chất đã sôi ở khoảng 78 độ; nước cần nhiệt độ cao hơn.",
+        "unit": "độ C",
+        "answerExplanation": "Dưới áp suất tiêu chuẩn, điểm sôi thông thường là 100 độ C. Ở vùng núi hoặc áp suất khác, con số này không phải lúc nào cũng đúng.",
+        "questionContext": null
+      }
+    },
+    "SCI-0033": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie viele Tage dauert die Hundeträchtigkeit ab Eisprung laut Merck ungefähr?",
+        "hint1": "Beim Hauskaninchen sind es ungefähr 31 Tage; Hunde brauchen länger.",
+        "hint2": "Beim Schwein sind es ungefähr 114 Tage; Hunde brauchen weniger Zeit.",
+        "unit": "Tage",
+        "questionContext": null,
+        "answerExplanation": "Merck nennt 62 bis 64 Tage ab Eisprung; als ungefähre Referenz wird die Mitte 63 verwendet. Ab einem beliebigen Decktermin kann die beobachtete Zeit deutlich anders ausfallen.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 63
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Theo Merck, chó mang thai khoảng bao nhiêu ngày kể từ lúc rụng trứng?",
+        "hint1": "Thỏ nhà mang thai khoảng 31 ngày; chó cần lâu hơn.",
+        "hint2": "Lợn mang thai khoảng 114 ngày; chó cần ít thời gian hơn.",
+        "unit": "ngày",
+        "answerExplanation": "Merck nêu 62 đến 64 ngày tính từ lúc rụng trứng; câu hỏi lấy giá trị gần đúng ở giữa là 63. Nếu tính từ một lần phối giống bất kỳ, thời gian quan sát được có thể khác đáng kể.",
+        "questionContext": null
+      }
+    },
+    "SCI-0034": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie lang können Blauwale laut WWF ungefähr werden?",
+        "hint1": "Ein gedachter zwölf Meter langer Stadtbus wäre deutlich kürzer.",
+        "hint2": "Auch zwei solche Busse direkt hintereinander wären noch kürzer.",
+        "unit": "Meter",
+        "questionContext": null,
+        "answerExplanation": "WWF Junior nennt bis zu 33 Meter. Das ist eine obere Größenangabe für die Art, keine typische Länge jedes Blauwals.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 33
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Theo WWF, cá voi xanh có thể dài khoảng bao nhiêu?",
+        "hint1": "Một xe buýt đô thị giả định dài mười hai mét sẽ ngắn hơn nhiều.",
+        "hint2": "Ngay cả hai xe buýt như vậy nối đuôi nhau cũng vẫn ngắn hơn.",
+        "unit": "mét",
+        "answerExplanation": "WWF Junior nêu chiều dài có thể đạt tới 33 mét. Đây là giới hạn kích thước được nêu cho loài, không phải chiều dài điển hình của mọi cá voi xanh.",
+        "questionContext": null
+      }
+    },
+    "SCI-0035": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie viele Gramm Salz stecken im Mittel in einem Kilogramm Ozeanwasser?",
+        "hint1": "Die DGE nennt höchstens sechs Gramm Speisesalz täglich für Erwachsene; im Kilo Ozeanwasser steckt mehr.",
+        "hint2": "Ein gedachtes 25-Gramm-Salztütchen wäre noch nicht genug.",
+        "unit": "Gramm",
+        "questionContext": null,
+        "answerExplanation": "Die USGS nennt ungefähr 35.000 Gewichtsteile Salz je Million Gewichtsteile Meerwasser, also rund 35 Gramm pro Kilogramm. Ein Kilogramm und ein Liter Meerwasser sind nicht identisch.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 35
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Trung bình một kilôgam nước đại dương chứa bao nhiêu gam muối?",
+        "hint1": "DGE nêu mức tối đa sáu gam muối ăn mỗi ngày cho người lớn; một kilôgam nước biển chứa nhiều hơn.",
+        "hint2": "Một gói muối giả định 25 gam vẫn chưa đủ.",
+        "unit": "gam",
+        "answerExplanation": "USGS nêu khoảng 35.000 phần khối lượng muối trong một triệu phần khối lượng nước biển, tức khoảng 35 gam trên mỗi kilôgam. Một kilôgam và một lít nước biển không phải là cùng một lượng.",
+        "questionContext": null
+      }
+    },
+    "SCI-0036": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie viele Monate dauert die Tragzeit eines Pferdes laut Merck ungefähr?",
+        "hint1": "Bei einer Ziege dauert sie ungefähr fünf Monate; beim Pferd länger.",
+        "hint2": "Bei einer Kuh sind es ungefähr neun Monate; Pferde brauchen noch etwas länger.",
+        "unit": "Monate",
+        "questionContext": null,
+        "answerExplanation": "Merck nennt für Pferde rund elf Monate. Es handelt sich um eine ungefähre Artangabe, nicht um einen feststehenden Geburtstermin jeder Stute.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 11
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Theo Merck, ngựa mang thai khoảng bao nhiêu tháng?",
+        "hint1": "Dê mang thai khoảng năm tháng; ngựa lâu hơn.",
+        "hint2": "Bò mang thai khoảng chín tháng; ngựa vẫn cần lâu hơn một chút.",
+        "unit": "tháng",
+        "answerExplanation": "Merck nêu ngựa mang thai khoảng mười một tháng. Đây là thông số gần đúng của loài, không phải ngày sinh cố định cho từng con ngựa cái.",
+        "questionContext": null
+      }
+    },
+    "SCI-0037": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie viel wiegt ein Liter reines Wasser bei vier Grad Celsius ungefähr?",
+        "hint1": "Eine Männer-Wettkampfkugel beim Kugelstoßen wiegt 7,26 Kilogramm; das Wasser ist leichter.",
+        "hint2": "Eine gedachte 500-Gramm-Packung Mehl wäre dagegen leichter als das Wasser.",
+        "unit": "Kilogramm",
+        "questionContext": null,
+        "answerExplanation": "Die Dichte liegt bei dieser Temperatur sehr nahe an einem Kilogramm pro Liter. Gefäßgewicht wird nicht mitgezählt und keine laborgenaue Messung behauptet.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 1
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Một lít nước tinh khiết ở bốn độ C nặng khoảng bao nhiêu?",
+        "hint1": "Quả tạ thi đấu nam trong môn đẩy tạ nặng 7,26 kilôgam; lượng nước này nhẹ hơn.",
+        "hint2": "Một gói bột mì giả định 500 gam lại nhẹ hơn lượng nước này.",
+        "unit": "kilôgam",
+        "answerExplanation": "Ở nhiệt độ này, khối lượng riêng rất gần một kilôgam trên một lít. Không tính khối lượng bình chứa và không khẳng định đây là phép đo chính xác trong phòng thí nghiệm.",
+        "questionContext": null
+      }
+    },
+    "SCI-0038": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie lange dauert ein Merkurjahr, auf ganze Erdentage gerundet?",
+        "hint1": "Ein Erdjahr dauert ungefähr 365 Tage; Merkur umkreist die Sonne schneller.",
+        "hint2": "Selbst die Venus braucht mit rund 225 Erdentagen länger.",
+        "unit": "Erdentage",
+        "questionContext": null,
+        "answerExplanation": "Die NASA gibt rund 88 Erdentage für einen Umlauf an. Ein Merkurjahr ist nicht dasselbe wie dessen Rotations- oder Sonnentag.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 88
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Một năm trên Sao Thủy kéo dài bao nhiêu ngày Trái Đất, làm tròn đến ngày?",
+        "hint1": "Một năm Trái Đất dài khoảng 365 ngày; Sao Thủy quay quanh Mặt Trời nhanh hơn.",
+        "hint2": "Ngay cả Sao Kim, với khoảng 225 ngày Trái Đất, cũng cần lâu hơn.",
+        "unit": "ngày Trái Đất",
+        "answerExplanation": "NASA nêu thời gian một vòng quỹ đạo là khoảng 88 ngày Trái Đất. Một năm Sao Thủy không đồng nghĩa với ngày tự quay hay ngày Mặt Trời trên hành tinh này.",
+        "questionContext": null
+      }
+    },
+    "SCI-0039": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie lange dauert ein Saturnjahr ungefähr in Erdjahren, mit einer Nachkommastelle?",
+        "hint1": "Jupiter braucht etwa 11,9 Erdjahre; Saturn braucht länger.",
+        "hint2": "Uranus benötigt rund 84 Erdjahre; Saturn bleibt deutlich darunter.",
+        "unit": "Erdjahre",
+        "questionContext": null,
+        "answerExplanation": "Die NASA nennt etwa 29,4 Erdjahre pro Umlauf. Die Dauer eines Saturntages ist davon unabhängig.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 29.4
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Một năm trên Sao Thổ dài khoảng bao nhiêu năm Trái Đất, lấy một chữ số thập phân?",
+        "hint1": "Sao Mộc cần khoảng 11,9 năm Trái Đất; Sao Thổ cần lâu hơn.",
+        "hint2": "Sao Thiên Vương cần khoảng 84 năm Trái Đất; Sao Thổ thấp hơn nhiều.",
+        "unit": "năm Trái Đất",
+        "answerExplanation": "NASA nêu thời gian một vòng quỹ đạo khoảng 29,4 năm Trái Đất. Độ dài một ngày trên Sao Thổ là đại lượng khác.",
+        "questionContext": null
+      }
+    },
+    "SCI-0040": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Bei welcher Temperatur siedet reiner Alkohol unter Normaldruck, auf volle Grad gerundet?",
+        "hint1": "Wasser siedet unter Normaldruck bei ungefähr 100 Grad; reiner Alkohol früher.",
+        "hint2": "Bei 60 Grad ist der normale Siedepunkt von reinem Alkohol noch nicht erreicht.",
+        "unit": "Grad Celsius",
+        "questionContext": null,
+        "answerExplanation": "NIST nennt für Ethanol ungefähr 351,5 Kelvin, entsprechend 78,35 Grad Celsius und gerundet 78 Grad. Alkohol-Wasser-Gemische müssen nicht denselben Siedepunkt haben.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 78
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Cồn nguyên chất sôi ở nhiệt độ bao nhiêu dưới áp suất tiêu chuẩn, làm tròn đến độ?",
+        "hint1": "Nước sôi dưới áp suất tiêu chuẩn ở khoảng 100 độ; cồn nguyên chất sôi sớm hơn.",
+        "hint2": "Ở 60 độ vẫn chưa đạt điểm sôi bình thường của cồn nguyên chất.",
+        "unit": "độ C",
+        "answerExplanation": "NIST nêu điểm sôi của ethanol khoảng 351,5 kelvin, tương ứng 78,35 độ C và làm tròn thành 78 độ. Hỗn hợp cồn và nước không nhất thiết có cùng điểm sôi.",
+        "questionContext": null
+      }
+    },
+    "TEC-0031": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie viele Bildpunkte hat ein Full-HD-Bild in der Breite?",
+        "hint1": "Ein UHD-Bild ist 3.840 Pixel breit; Full HD ist schmaler.",
+        "hint2": "Die Höhe beträgt 1.080 Pixel; die gesuchte Breite ist größer.",
+        "unit": "Pixel",
+        "questionContext": null,
+        "answerExplanation": "Full HD entspricht 1.920 mal 1.080 Bildpunkten. Das genaue Seitenverhältnis wird vor der Auflösung bewusst nicht als weiterer Rechenfaktor genannt.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 1920
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Một hình ảnh Full HD có bao nhiêu điểm ảnh theo chiều ngang?",
+        "hint1": "Hình UHD rộng 3.840 điểm ảnh; Full HD hẹp hơn.",
+        "hint2": "Chiều cao là 1.080 điểm ảnh; chiều rộng cần tìm lớn hơn.",
+        "unit": "điểm ảnh",
+        "answerExplanation": "Full HD có độ phân giải 1.920 × 1.080 điểm ảnh. Tỷ lệ khung hình chính xác được cố ý không nêu thêm trước khi mở đáp án để tránh tạo đủ dữ kiện tính ra kết quả.",
+        "questionContext": null
+      }
+    },
+    "TEC-0032": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Welche Höchstgeschwindigkeit nennt die Deutsche Bahn für den ICE 3neo?",
+        "hint1": "Concorde flog ungefähr 2.170 Kilometer pro Stunde; der ICE ist deutlich langsamer.",
+        "hint2": "Eine gedachte Fahrt mit 300 Kilometern pro Stunde schöpft die technische Höchstgeschwindigkeit noch nicht aus.",
+        "unit": "Kilometer pro Stunde",
+        "questionContext": null,
+        "answerExplanation": "Das DB-Faktenblatt nennt 320 Kilometer pro Stunde. Gemeint ist die technische Höchstgeschwindigkeit, nicht die auf jeder deutschen Strecke gefahrene Geschwindigkeit.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 320
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Deutsche Bahn công bố tốc độ tối đa của ICE 3neo là bao nhiêu?",
+        "hint1": "Concorde bay khoảng 2.170 kilômét mỗi giờ; ICE chậm hơn nhiều.",
+        "hint2": "Giả sử tàu chạy 300 kilômét mỗi giờ thì vẫn chưa đạt hết tốc độ tối đa theo thiết kế.",
+        "unit": "kilômét mỗi giờ",
+        "answerExplanation": "Bảng thông số của DB nêu 320 kilômét mỗi giờ. Đây là tốc độ tối đa kỹ thuật, không phải tốc độ chạy trên mọi tuyến đường sắt Đức.",
+        "questionContext": null
+      }
+    },
+    "TEC-0033": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Welche Spannweite hat der Airbus A380-800, auf volle Meter gerundet?",
+        "hint1": "Die 100-Meter-Sprintstrecke ist länger als seine Spannweite.",
+        "hint2": "Ein gedachter 50 Meter langer Schwimmbeckenrand wäre noch kürzer.",
+        "unit": "Meter",
+        "questionContext": null,
+        "answerExplanation": "Airbus nennt 79,75 Meter Spannweite. Gerundet sind es 80 Meter; Länge und Spannweite sind verschiedene Größen.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 80
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Sải cánh của Airbus A380-800 là bao nhiêu, làm tròn đến mét?",
+        "hint1": "Đường chạy nước rút 100 mét dài hơn sải cánh này.",
+        "hint2": "Một cạnh bể bơi giả định dài 50 mét vẫn còn ngắn hơn.",
+        "unit": "mét",
+        "answerExplanation": "Airbus công bố sải cánh 79,75 mét. Làm tròn được 80 mét; chiều dài thân và sải cánh là hai kích thước khác nhau.",
+        "questionContext": null
+      }
+    },
+    "TEC-0034": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "In welchem Jahr stellte Apple das erste iPhone vor?",
+        "hint1": "Google wurde 1998 gegründet; das erste iPhone wurde später vorgestellt.",
+        "hint2": "Das erste iPad wurde 2010 vorgestellt; das iPhone kam vorher.",
+        "unit": "Jahr",
+        "questionContext": null,
+        "answerExplanation": "Steve Jobs stellte das erste iPhone am 9. Januar 2007 vor. Vorstellung und US-Verkaufsstart liegen hier im selben Jahr.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 2007
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Apple giới thiệu iPhone đầu tiên vào năm nào?",
+        "hint1": "Google được thành lập năm 1998; iPhone đầu tiên được giới thiệu sau đó.",
+        "hint2": "iPad đầu tiên được giới thiệu năm 2010; iPhone có trước đó.",
+        "unit": "năm",
+        "answerExplanation": "Steve Jobs giới thiệu iPhone đầu tiên ngày 9 tháng 1 năm 2007. Lần giới thiệu và thời điểm bắt đầu bán tại Mỹ đều nằm trong năm này.",
+        "questionContext": null
+      }
+    },
+    "TEC-0035": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "In welchem Jahr wurden EU-Energielabel für Haushaltskühlschränke erstmals verpflichtend?",
+        "hint1": "Das westdeutsche Farbfernsehen startete 1967; die Label kamen später.",
+        "hint2": "Bei der Einführung von Euro-Bargeld 2002 gab es die Label bereits.",
+        "unit": "Jahr",
+        "questionContext": null,
+        "answerExplanation": "Die Europäische Kommission nennt 1995 für die erste verpflichtend gekennzeichnete Produktgruppe Kühlschränke und Gefriergeräte. Die neue A-bis-G-Skala von 2021 ist ein anderer Meilenstein.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 1995
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Nhãn năng lượng EU lần đầu trở thành bắt buộc với tủ lạnh gia đình vào năm nào?",
+        "hint1": "Truyền hình màu thường lệ ở Tây Đức bắt đầu năm 1967; nhãn này đến sau đó.",
+        "hint2": "Khi tiền euro giấy và xu được đưa vào lưu hành năm 2002, nhãn đã tồn tại.",
+        "unit": "năm",
+        "answerExplanation": "Ủy ban châu Âu nêu năm 1995 cho nhóm sản phẩm đầu tiên phải dán nhãn là tủ lạnh và tủ đông. Thang A đến G mới năm 2021 là một mốc khác.",
+        "questionContext": null
+      }
+    },
+    "TEC-0036": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie lang ist eine EPAL-1-Europalette an ihrer längeren Seite?",
+        "hint1": "Ein DIN-A4-Blatt ist an seiner langen Seite 29,7 Zentimeter lang; die Palette ist länger.",
+        "hint2": "Selbst ein Meterstab reicht längs noch nicht ganz darüber.",
+        "unit": "Zentimeter",
+        "questionContext": null,
+        "answerExplanation": "Die normierte Europalette misst 1.200 mal 800 Millimeter. Gesucht ist die längere Seite, also 120 Zentimeter.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 120
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Cạnh dài của pallet châu Âu EPAL 1 dài bao nhiêu?",
+        "hint1": "Cạnh dài của một tờ A4 là 29,7 xentimét; pallet dài hơn.",
+        "hint2": "Ngay cả thước một mét cũng chưa đủ dài để đo hết cạnh đó.",
+        "unit": "xentimét",
+        "answerExplanation": "Pallet châu Âu theo chuẩn có kích thước 1.200 × 800 milimét. Cạnh dài được hỏi là 120 xentimét.",
+        "questionContext": null
+      }
+    },
+    "TEC-0037": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie viele reguläre Tasten hat eine typische deutsche ISO-Vollformat-Windows-Tastatur ohne zusätzliche Sondertasten?",
+        "hint1": "Ein modernes Klavier hat gewöhnlich 88 Tasten; die Tastatur hat mehr.",
+        "hint2": "Auch ohne Nummernblock wären es noch über 80 Tasten; gesucht ist die vollständige Ausführung.",
+        "unit": "Tasten",
+        "questionContext": null,
+        "answerExplanation": "Das übliche ISO-Vollformat für Windows hat 105 reguläre Tasten. Kompakte Laptop-Layouts, Multimedia-Zusatztasten und andere nationale Standards sind ausgeschlossen.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 105
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Một bàn phím Windows chuẩn ISO đầy đủ thông thường ở Đức có bao nhiêu phím thường, không tính phím phụ bổ sung?",
+        "hint1": "Một đàn piano hiện đại thông thường có 88 phím; bàn phím máy tính có nhiều hơn.",
+        "hint2": "Ngay cả khi không tính cụm phím số, nó vẫn có hơn 80 phím; câu hỏi tính bản đầy đủ.",
+        "unit": "phím",
+        "answerExplanation": "Bàn phím Windows chuẩn ISO đầy đủ thông thường có 105 phím thường. Không tính bố cục laptop nhỏ gọn, phím đa phương tiện bổ sung hay các chuẩn quốc gia khác.",
+        "questionContext": null
+      }
+    },
+    "TEC-0038": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie lang darf gewöhnliches Lufthansa-Handgepäck maximal sein, Stand 24. Dezember 2026?",
+        "hint1": "Ein Meterstab wäre für die längste zulässige Kante deutlich zu lang.",
+        "hint2": "Für die Breite erlaubt Lufthansa 40 Zentimeter; die gesuchte längste Kante ist größer.",
+        "unit": "Zentimeter",
+        "questionContext": null,
+        "answerExplanation": "Lufthansa nennt für gewöhnliches Handgepäck höchstens 55 mal 40 mal 23 Zentimeter. Ob ein Tarif ein solches Gepäckstück einschließt, ist eine andere Frage; Sonderfälle können abweichen.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 55
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Theo quy định ngày 24 tháng 12 năm 2026, hành lý xách tay thông thường của Lufthansa được dài tối đa bao nhiêu?",
+        "hint1": "Thước một mét sẽ dài hơn nhiều so với cạnh dài nhất được cho phép.",
+        "hint2": "Lufthansa cho phép chiều rộng 40 xentimét; cạnh dài nhất được hỏi lớn hơn.",
+        "unit": "xentimét",
+        "answerExplanation": "Lufthansa công bố kích thước hành lý xách tay thông thường tối đa 55 × 40 × 23 xentimét. Việc hạng vé có bao gồm loại hành lý này hay không là vấn đề khác; các trường hợp đặc biệt có thể khác.",
+        "questionContext": null
+      }
+    },
+    "TEC-0039": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Welche Nennspannung hat eine gewöhnliche Haushaltssteckdose in Deutschland?",
+        "hint1": "In den USA sind 120 Volt üblich; in Deutschland ist der Nennwert höher.",
+        "hint2": "Die ältere deutsche Angabe von 220 Volt liegt etwas unter dem heutigen Nennwert.",
+        "unit": "Volt",
+        "questionContext": null,
+        "answerExplanation": "Die übliche Nennspannung beträgt 230 Volt Wechselspannung. Das ist kein Versprechen eines jederzeit exakt gemessenen Werts.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 230
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Điện áp danh định của ổ điện gia đình thông thường tại Đức là bao nhiêu?",
+        "hint1": "Ở Mỹ, 120 vôn là mức thông thường; tại Đức, điện áp danh định cao hơn.",
+        "hint2": "Con số 220 vôn trước đây của Đức thấp hơn một chút so với mức danh định hiện nay.",
+        "unit": "vôn",
+        "answerExplanation": "Điện áp danh định thông thường là 230 vôn xoay chiều. Điều này không có nghĩa điện áp đo được luôn luôn chính xác bằng con số đó.",
+        "questionContext": null
+      }
+    },
+    "TEC-0040": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie breit ist Deutschlands Normalspurgleis zwischen den inneren Schienenkanten?",
+        "hint1": "Ein Meterstab wäre zwischen den Schienen zu kurz.",
+        "hint2": "Auch die 120 Zentimeter lange Seite einer Europalette wäre noch kürzer.",
+        "unit": "Zentimeter",
+        "questionContext": null,
+        "answerExplanation": "Die Normalspur beträgt 1.435 Millimeter, also 143,5 Zentimeter. Gemeint ist der lichte Abstand der Schienenköpfe, nicht die gesamte Breite des Gleisbetts.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 143.5
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Khổ đường sắt tiêu chuẩn tại Đức rộng bao nhiêu giữa hai mép trong của ray?",
+        "hint1": "Thước một mét sẽ ngắn hơn khoảng cách giữa hai ray.",
+        "hint2": "Ngay cả cạnh dài 120 xentimét của một pallet châu Âu cũng vẫn ngắn hơn.",
+        "unit": "xentimét",
+        "answerExplanation": "Khổ đường tiêu chuẩn là 1.435 milimét, tương ứng 143,5 xentimét. Đây là khoảng cách thông thủy giữa hai đầu ray, không phải toàn bộ chiều rộng nền đường sắt.",
+        "questionContext": null
+      }
+    },
+    "SPO-0031": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie viele Minuten dauert ein reguläres Erwachsenen-Fußballspiel ohne Nachspielzeit und Verlängerung?",
+        "hint1": "Kevin – Allein zu Haus dauert laut BBFC gerundet 103 Minuten; das Spiel ist kürzer.",
+        "hint2": "Ein reguläres Erwachsenen-Handballspiel dauert 60 Minuten; Fußball dauert länger.",
+        "unit": "Minuten",
+        "questionContext": null,
+        "answerExplanation": "Die IFAB-Regeln sehen zwei Halbzeiten mit jeweils 45 Minuten vor. Pause, Nachspielzeit und Verlängerung gehören nicht zur gesuchten Zeit.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 90
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Một trận bóng đá người lớn thường lệ kéo dài bao nhiêu phút, không tính bù giờ và hiệp phụ?",
+        "hint1": "Theo BBFC, bản chiếu rạp Ở nhà một mình dài khoảng 103 phút sau làm tròn; trận đấu ngắn hơn.",
+        "hint2": "Một trận bóng ném người lớn thường lệ kéo dài 60 phút; bóng đá dài hơn.",
+        "unit": "phút",
+        "answerExplanation": "Luật IFAB quy định hai hiệp, mỗi hiệp 45 phút. Giờ nghỉ, bù giờ và hiệp phụ không thuộc thời gian được hỏi.",
+        "questionContext": null
+      }
+    },
+    "SPO-0032": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie hoch ist ein regelgerechtes Hallenhandballtor innen?",
+        "hint1": "Ein Basketballkorb hängt auf 3,05 Metern; die Torlatte liegt niedriger.",
+        "hint2": "Auch ein Großfeld-Fußballtor ist mit 2,44 Metern höher.",
+        "unit": "Meter",
+        "questionContext": null,
+        "answerExplanation": "Die IHF-Regeln schreiben eine lichte Torhöhe von zwei Metern und eine Breite von drei Metern vor. Gefragt ist die innere Höhe bis zur Querlatte.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 2
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Chiều cao bên trong khung thành bóng ném trong nhà theo luật là bao nhiêu?",
+        "hint1": "Vành rổ bóng rổ nằm ở độ cao 3,05 mét; xà ngang khung thành thấp hơn.",
+        "hint2": "Ngay cả khung thành bóng đá sân lớn cao 2,44 mét cũng cao hơn.",
+        "unit": "mét",
+        "answerExplanation": "Luật IHF quy định chiều cao thông thủy hai mét và chiều rộng ba mét. Câu hỏi hỏi chiều cao bên trong tới xà ngang.",
+        "questionContext": null
+      }
+    },
+    "SPO-0033": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie hoch ist ein Großfeld-Fußballtor bis zur Unterkante der Querlatte?",
+        "hint1": "Ein Basketballkorb hängt auf 3,05 Metern; die Querlatte liegt niedriger.",
+        "hint2": "Ein zwei Meter hohes Handballtor wäre dagegen noch niedriger.",
+        "unit": "Meter",
+        "questionContext": null,
+        "answerExplanation": "Die IFAB schreiben 2,44 Meter vom Boden bis zur Unterkante der Querlatte vor. Die Pfostenbreite und die lichte Torbreite sind andere Maße.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 2.44
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Khung thành bóng đá sân lớn cao bao nhiêu đến mép dưới xà ngang?",
+        "hint1": "Vành rổ bóng rổ nằm ở độ cao 3,05 mét; xà ngang thấp hơn.",
+        "hint2": "Khung thành bóng ném cao hai mét lại thấp hơn.",
+        "unit": "mét",
+        "answerExplanation": "IFAB quy định 2,44 mét từ mặt đất đến mép dưới xà ngang. Độ dày cột và chiều rộng thông thủy khung thành là các kích thước khác.",
+        "questionContext": null
+      }
+    },
+    "SPO-0034": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie viele Punkte sind im Hallenvolleyball das normale Satz-Ziel, außer im Entscheidungssatz und ohne Verlängerung?",
+        "hint1": "Beim Tischtennis sind elf Punkte das reguläre Satz-Ziel; hier braucht man mehr.",
+        "hint2": "Der Volleyball-Entscheidungssatz wird regulär bis 15 gespielt; ein gewöhnlicher Satz geht höher.",
+        "unit": "Punkte",
+        "questionContext": null,
+        "answerExplanation": "Die FIVB-Regeln nennen 25 Punkte mit mindestens zwei Punkten Vorsprung. Bei Gleichstand nahe dem Ziel kann der Satz länger dauern; der fünfte Satz hat ein anderes Ziel.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 25
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Trong bóng chuyền trong nhà, một sét thường cần đạt bao nhiêu điểm, không tính sét quyết định và điểm kéo dài?",
+        "hint1": "Bóng bàn có mốc thắng sét thông thường là mười một điểm; ở đây cần nhiều hơn.",
+        "hint2": "Sét quyết định bóng chuyền thường chơi đến 15 điểm; sét thông thường có mốc cao hơn.",
+        "unit": "điểm",
+        "answerExplanation": "Luật FIVB nêu 25 điểm và phải hơn đối phương ít nhất hai điểm. Nếu tỷ số sát nhau ở gần mốc này, sét có thể kéo dài; sét thứ năm có mốc khác.",
+        "questionContext": null
+      }
+    },
+    "SPO-0035": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie viele Punkte kann eine Aufnahme mit drei normalen Darts höchstens bringen?",
+        "hint1": "Drei Treffer ins innere Bull bringen zusammen 150 Punkte; das ist noch nicht das Maximum.",
+        "hint2": "Die höchstmögliche Aufnahme entsteht mit Treffern in einem Dreifachfeld, nicht im Bull.",
+        "unit": "Punkte",
+        "questionContext": null,
+        "answerExplanation": "Drei Treffer in die Triple-20 bringen 180 Punkte. Die genaue Feldzahl und ihr Einzelwert werden bewusst erst bei der Auflösung kombiniert.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 180
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Một lượt gồm ba phi tiêu thông thường có thể ghi tối đa bao nhiêu điểm?",
+        "hint1": "Ba lần trúng hồng tâm trong cộng được 150 điểm; đó vẫn chưa phải tối đa.",
+        "hint2": "Lượt ghi điểm cao nhất đạt được bằng các ô nhân ba, không phải hồng tâm.",
+        "unit": "điểm",
+        "answerExplanation": "Ba lần trúng ô nhân ba của số 20 được 180 điểm. Số trên ô và điểm của mỗi lần trúng được cố ý chỉ kết hợp đầy đủ khi mở đáp án.",
+        "questionContext": null
+      }
+    },
+    "SPO-0036": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie lang ist ein Schwimmbecken bei den Olympischen Spielen?",
+        "hint1": "Ein Kurzbahn-Wettkampfbecken ist 25 Meter lang; olympisch ist die Bahn länger.",
+        "hint2": "Die 100-Meter-Sprintgerade wäre deutlich länger als eine Beckenlänge.",
+        "unit": "Meter",
+        "questionContext": null,
+        "answerExplanation": "Die olympische Langbahn misst 50 Meter zwischen den relevanten Anschlagflächen. Kurzbahn-Weltmeisterschaften finden dagegen in 25-Meter-Becken statt.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 50
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Bể bơi thi đấu tại Thế vận hội dài bao nhiêu?",
+        "hint1": "Bể thi đấu đường ngắn dài 25 mét; đường bơi Olympic dài hơn.",
+        "hint2": "Đường chạy thẳng 100 mét dài hơn đáng kể so với một chiều dài bể.",
+        "unit": "mét",
+        "answerExplanation": "Đường bơi dài Olympic đo 50 mét giữa các bề mặt chạm đích có liên quan. Giải vô địch thế giới đường ngắn dùng bể 25 mét.",
+        "questionContext": null
+      }
+    },
+    "SPO-0037": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Welchen Radius hat der Bogen der FIBA-Dreipunktlinie vom Punkt unter der Korbmitte?",
+        "hint1": "Im NBA-Bogen sind es umgerechnet rund 7,24 Meter; der FIBA-Bogen liegt näher.",
+        "hint2": "Ein gedachtes sechs Meter langes Maßband wäre vom Punkt unter dem Korb noch zu kurz.",
+        "unit": "Meter",
+        "questionContext": null,
+        "answerExplanation": "Die FIBA-Regeln nennen einen Bogenradius von 6,75 Metern bis zur Außenkante der Linie. Die geraden Abschnitte an den Ecken haben einen anderen geometrischen Bezug.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 6.75
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Theo FIBA, bán kính cung vạch ba điểm tính từ điểm ngay dưới tâm rổ là bao nhiêu?",
+        "hint1": "Cung NBA có bán kính quy đổi khoảng 7,24 mét; cung FIBA nằm gần hơn.",
+        "hint2": "Một thước dây giả định dài sáu mét vẫn chưa đủ tính từ điểm dưới rổ.",
+        "unit": "mét",
+        "answerExplanation": "Luật FIBA quy định bán kính cung 6,75 mét, đo tới mép ngoài vạch. Các đoạn thẳng ở góc sân có quan hệ hình học khác.",
+        "questionContext": null
+      }
+    },
+    "SPO-0038": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie viele Spieler darf ein Großfeld-Fußballteam einschließlich Torwart regulär gleichzeitig auf dem Feld haben?",
+        "hint1": "Beim FIBA-Basketball stehen fünf Spieler pro Team auf dem Feld; beim Fußball sind es mehr.",
+        "hint2": "Auch die sieben Spieler eines Hallenhandballteams wären noch weniger.",
+        "unit": "Spieler",
+        "questionContext": null,
+        "answerExplanation": "Die IFAB-Regeln erlauben höchstens elf Spieler einschließlich Torwart pro Team. Auswechselspieler auf der Bank zählen nicht mit.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 11
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Một đội bóng đá sân lớn thường được có tối đa bao nhiêu người trên sân cùng lúc, tính cả thủ môn?",
+        "hint1": "Trong bóng rổ FIBA có năm người mỗi đội trên sân; bóng đá có nhiều hơn.",
+        "hint2": "Ngay cả bảy người của một đội bóng ném trong nhà cũng vẫn ít hơn.",
+        "unit": "người",
+        "answerExplanation": "Luật IFAB cho phép tối đa mười một người mỗi đội, tính cả thủ môn. Cầu thủ dự bị trên ghế không được tính.",
+        "questionContext": null
+      }
+    },
+    "SPO-0039": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie hoch ist ein Badmintonnetz an den Seitenlinien beim Pfosten?",
+        "hint1": "Ein Männer-Volleyballnetz ist 2,43 Meter hoch; das Badmintonnetz hängt niedriger.",
+        "hint2": "Ein Tennisnetz ist an den Pfosten 1,07 Meter hoch; das Badmintonnetz hängt höher.",
+        "unit": "Meter",
+        "questionContext": null,
+        "answerExplanation": "Die BWF-Regeln nennen 1,55 Meter an den Doppelseitenlinien. In der Mitte beträgt die Netzhöhe dagegen 1,524 Meter.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 1.55
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Lưới cầu lông cao bao nhiêu tại đường biên dọc, chỗ cột lưới?",
+        "hint1": "Lưới bóng chuyền nam cao 2,43 mét; lưới cầu lông thấp hơn.",
+        "hint2": "Lưới tennis cao 1,07 mét tại cột; lưới cầu lông cao hơn.",
+        "unit": "mét",
+        "answerExplanation": "Luật BWF nêu độ cao 1,55 mét tại các đường biên dọc sân đôi. Ở giữa sân, chiều cao lưới lại là 1,524 mét.",
+        "questionContext": null
+      }
+    },
+    "SPO-0040": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie lang muss die Weitsprung-Anlaufbahn nach World Athletics mindestens sein?",
+        "hint1": "Eine 100-Meter-Sprintgerade ist länger als diese Mindeststrecke.",
+        "hint2": "Wo die Bedingungen es erlauben, sind 45 Meter vorgesehen; die allgemeine Mindestlänge ist kleiner.",
+        "unit": "Meter",
+        "questionContext": null,
+        "answerExplanation": "Die technischen Regeln nennen mindestens 40 Meter und, wo die Bedingungen es erlauben, 45 Meter. Gemeint ist die Anlaufbahn bis zur Absprunglinie, nicht der Sprung selbst.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 40
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Theo World Athletics, đường chạy đà nhảy xa phải dài tối thiểu bao nhiêu?",
+        "hint1": "Đường chạy thẳng 100 mét dài hơn mức tối thiểu này.",
+        "hint2": "Nếu điều kiện cho phép thì quy định dùng 45 mét; mức tối thiểu chung thấp hơn.",
+        "unit": "mét",
+        "answerExplanation": "Luật kỹ thuật nêu tối thiểu 40 mét và, nếu điều kiện cho phép, 45 mét. Đây là đường chạy đà đến vạch giậm nhảy, không phải độ dài cú nhảy.",
+        "questionContext": null
+      }
+    },
+    "ECO-0031": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "In welchem Jahr wurde IKEA gegründet?",
+        "hint1": "LEGO wurde 1932 gegründet; IKEA entstand später.",
+        "hint2": "Das erste IKEA-Einrichtungshaus eröffnete 1958; das Unternehmen gab es schon vorher.",
+        "unit": "Jahr",
+        "questionContext": null,
+        "answerExplanation": "Ingvar Kamprad gründete IKEA 1943. Das Unternehmen verkaufte anfangs andere Waren und eröffnete erst später sein erstes Einrichtungshaus.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 1943
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "IKEA được thành lập vào năm nào?",
+        "hint1": "LEGO được thành lập năm 1932; IKEA xuất hiện sau đó.",
+        "hint2": "Cửa hàng nội thất IKEA đầu tiên mở năm 1958; công ty đã tồn tại trước đó.",
+        "unit": "năm",
+        "answerExplanation": "Ingvar Kamprad thành lập IKEA năm 1943. Ban đầu công ty bán những mặt hàng khác và sau đó mới mở cửa hàng nội thất đầu tiên.",
+        "questionContext": null
+      }
+    },
+    "ECO-0032": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "In welchem Jahr wurde die Marke adidas als eigenes Unternehmen eingetragen?",
+        "hint1": "Der Zweite Weltkrieg endete 1945; adidas wurde danach eingetragen.",
+        "hint2": "Beim deutschen WM-Sieg 1954 gab es adidas bereits.",
+        "unit": "Jahr",
+        "questionContext": null,
+        "answerExplanation": "1949 registrierte Adi Dassler die Adolf Dassler adidas Sportschuhfabrik. Die frühere gemeinsame Firma der Dassler-Brüder ist nicht dieser Gründungsakt.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 1949
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "adidas được đăng ký thành một công ty riêng vào năm nào?",
+        "hint1": "Chiến tranh thế giới thứ hai kết thúc năm 1945; adidas được đăng ký sau đó.",
+        "hint2": "Khi Đức vô địch World Cup năm 1954, adidas đã tồn tại.",
+        "unit": "năm",
+        "answerExplanation": "Năm 1949, Adi Dassler đăng ký công ty Adolf Dassler adidas Sportschuhfabrik. Công ty chung trước đây của hai anh em Dassler không phải lần thành lập đang được hỏi.",
+        "questionContext": null
+      }
+    },
+    "ECO-0033": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "In welchem Jahr gründete Hans Riegel HARIBO?",
+        "hint1": "Coca-Cola entstand 1886; HARIBO wurde später gegründet.",
+        "hint2": "Ritters quadratische Schokolade erschien 1932; HARIBO gab es bereits.",
+        "unit": "Jahr",
+        "questionContext": null,
+        "answerExplanation": "Hans Riegel gründete HARIBO am 13. Dezember 1920 in Bonn. Der Name setzt sich aus Hans Riegel Bonn zusammen.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 1920
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Hans Riegel thành lập HARIBO vào năm nào?",
+        "hint1": "Coca-Cola ra đời năm 1886; HARIBO được thành lập sau đó.",
+        "hint2": "Sô-cô-la hình vuông Ritter xuất hiện năm 1932; HARIBO đã có trước đó.",
+        "unit": "năm",
+        "answerExplanation": "Hans Riegel thành lập HARIBO ngày 13 tháng 12 năm 1920 tại Bonn. Tên thương hiệu được ghép từ Hans Riegel Bonn.",
+        "questionContext": null
+      }
+    },
+    "ECO-0034": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie viele EU-Mitgliedstaaten gehörten am 1. Januar 2025 zum Euroraum?",
+        "hint1": "Die EU hatte damals 27 Mitglieder; nicht alle nutzten den Euro.",
+        "hint2": "Bei der Bargeldeinführung 2002 waren es zwölf Länder; 2025 waren es mehr.",
+        "unit": "Staaten",
+        "questionContext": null,
+        "answerExplanation": "Am gewählten historischen Stichtag waren es 20 Staaten. Der historische Bezug verhindert eine Verwechslung mit späteren Erweiterungen; bloße Euro-Nutzung außerhalb der EU zählt nicht.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 20
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Ngày 1 tháng 1 năm 2025, có bao nhiêu nước thành viên EU thuộc khu vực đồng euro?",
+        "hint1": "Khi đó EU có 27 thành viên; không phải nước nào cũng dùng euro.",
+        "hint2": "Khi tiền euro giấy và xu ra mắt năm 2002, có mười hai nước; năm 2025 có nhiều hơn.",
+        "unit": "quốc gia",
+        "answerExplanation": "Tại mốc lịch sử được chọn có 20 quốc gia. Mốc này giúp tránh nhầm với các lần mở rộng sau đó; chỉ sử dụng euro ở ngoài EU không được tính.",
+        "questionContext": null
+      }
+    },
+    "ECO-0035": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Auf wie viele Unternehmen wurde der DAX im September 2021 erweitert?",
+        "hint1": "Der gleichzeitig verkleinerte MDAX umfasste danach 50 Unternehmen; der DAX weniger.",
+        "hint2": "Vor der Reform bestand der DAX aus 30 Unternehmen; nachher waren es mehr.",
+        "unit": "Unternehmen",
+        "questionContext": null,
+        "answerExplanation": "Der DAX wurde im September 2021 auf 40 Unternehmen erweitert. Die Namen der Mitglieder ändern sich, die Frage betrifft die Größe bei dieser Reform.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 40
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Trong tháng 9 năm 2021, DAX được mở rộng lên bao nhiêu công ty?",
+        "hint1": "MDAX được thu nhỏ cùng lúc còn 50 công ty; DAX có ít hơn.",
+        "hint2": "Trước cải cách, DAX gồm 30 công ty; sau đó có nhiều hơn.",
+        "unit": "công ty",
+        "answerExplanation": "DAX được mở rộng lên 40 công ty trong tháng 9 năm 2021. Tên các công ty thành viên thay đổi, nhưng câu hỏi hỏi quy mô khi cải cách này diễn ra.",
+        "questionContext": null
+      }
+    },
+    "ECO-0036": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie viele monatliche Nettokaltmieten darf eine vereinbarte Wohnraum-Mietkaution in Deutschland regelmäßig höchstens betragen?",
+        "hint1": "Eine Jahresmiete umfasst zwölf Monatsmieten; diese Kaution bleibt weit darunter.",
+        "hint2": "Schon eine halbe Jahresmiete wäre mehr als der regelmäßige gesetzliche Höchstbetrag.",
+        "unit": "Monats-Nettokaltmieten",
+        "questionContext": null,
+        "answerExplanation": "§ 551 BGB begrenzt die vereinbarte Mietsicherheit regelmäßig auf drei Monatsmieten ohne Betriebskosten. Sonderfragen wie freiwillige zusätzliche Sicherheiten sind nicht die abgefragte Grundregel.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 3
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Ở Đức, tiền bảo đảm thuê nhà ở theo thỏa thuận thông thường được tối đa bao nhiêu tháng tiền thuê cơ bản, chưa gồm chi phí phụ?",
+        "hint1": "Một năm tiền thuê gồm mười hai tháng; mức bảo đảm này thấp hơn nhiều.",
+        "hint2": "Ngay cả nửa năm tiền thuê cũng nhiều hơn mức tối đa thông thường theo luật.",
+        "unit": "tháng tiền thuê chưa gồm chi phí phụ",
+        "answerExplanation": "Điều 551 BGB thông thường giới hạn tiền bảo đảm thuê nhà theo thỏa thuận ở ba tháng tiền thuê chưa gồm chi phí vận hành. Các tình huống đặc biệt như bảo đảm bổ sung tự nguyện không thuộc quy tắc cơ bản được hỏi.",
+        "questionContext": null
+      }
+    },
+    "ECO-0037": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie viele Tage beträgt die reguläre gesetzliche Widerrufsfrist bei einem deutschen Online-Warenkauf mit Widerrufsrecht?",
+        "hint1": "Eine Kalenderwoche mit sieben Tagen ist kürzer.",
+        "hint2": "Ein gedachtes freiwilliges 30-Tage-Rückgaberecht wäre länger als die gesetzliche Regelfrist.",
+        "unit": "Tage",
+        "questionContext": null,
+        "answerExplanation": "§ 355 BGB nennt 14 Tage. Gemeint ist ein normaler Verbrauchervertrag mit bestehendem Widerrufsrecht und korrekter Belehrung, nicht eine Ausnahme oder freiwillige Händlerzusage.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 14
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Với việc mua hàng trực tuyến ở Đức có quyền hủy giao dịch, thời hạn luật định thông thường là bao nhiêu ngày?",
+        "hint1": "Một tuần lịch với bảy ngày ngắn hơn.",
+        "hint2": "Quyền trả hàng tự nguyện 30 ngày giả định sẽ dài hơn thời hạn thông thường theo luật.",
+        "unit": "ngày",
+        "answerExplanation": "Điều 355 BGB quy định 14 ngày. Câu hỏi nói đến hợp đồng tiêu dùng thông thường có quyền hủy giao dịch và đã được thông báo đúng, không phải trường hợp ngoại lệ hay lời hứa tự nguyện của cửa hàng.",
+        "questionContext": null
+      }
+    },
+    "ECO-0038": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Nach wie vielen Jahren verjähren Mängelansprüche beim gewöhnlichen Neukauf beweglicher Waren in Deutschland regelmäßig?",
+        "hint1": "Bei einem Bauwerk beträgt die gesetzliche Frist normalerweise fünf Jahre; hier ist sie kürzer.",
+        "hint2": "Die Ein-Jahres-Grenze der besonderen Beweislastregel beim Verbrauchsgüterkauf ist kürzer als diese Regelfrist.",
+        "unit": "Jahre",
+        "questionContext": null,
+        "answerExplanation": "§ 438 BGB nennt regelmäßig zwei Jahre ab Ablieferung. Das ist die gesetzliche Mängelhaftung, keine beliebige Herstellergarantie; Sonderfälle und Ablaufhemmungen werden nicht als neue Grundfrist behandelt.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 2
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Khi mua mới hàng hóa động sản thông thường tại Đức, quyền yêu cầu xử lý khiếm khuyết thường hết thời hiệu sau bao nhiêu năm?",
+        "hint1": "Với công trình xây dựng, thời hạn luật định thường là năm năm; ở đây ngắn hơn.",
+        "hint2": "Mốc một năm của quy tắc chứng minh đặc biệt khi mua hàng tiêu dùng ngắn hơn thời hạn này.",
+        "unit": "năm",
+        "answerExplanation": "Điều 438 BGB thông thường quy định hai năm kể từ khi giao hàng. Đây là trách nhiệm pháp luật đối với khiếm khuyết, không phải bất kỳ bảo hành tự nguyện nào của nhà sản xuất; ngoại lệ và quy tắc hoãn hết thời hiệu không phải thời hạn cơ bản mới.",
+        "questionContext": null
+      }
+    },
+    "ECO-0039": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie schwer darf ein nationaler Standardbrief der Deutschen Post höchstens sein, Stand 24. Dezember 2026?",
+        "hint1": "Ein unbedrucktes A4-Blatt mit 80 Gramm pro Quadratmeter wiegt gerundet fünf Gramm.",
+        "hint2": "Der Kompaktbrief darf 50 Gramm wiegen; beim Standardbrief liegt die Grenze niedriger.",
+        "unit": "Gramm",
+        "questionContext": null,
+        "answerExplanation": "Die Höchstgrenze für den nationalen Standardbrief beträgt 20 Gramm einschließlich Umschlag. Der Kompaktbrief ist eine andere Sendungsart.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 20
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Theo quy định ngày 24 tháng 12 năm 2026, thư Standardbrief nội địa Deutsche Post được nặng tối đa bao nhiêu?",
+        "hint1": "Một tờ A4 trắng loại 80 gam mỗi mét vuông nặng khoảng năm gam sau làm tròn.",
+        "hint2": "Thư Kompaktbrief được nặng 50 gam; giới hạn Standardbrief thấp hơn.",
+        "unit": "gam",
+        "answerExplanation": "Thư Standardbrief nội địa được nặng tối đa 20 gam, tính cả phong bì. Kompaktbrief là loại bưu gửi khác.",
+        "questionContext": null
+      }
+    },
+    "ECO-0040": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "In welchem Jahr ging Google an die Börse?",
+        "hint1": "Google wurde 1998 gegründet; der Börsengang folgte später.",
+        "hint2": "Bei der Vorstellung des ersten iPhones 2007 war Google schon börsennotiert.",
+        "unit": "Jahr",
+        "questionContext": null,
+        "answerExplanation": "Der Börsenhandel der Google-Aktie begann am 19. August 2004. Die spätere Alphabet-Struktur ist nicht der gesuchte Börsengang.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 2004
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Google lần đầu lên sàn chứng khoán vào năm nào?",
+        "hint1": "Google được thành lập năm 1998; lần lên sàn diễn ra sau đó.",
+        "hint2": "Khi iPhone đầu tiên được giới thiệu năm 2007, Google đã niêm yết cổ phiếu.",
+        "unit": "năm",
+        "answerExplanation": "Cổ phiếu Google bắt đầu được giao dịch ngày 19 tháng 8 năm 2004. Cơ cấu Alphabet xuất hiện sau này không phải lần lên sàn đang được hỏi.",
+        "questionContext": null
+      }
+    },
+    "ENT-0031": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "In welchem Jahr starteten Die Simpsons als eigenständige halbstündige US-Serie?",
+        "hint1": "Die Lindenstraße startete 1985; die eigenständige Simpsons-Serie kam später.",
+        "hint2": "Beim US-Start von Friends 1994 lief die Simpsons-Serie bereits.",
+        "unit": "Jahr",
+        "questionContext": null,
+        "answerExplanation": "Die halbstündige Serie startete am 17. Dezember 1989. Frühere Kurzfilme in der Tracey Ullman Show werden nicht als dieser Serienstart gezählt.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 1989
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "The Simpsons bắt đầu thành loạt phim Mỹ độc lập dài nửa giờ mỗi tập vào năm nào?",
+        "hint1": "Lindenstraße bắt đầu năm 1985; loạt The Simpsons độc lập xuất hiện sau đó.",
+        "hint2": "Khi Friends ra mắt ở Mỹ năm 1994, loạt The Simpsons đã lên sóng.",
+        "unit": "năm",
+        "answerExplanation": "Loạt phim dài nửa giờ mỗi tập bắt đầu ngày 17 tháng 12 năm 1989. Các phim ngắn trước đó trong The Tracey Ullman Show không được tính vào lần khởi chiếu này.",
+        "questionContext": null
+      }
+    },
+    "ENT-0032": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "In welchem Jahr startete Malcolm mittendrin erstmals im US-Fernsehen?",
+        "hint1": "Friends startete in den USA 1994; Malcolm kam später.",
+        "hint2": "Beim US-Start von The Big Bang Theory 2007 lief Malcolm schon.",
+        "unit": "Jahr",
+        "questionContext": null,
+        "answerExplanation": "Malcolm in the Middle startete im Januar 2000. Gefragt ist die ursprüngliche Serie, nicht ein späteres Revival oder der deutsche Sendestart.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 2000
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Malcolm mittendrin, tức Malcolm in the Middle, lần đầu phát trên truyền hình Mỹ vào năm nào?",
+        "hint1": "Friends ra mắt ở Mỹ năm 1994; Malcolm xuất hiện sau đó.",
+        "hint2": "Khi The Big Bang Theory ra mắt ở Mỹ năm 2007, Malcolm đã lên sóng.",
+        "unit": "năm",
+        "answerExplanation": "Malcolm in the Middle bắt đầu vào tháng 1 năm 2000. Câu hỏi nói đến loạt gốc, không phải bản hồi sinh sau này hoặc lần phát đầu tại Đức.",
+        "questionContext": null
+      }
+    },
+    "ENT-0033": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "In welchem Jahr startete ALF erstmals im US-Fernsehen?",
+        "hint1": "Der erste Walkman erschien 1979; ALFs Serienstart war später.",
+        "hint2": "Bei der deutschen Wiedervereinigung 1990 war ALF in den USA schon auf Sendung.",
+        "unit": "Jahr",
+        "questionContext": null,
+        "answerExplanation": "Die erste US-Folge wurde am 22. September 1986 ausgestrahlt. Die spätere deutsche Fernsehpremiere ist ein anderer Zeitpunkt.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 1986
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "ALF lần đầu được phát trên truyền hình Mỹ vào năm nào?",
+        "hint1": "Walkman đầu tiên xuất hiện năm 1979; ALF bắt đầu sau đó.",
+        "hint2": "Khi nước Đức thống nhất năm 1990, ALF đã được phát ở Mỹ.",
+        "unit": "năm",
+        "answerExplanation": "Tập đầu tiên được phát ở Mỹ ngày 22 tháng 9 năm 1986. Lần ra mắt trên truyền hình Đức sau đó là một mốc khác.",
+        "questionContext": null
+      }
+    },
+    "ENT-0034": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "In welchem Jahr startete Der Prinz von Bel-Air erstmals im US-Fernsehen?",
+        "hint1": "Die Berliner Mauer fiel 1989; der US-Serienstart war später.",
+        "hint2": "Als How I Met Your Mother 2005 in den USA startete, lag diese Premiere schon zurück.",
+        "unit": "Jahr",
+        "questionContext": null,
+        "answerExplanation": "The Fresh Prince of Bel-Air startete am 10. September 1990 auf NBC. Das spätere Drama Bel-Air ist eine andere Serie.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 1990
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "The Fresh Prince of Bel-Air, tên Đức Der Prinz von Bel-Air, lần đầu phát ở Mỹ vào năm nào?",
+        "hint1": "Bức tường Berlin mở cửa năm 1989; loạt phim Mỹ bắt đầu sau đó.",
+        "hint2": "Khi How I Met Your Mother ra mắt ở Mỹ năm 2005, lần khởi chiếu này đã là chuyện quá khứ.",
+        "unit": "năm",
+        "answerExplanation": "The Fresh Prince of Bel-Air bắt đầu ngày 10 tháng 9 năm 1990 trên NBC. Loạt phim chính kịch Bel-Air ra mắt sau này là một loạt khác.",
+        "questionContext": null
+      }
+    },
+    "ENT-0035": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "In welchem Jahr startete Desperate Housewives erstmals im US-Fernsehen?",
+        "hint1": "Gute Zeiten, schlechte Zeiten startete 1992; Desperate Housewives kam später.",
+        "hint2": "Breaking Bad startete 2008 in den USA; Desperate Housewives lief da schon.",
+        "unit": "Jahr",
+        "questionContext": null,
+        "answerExplanation": "ABC zeigte die erste Folge am 3. Oktober 2004. Der deutsche Sendestart wird nicht mit der US-Premiere vermischt.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 2004
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Desperate Housewives lần đầu phát trên truyền hình Mỹ vào năm nào?",
+        "hint1": "Gute Zeiten, schlechte Zeiten bắt đầu năm 1992; Desperate Housewives xuất hiện sau đó.",
+        "hint2": "Breaking Bad ra mắt ở Mỹ năm 2008; khi đó Desperate Housewives đã lên sóng.",
+        "unit": "năm",
+        "answerExplanation": "ABC phát tập đầu tiên ngày 3 tháng 10 năm 2004. Không nhầm lần phát đầu tại Đức với lần khởi chiếu ở Mỹ.",
+        "questionContext": null
+      }
+    },
+    "ENT-0036": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "In welchem Jahr lief Pastewka erstmals bei Sat.1?",
+        "hint1": "Bastian Pastewka wurde ab 1996 durch Die Wochenshow bekannt; seine eigene Serie folgte später.",
+        "hint2": "Bei der US-Premiere von Breaking Bad 2008 lief Pastewka bereits.",
+        "unit": "Jahr",
+        "questionContext": null,
+        "answerExplanation": "Sat.1 kündigte den Serienstart für den 9. September 2005 an. Spätere Staffeln bei Amazon sind nicht die Premiere.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 2005
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Pastewka lần đầu được phát trên Sat.1 vào năm nào?",
+        "hint1": "Bastian Pastewka nổi tiếng từ năm 1996 qua Die Wochenshow; loạt riêng của anh xuất hiện sau đó.",
+        "hint2": "Khi Breaking Bad ra mắt ở Mỹ năm 2008, Pastewka đã lên sóng.",
+        "unit": "năm",
+        "answerExplanation": "Sat.1 thông báo loạt phim bắt đầu ngày 9 tháng 9 năm 2005. Các mùa về sau trên Amazon không phải lần khởi chiếu.",
+        "questionContext": null
+      }
+    },
+    "ENT-0037": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "In welchem Jahr startete die ZDF-Neufassung von Der Bergdoktor mit Hans Sigl?",
+        "hint1": "Die Wiedervereinigung war 1990; diese Neufassung startete später.",
+        "hint2": "Beim deutschen Fernsehenstart von Stromberg 2005 war die ZDF-Neufassung noch nicht angelaufen.",
+        "unit": "Jahr",
+        "questionContext": null,
+        "answerExplanation": "Die ZDF-Serie mit Hans Sigl startete am 7. Februar 2008. Die ältere Sat.1-Serie mit anderem Hauptdarsteller wird ausdrücklich nicht mitgezählt.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 2008
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Bản mới Der Bergdoktor của ZDF với Hans Sigl bắt đầu vào năm nào?",
+        "hint1": "Nước Đức thống nhất năm 1990; bản mới này bắt đầu sau đó.",
+        "hint2": "Khi Stromberg bắt đầu trên truyền hình Đức năm 2005, bản mới của ZDF vẫn chưa lên sóng.",
+        "unit": "năm",
+        "answerExplanation": "Loạt phim ZDF với Hans Sigl bắt đầu ngày 7 tháng 2 năm 2008. Loạt Sat.1 cũ với diễn viên chính khác được loại trừ rõ ràng.",
+        "questionContext": null
+      }
+    },
+    "ENT-0038": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "In welchem Jahr lief Wer wird Millionär? mit Günther Jauch erstmals bei RTL?",
+        "hint1": "Gute Zeiten, schlechte Zeiten startete 1992; die Quizshow kam später.",
+        "hint2": "Vor der Einführung von Euro-Bargeld 2002 gab es die Sendung bereits.",
+        "unit": "Jahr",
+        "questionContext": null,
+        "answerExplanation": "Die erste RTL-Ausgabe lief am 3. September 1999. Gefragt ist die deutsche Show mit Günther Jauch, nicht die britische Vorlage.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 1999
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Wer wird Millionär? với Günther Jauch lần đầu phát trên RTL vào năm nào?",
+        "hint1": "Gute Zeiten, schlechte Zeiten bắt đầu năm 1992; chương trình đố vui xuất hiện sau đó.",
+        "hint2": "Chương trình đã tồn tại trước khi tiền euro giấy và xu ra mắt năm 2002.",
+        "unit": "năm",
+        "answerExplanation": "Số đầu tiên trên RTL phát ngày 3 tháng 9 năm 1999. Câu hỏi nói đến chương trình Đức với Günther Jauch, không phải bản gốc của Anh.",
+        "questionContext": null
+      }
+    },
+    "ENT-0039": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "In welchem Jahr kam der erste Star-Wars-Film in die US-Kinos?",
+        "hint1": "Die erste bemannte Mondlandung war 1969; der Film kam später.",
+        "hint2": "Das erste Walkman-Modell erschien 1979; der Film lief vorher an.",
+        "unit": "Jahr",
+        "questionContext": null,
+        "answerExplanation": "Der ursprüngliche Star-Wars-Film startete am 25. Mai 1977. Er heißt heute Episode IV – Eine neue Hoffnung; Episode I war nicht der erste veröffentlichte Film.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 1977
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Bộ phim Star Wars đầu tiên ra rạp Mỹ vào năm nào?",
+        "hint1": "Con người lần đầu đặt chân lên Mặt Trăng năm 1969; phim xuất hiện sau đó.",
+        "hint2": "Mẫu Walkman đầu tiên ra mắt năm 1979; phim đã ra rạp trước đó.",
+        "unit": "năm",
+        "answerExplanation": "Phim Star Wars nguyên bản ra mắt ngày 25 tháng 5 năm 1977. Nay phim mang tên Episode IV – A New Hope; Episode I không phải phim được phát hành đầu tiên.",
+        "questionContext": null
+      }
+    },
+    "ENT-0040": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie viele Oscars gewann Titanic bei der Verleihung 1998?",
+        "hint1": "Die drei Herr-der-Ringe-Filme gewannen zusammen 17 Oscars; Titanic allein gewann weniger.",
+        "hint2": "Titanic war 14-mal nominiert, gewann aber nicht in jeder dieser Kategorien.",
+        "unit": "Oscars",
+        "questionContext": null,
+        "answerExplanation": "Titanic gewann elf Oscars. Damit erreichte der Film den damaligen Rekord von Ben-Hur; die Anzahl der Nominierungen ist größer als die der Siege.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 11
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Titanic giành được bao nhiêu giải Oscar tại lễ trao giải năm 1998?",
+        "hint1": "Ba phim Chúa tể những chiếc nhẫn giành tổng cộng 17 Oscar; riêng Titanic giành ít hơn.",
+        "hint2": "Titanic được đề cử 14 lần nhưng không thắng ở tất cả các hạng mục đó.",
+        "unit": "giải Oscar",
+        "answerExplanation": "Titanic giành mười một giải Oscar. Phim qua đó cân bằng kỷ lục của Ben-Hur lúc bấy giờ; số đề cử lớn hơn số giải giành được.",
+        "questionContext": null
+      }
+    },
+    "HUM-0031": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie viele Liter Getränke empfiehlt die DGE gesunden Erwachsenen täglich ungefähr?",
+        "hint1": "Eine einzelne Halbliterflasche wäre für diese Richtmenge zu wenig.",
+        "hint2": "Zwei gedachte Literflaschen zusammen wären dagegen mehr als die genannte Richtmenge.",
+        "unit": "Liter",
+        "questionContext": null,
+        "answerExplanation": "Die DGE nennt rund 1,5 Liter täglich, vorzugsweise Wasser oder andere kalorienfreie Getränke. Essen liefert zusätzlich Wasser; Hitze und körperliche Aktivität können den Bedarf erhöhen.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 1.5
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "DGE khuyến nghị người lớn khỏe mạnh uống khoảng bao nhiêu lít đồ uống mỗi ngày?",
+        "hint1": "Một chai nửa lít duy nhất sẽ ít hơn lượng khuyến nghị này.",
+        "hint2": "Ngược lại, hai chai giả định mỗi chai một lít cộng lại sẽ nhiều hơn lượng được nêu.",
+        "unit": "lít",
+        "answerExplanation": "DGE nêu khoảng 1,5 lít mỗi ngày, ưu tiên nước hoặc đồ uống không có năng lượng. Thức ăn còn cung cấp thêm nước; trời nóng và hoạt động thể chất có thể làm tăng nhu cầu.",
+        "questionContext": null
+      }
+    },
+    "HUM-0032": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie viele Minuten mäßige bis intensive Bewegung täglich empfiehlt die WHO 5- bis 17-Jährigen mindestens im Wochendurchschnitt?",
+        "hint1": "Kevin – Allein zu Haus dauert laut BBFC gerundet 103 Minuten; die Empfehlung liegt darunter.",
+        "hint2": "Zwei gedachte Schulpausen von jeweils 15 Minuten reichen zusammen noch nicht aus.",
+        "unit": "Minuten",
+        "questionContext": null,
+        "answerExplanation": "Die WHO empfiehlt im Wochendurchschnitt mindestens 60 Minuten mäßige bis intensive, überwiegend ausdauerorientierte Aktivität pro Tag. Alltagsspiel und aktive Wege können dazugehören; nicht jede Minute muss Vereinssport sein.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 60
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "WHO khuyến nghị người từ 5 đến 17 tuổi vận động cường độ vừa đến mạnh tối thiểu trung bình bao nhiêu phút mỗi ngày trong tuần?",
+        "hint1": "Theo BBFC, Ở nhà một mình dài khoảng 103 phút sau làm tròn; mức khuyến nghị thấp hơn.",
+        "hint2": "Hai lần nghỉ giữa giờ ở trường giả định, mỗi lần 15 phút, cộng lại vẫn chưa đủ.",
+        "unit": "phút",
+        "answerExplanation": "WHO khuyến nghị trung bình trong tuần tối thiểu 60 phút hoạt động cường độ vừa đến mạnh mỗi ngày, chủ yếu theo hướng sức bền. Vui chơi hằng ngày và đi lại chủ động có thể được tính; không phải mọi phút đều phải là tập thể thao ở câu lạc bộ.",
+        "questionContext": null
+      }
+    },
+    "HUM-0033": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Um wie viele Millimeter wachsen Kopfhaare laut IQWiG ungefähr pro Monat?",
+        "hint1": "Fingernägel wachsen ungefähr drei Millimeter pro Monat; Kopfhaare wachsen schneller.",
+        "hint2": "Nach sechs Monaten bliebe der übliche Zuwachs noch unter 100 Millimetern.",
+        "unit": "Millimeter",
+        "questionContext": null,
+        "answerExplanation": "IQWiG nennt ungefähr einen Zentimeter pro Monat, also zehn Millimeter. Das ist ein Richtwert; individuelle Haare und Wachstumsphasen unterscheiden sich.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 10
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Theo IQWiG, tóc trên đầu dài thêm khoảng bao nhiêu milimét mỗi tháng?",
+        "hint1": "Móng tay dài thêm khoảng ba milimét mỗi tháng; tóc mọc nhanh hơn.",
+        "hint2": "Sau sáu tháng, mức mọc thông thường vẫn dưới 100 milimét.",
+        "unit": "milimét",
+        "answerExplanation": "IQWiG nêu mức khoảng một xentimét mỗi tháng, tương ứng mười milimét. Đây là giá trị tham khảo; từng sợi tóc và từng giai đoạn mọc có thể khác nhau.",
+        "questionContext": null
+      }
+    },
+    "HUM-0034": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie viele Minuten täglich sahen Menschen ab zehn in Deutschland 2022 durchschnittlich Fernsehen/Streaming (revidierte Destatis-Daten)?",
+        "hint1": "Kevin – Allein zu Haus dauert laut BBFC gerundet 103 Minuten; der Tagesmittelwert liegt darüber.",
+        "hint2": "Für sämtliche Medienaktivitäten zusammen waren es 175 Minuten; Fernsehen und Streaming allein lagen darunter.",
+        "unit": "Minuten",
+        "questionContext": null,
+        "answerExplanation": "Die revidierte Destatis-Zeitverwendungserhebung nennt 127 Minuten für Fernsehen, Streaming und Video-on-Demand. Der Mittelwert umfasst auch Menschen ohne diese Tätigkeit am erfassten Tag, nicht nur Zuschauende.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 127
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Năm 2022, người từ mười tuổi ở Đức xem tivi/streaming trung bình bao nhiêu phút mỗi ngày, theo số liệu Destatis đã hiệu chỉnh?",
+        "hint1": "Theo BBFC, Ở nhà một mình dài khoảng 103 phút sau làm tròn; mức trung bình ngày cao hơn.",
+        "hint2": "Tổng mọi hoạt động truyền thông là 175 phút; riêng tivi và streaming thấp hơn.",
+        "unit": "phút",
+        "answerExplanation": "Khảo sát sử dụng thời gian đã hiệu chỉnh của Destatis nêu 127 phút cho tivi, streaming và video theo yêu cầu. Mức trung bình tính cả người không thực hiện hoạt động đó trong ngày được ghi nhận, không chỉ người có xem.",
+        "questionContext": null
+      }
+    },
+    "HUM-0035": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie viele Minuten lasen Menschen ab zehn in Deutschland 2022 durchschnittlich pro Tag laut revidierten Destatis-Daten?",
+        "hint1": "Für Fernsehen und Streaming waren es durchschnittlich 127 Minuten; Lesen lag darunter.",
+        "hint2": "Menschen, die am Erhebungstag tatsächlich lasen, kamen auf 79 Minuten; der Durchschnitt aller war niedriger.",
+        "unit": "Minuten",
+        "questionContext": null,
+        "answerExplanation": "Die revidierte Erhebung nennt 27 Minuten im Mittel aller Menschen ab zehn. Die 79 Minuten gelten nur für jene, die diese Tätigkeit tatsächlich ausübten; diese Gruppen dürfen nicht verwechselt werden.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 27
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Theo số liệu Destatis đã hiệu chỉnh, năm 2022 người từ mười tuổi ở Đức đọc trung bình bao nhiêu phút mỗi ngày?",
+        "hint1": "Xem tivi và streaming trung bình là 127 phút; đọc ít hơn.",
+        "hint2": "Những người thực sự đọc trong ngày khảo sát đạt 79 phút; trung bình của tất cả mọi người thấp hơn.",
+        "unit": "phút",
+        "answerExplanation": "Khảo sát đã hiệu chỉnh nêu trung bình 27 phút cho toàn bộ người từ mười tuổi. 79 phút chỉ áp dụng cho những người thực sự có đọc; không được nhầm hai nhóm này.",
+        "questionContext": null
+      }
+    },
+    "HUM-0036": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie viele Wochen dauert der regelmäßige gesetzliche Mutterschutz nach einer termingerechten Einlingsgeburt in Deutschland ohne Sonderfälle?",
+        "hint1": "Vor der Geburt beträgt die reguläre Schutzfrist sechs Wochen; die Frist danach ist länger.",
+        "hint2": "Besondere Fälle können zwölf Wochen nach der Geburt erhalten; die gewöhnliche Frist ist kürzer.",
+        "unit": "Wochen",
+        "questionContext": null,
+        "answerExplanation": "Die reguläre Schutzfrist nach der Geburt beträgt acht Wochen. Frühgeburten, Mehrlingsgeburten und bestimmte weitere Fälle können längere Fristen auslösen.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 8
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Ở Đức, thời gian nghỉ bảo vệ thai sản thông thường sau khi sinh một con đúng kỳ hạn là bao nhiêu tuần, không tính ngoại lệ?",
+        "hint1": "Trước khi sinh, thời gian bảo vệ thông thường là sáu tuần; thời gian sau sinh dài hơn.",
+        "hint2": "Trường hợp đặc biệt có thể được mười hai tuần sau sinh; thời gian thông thường ngắn hơn.",
+        "unit": "tuần",
+        "answerExplanation": "Thời gian bảo vệ thông thường sau sinh là tám tuần. Sinh non, sinh nhiều con và một số trường hợp khác có thể có thời gian dài hơn.",
+        "questionContext": null
+      }
+    },
+    "HUM-0037": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie viele Stunden saßen Erwachsene in Deutschland laut DKV-Befragung 2023 durchschnittlich pro Werktag, mit einer Nachkommastelle?",
+        "hint1": "Ein gedachter achtstündiger Arbeitstag wäre kürzer als diese gesamte Sitzzeit.",
+        "hint2": "2021 hatte der erfragte Mittelwert bereits bei 8,7 Stunden gelegen; 2023 lag er höher.",
+        "unit": "Stunden",
+        "questionContext": null,
+        "answerExplanation": "Der Report nennt 554 Minuten beziehungsweise gerundet 9,2 Stunden pro Werktag. Es handelt sich um den arithmetischen Mittelwert aus Selbstangaben, nicht um eine Messung jedes Erwachsenen und nicht um den Median.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 9.2
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Theo khảo sát DKV năm 2023, người lớn ở Đức ngồi trung bình bao nhiêu giờ mỗi ngày thường, lấy một chữ số thập phân?",
+        "hint1": "Một ngày làm việc giả định tám giờ sẽ ngắn hơn tổng thời gian ngồi này.",
+        "hint2": "Năm 2021, mức trung bình được hỏi đã là 8,7 giờ; năm 2023 cao hơn.",
+        "unit": "giờ",
+        "answerExplanation": "Báo cáo nêu 554 phút, tương ứng làm tròn thành 9,2 giờ mỗi ngày thường. Đây là trung bình số học từ tự khai, không phải đo từng người lớn và cũng không phải trung vị.",
+        "questionContext": null
+      }
+    },
+    "HUM-0038": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie viel Prozent der Menschen ab 16 in Deutschland trugen laut Allensbach 2024 zumindest gelegentlich eine Brille?",
+        "hint1": "2019 waren es gerundet 67 Prozent gewesen; 2024 lag der Gesamtanteil darunter.",
+        "hint2": "Bei den 30- bis 44-Jährigen waren es 2024 nur 40 Prozent; der Gesamtanteil war höher.",
+        "unit": "Prozent",
+        "questionContext": null,
+        "answerExplanation": "Die Brillenstudie 2024 nennt gerundet 64 Prozent ab 16 Jahren. Ständiges und gelegentliches Brillentragen werden gemeinsam erfasst; reine Sonnenbrillen sind nicht die abgefragte Sehhilfe.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 64
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Theo Allensbach năm 2024, bao nhiêu phần trăm người từ 16 tuổi ở Đức ít nhất thỉnh thoảng đeo kính?",
+        "hint1": "Năm 2019, tỷ lệ làm tròn là 67 phần trăm; tổng tỷ lệ năm 2024 thấp hơn.",
+        "hint2": "Trong nhóm 30 đến 44 tuổi, năm 2024 chỉ có 40 phần trăm; tổng tỷ lệ cao hơn.",
+        "unit": "phần trăm",
+        "answerExplanation": "Nghiên cứu kính mắt năm 2024 nêu tỷ lệ làm tròn 64 phần trăm ở người từ 16 tuổi. Tính cả người đeo thường xuyên lẫn thỉnh thoảng; kính râm thuần túy không phải dụng cụ điều chỉnh thị lực được hỏi.",
+        "questionContext": null
+      }
+    },
+    "HUM-0039": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Nach spätestens wie vielen Stunden soll man Sonnenschutz beim Wandern laut BIÖG erneut auftragen?",
+        "hint1": "Eine Basketballpartie hat regulär 40 Minuten Nettospielzeit; der genannte Abstand ist länger.",
+        "hint2": "Selbst 90 Minuten reguläre Fußballspielzeit wären noch kürzer als der empfohlene Höchstabstand.",
+        "unit": "Stunden",
+        "questionContext": null,
+        "answerExplanation": "Die Wander-Broschüre empfiehlt Nachcremen mindestens alle zwei Stunden. Nach Baden, Abrieb oder starkem Schwitzen kann es früher nötig sein; Nachcremen verlängert nicht die insgesamt verfügbare Schutzzeit.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 2
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Theo BIÖG, khi đi bộ đường dài, chậm nhất sau bao nhiêu giờ nên bôi lại kem chống nắng?",
+        "hint1": "Một trận bóng rổ có 40 phút thi đấu thực theo luật; khoảng thời gian được nêu dài hơn.",
+        "hint2": "Ngay cả 90 phút thi đấu bóng đá thông thường cũng ngắn hơn khoảng cách tối đa được khuyên.",
+        "unit": "giờ",
+        "answerExplanation": "Tài liệu về đi bộ đường dài khuyên bôi lại ít nhất một lần mỗi hai giờ. Sau khi bơi, cọ xát hoặc đổ nhiều mồ hôi có thể cần sớm hơn; bôi lại không kéo dài tổng thời gian bảo vệ sẵn có.",
+        "questionContext": null
+      }
+    },
+    "HUM-0040": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Welchen Linkshänderanteil schätzte die Metaanalyse 2020 insgesamt am besten, auf ganze Prozent gerundet?",
+        "hint1": "Ein Linkshänder unter gedachten 20 Personen wäre mit fünf Prozent ein zu kleiner Anteil.",
+        "hint2": "Vier Linkshänder unter 20 Personen wären mit 20 Prozent schon zu viel.",
+        "unit": "Prozent",
+        "questionContext": null,
+        "answerExplanation": "Der beste Gesamtschätzwert der Metaanalyse beträgt 10,6 Prozent und wird hier auf elf Prozent gerundet. Andere Definitionen von Links- oder Nichtrechtshändigkeit führen zu anderen Anteilen.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 11
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Phân tích gộp năm 2020 ước tính tốt nhất tỷ lệ người thuận tay trái là bao nhiêu, làm tròn đến phần trăm nguyên?",
+        "hint1": "Một người thuận tay trái trong nhóm giả định 20 người tương ứng năm phần trăm, còn quá thấp.",
+        "hint2": "Bốn người thuận tay trái trong 20 người tương ứng 20 phần trăm, đã quá cao.",
+        "unit": "phần trăm",
+        "answerExplanation": "Ước tính tổng thể tốt nhất của phân tích gộp là 10,6 phần trăm, ở đây làm tròn thành mười một phần trăm. Các định nghĩa khác về thuận tay trái hoặc không thuận tay phải có thể cho tỷ lệ khác.",
+        "questionContext": null
+      }
+    },
+    "CUR-0033": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Aus wie vielen Leder- beziehungsweise Kunststofffeldern besteht der klassische schwarz-weiße Fußball nach dem Telstar-Muster?",
+        "hint1": "Ein Schachbrett hat 64 Felder; die Ballhülle hat weniger.",
+        "hint2": "Zwölf davon sind schwarze Fünfecke; weiße Sechsecke kommen noch hinzu.",
+        "unit": "Felder",
+        "questionContext": null,
+        "answerExplanation": "Das klassische Muster besteht aus zwölf Fünfecken und zwanzig Sechsecken, insgesamt 32 Feldern. Moderne Spielbälle können völlig anders zusammengesetzt sein.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 32
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Vỏ quả bóng đá đen trắng cổ điển kiểu Telstar gồm bao nhiêu miếng da hoặc nhựa ghép lại?",
+        "hint1": "Bàn cờ vua có 64 ô; vỏ bóng có ít miếng hơn.",
+        "hint2": "Mười hai miếng là ngũ giác đen; còn có thêm các lục giác trắng.",
+        "unit": "miếng",
+        "answerExplanation": "Mẫu cổ điển gồm mười hai ngũ giác và hai mươi lục giác, tổng cộng 32 miếng. Bóng thi đấu hiện đại có thể được ghép theo cấu trúc hoàn toàn khác.",
+        "questionContext": null
+      }
+    },
+    "CUR-0034": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie hoch ist eine klassische erwachsene PLAYMOBIL-Figur ohne zusätzliche Kopfbedeckung?",
+        "hint1": "Die lange ID-1-Bankkartenseite misst 8,56 Zentimeter; sie ist länger als die Figur hoch.",
+        "hint2": "Eine stehende AAA-Batterie E92 ist höchstens 4,45 Zentimeter hoch; die Figur ist größer.",
+        "unit": "Zentimeter",
+        "questionContext": null,
+        "answerExplanation": "Die klassische Figur ist 7,5 Zentimeter hoch. Kinderfiguren und andere Seriengrößen sind ausgeschlossen; das kleine Format sollte gut in eine Kinderhand passen.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 7.5
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Một nhân vật PLAYMOBIL người lớn cổ điển cao bao nhiêu khi không đội thêm mũ?",
+        "hint1": "Cạnh dài thẻ ngân hàng ID-1 là 8,56 xentimét; nó dài hơn chiều cao nhân vật.",
+        "hint2": "Một pin AAA E92 dựng đứng cao tối đa 4,45 xentimét; nhân vật cao hơn.",
+        "unit": "xentimét",
+        "answerExplanation": "Nhân vật cổ điển cao 7,5 xentimét. Không tính nhân vật trẻ em hay các dòng kích thước khác; kích cỡ nhỏ được thiết kế để vừa tay trẻ em.",
+        "questionContext": null
+      }
+    },
+    "CUR-0035": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "In welchem Jahr wurde die erste Barbie-Puppe vorgestellt?",
+        "hint1": "LEGO wurde 1932 gegründet; Barbie kam später.",
+        "hint2": "PLAYMOBIL-Figuren wurden 1974 eingeführt; Barbie war vorher da.",
+        "unit": "Jahr",
+        "questionContext": null,
+        "answerExplanation": "Mattel stellte Barbie am 9. März 1959 vor. Das Datum betrifft die ursprüngliche Puppe, nicht einen späteren Film oder eine spezielle Neuauflage.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 1959
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Búp bê Barbie đầu tiên được giới thiệu vào năm nào?",
+        "hint1": "LEGO được thành lập năm 1932; Barbie xuất hiện sau đó.",
+        "hint2": "Nhân vật PLAYMOBIL được giới thiệu năm 1974; Barbie đã có trước đó.",
+        "unit": "năm",
+        "answerExplanation": "Mattel giới thiệu Barbie ngày 9 tháng 3 năm 1959. Mốc này nói đến búp bê nguyên bản, không phải phim về sau hay một bản tái phát hành đặc biệt.",
+        "questionContext": null
+      }
+    },
+    "CUR-0036": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie lang ist ein DIN-lang-Briefumschlag an seiner längeren Seite?",
+        "hint1": "Ein 50-Euro-Schein der Europa-Serie ist 140 Millimeter lang; die Hülle ist länger.",
+        "hint2": "Ein A4-Blatt ist 210 Millimeter breit; die lange Hüllenseite ist noch etwas größer.",
+        "unit": "Millimeter",
+        "questionContext": null,
+        "answerExplanation": "Das übliche DIN-lang-Format beträgt 110 mal 220 Millimeter. Plusformate und andere Briefhüllen werden nicht mit diesem Format vermischt.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 220
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Cạnh dài của phong bì DIN lang dài bao nhiêu?",
+        "hint1": "Tờ 50 euro thuộc sê-ri Europa dài 140 milimét; phong bì dài hơn.",
+        "hint2": "Một tờ A4 rộng 210 milimét; cạnh dài phong bì vẫn lớn hơn một chút.",
+        "unit": "milimét",
+        "answerExplanation": "Định dạng DIN lang thông thường là 110 × 220 milimét. Không nhầm các định dạng lớn hơn hoặc phong bì loại khác với định dạng này.",
+        "questionContext": null
+      }
+    },
+    "CUR-0037": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie viele Zielfelder hat ein einzelnes Raster im klassischen Hasbro-Schiffeversenken A3264?",
+        "hint1": "Mensch ärgere dich nicht hat für vier Personen 40 äußere Laufbahnfelder; das Raster hat mehr.",
+        "hint2": "Die fünf Schiffe belegen zusammen 17 Felder und damit weniger als ein Fünftel des Rasters.",
+        "unit": "Felder",
+        "questionContext": null,
+        "answerExplanation": "Ein Raster hat zehn Reihen und zehn Spalten, also hundert Felder. Diese beiden vollständigen Faktoren werden vor der Auflösung bewusst nicht genannt.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 100
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Một bảng mục tiêu đơn lẻ trong trò bắn tàu Hasbro cổ điển A3264 có bao nhiêu ô?",
+        "hint1": "Mensch ärgere dich nicht bản bốn người có 40 ô trên đường chạy bên ngoài; bảng này có nhiều hơn.",
+        "hint2": "Năm tàu chiếm tổng cộng 17 ô, ít hơn một phần năm số ô của bảng.",
+        "unit": "ô",
+        "answerExplanation": "Một bảng có mười hàng và mười cột, tổng cộng một trăm ô. Hai thừa số đầy đủ này được cố ý không nêu trước khi mở đáp án.",
+        "questionContext": null
+      }
+    },
+    "CUR-0038": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie viele Gebiete hat das klassische Risiko-Spielbrett?",
+        "hint1": "Deutschland hat 16 Bundesländer; das Spielbrett hat mehr Gebiete.",
+        "hint2": "Asien hat im Spiel zwölf Gebiete und damit mehr als ein Viertel aller Gebiete.",
+        "unit": "Gebiete",
+        "questionContext": null,
+        "answerExplanation": "Das klassische Brett hat 42 Gebiete auf sechs Spielkontinenten. Sondereditionen und abweichende Karten sind nicht gemeint.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 42
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Bàn chơi Risiko cổ điển có bao nhiêu vùng lãnh thổ?",
+        "hint1": "Đức có 16 bang; bàn chơi có nhiều vùng hơn.",
+        "hint2": "Châu Á trong trò chơi có mười hai vùng, chiếm hơn một phần tư tổng số vùng.",
+        "unit": "vùng lãnh thổ",
+        "answerExplanation": "Bàn cổ điển có 42 vùng lãnh thổ trên sáu châu lục của trò chơi. Không tính bản đặc biệt hay bản đồ khác.",
+        "questionContext": null
+      }
+    },
+    "CUR-0039": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie viele eigene Spielsteine hat man zu Beginn einer gewöhnlichen Backgammon-Partie?",
+        "hint1": "Beim Schach beginnt jeder Spieler mit 16 eigenen Figuren; beim Backgammon sind es weniger.",
+        "hint2": "Zu den eigenen Startsteinen gehört ein Fünferstapel; weitere eigene Steine liegen auf anderen Punkten.",
+        "unit": "Spielsteine",
+        "questionContext": null,
+        "answerExplanation": "Jeder Spieler beginnt mit 15 Steinen. Die üblichen Startgruppen umfassen fünf, drei, fünf und zwei Steine; diese vollständige Summe erscheint erst in der Auflösung.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 15
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Khi bắt đầu một ván Backgammon thông thường, mỗi người có bao nhiêu quân riêng?",
+        "hint1": "Trong cờ vua, mỗi người bắt đầu với 16 quân; Backgammon có ít hơn.",
+        "hint2": "Trong số quân ban đầu có một chồng năm quân; các quân khác nằm ở những điểm khác.",
+        "unit": "quân",
+        "answerExplanation": "Mỗi người bắt đầu với 15 quân. Các nhóm ban đầu thông thường gồm năm, ba, năm và hai quân; tổng đầy đủ này chỉ xuất hiện khi mở đáp án.",
+        "questionContext": null
+      }
+    },
+    "CUR-0040": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie viele Seiten hat der reguläre deutsche Reisepass ohne Vielreisenden-Erweiterung?",
+        "hint1": "Ein gedachter Kalender nur aus zwölf Monatsseiten hätte weniger Seiten.",
+        "hint2": "Die aufpreispflichtige Vielreisenden-Ausführung hat 48 Seiten; die reguläre Ausgabe weniger.",
+        "unit": "Seiten",
+        "questionContext": null,
+        "answerExplanation": "Der reguläre Reisepass hat 32 Seiten, optional gibt es 48. Seiten sind nicht dasselbe wie Papierblätter oder ausschließlich freie Visaseiten.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 32
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Hộ chiếu Đức thông thường, không dùng bản nhiều trang cho người hay đi lại, có bao nhiêu trang?",
+        "hint1": "Một lịch giả định chỉ gồm mười hai trang tháng sẽ có ít trang hơn.",
+        "hint2": "Bản dành cho người hay đi lại có phụ phí và 48 trang; bản thường có ít hơn.",
+        "unit": "trang",
+        "answerExplanation": "Hộ chiếu thông thường có 32 trang; tùy chọn khác là 48 trang. Trang không đồng nghĩa với tờ giấy hay chỉ số trang visa còn trống.",
+        "questionContext": null
+      }
+    },
+    "CUR-0041": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Wie viele Zeichen hat eine deutsche IBAN ohne Leerzeichen einschließlich Länderkennung?",
+        "hint1": "Die deutsche Steuer-Identifikationsnummer hat elf Ziffern; die IBAN ist länger.",
+        "hint2": "Die achtstellige Bankleitzahl ist enthalten und macht weniger als die Hälfte der IBAN aus.",
+        "unit": "Zeichen",
+        "questionContext": null,
+        "answerExplanation": "Eine deutsche IBAN hat 22 Zeichen. Dazu gehören die Buchstaben DE, Prüfziffern, Bankleitzahl und Kontoteil; die Gesamtlänge ist nicht einfach die Zahl ihrer Ziffern.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 22
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "Một IBAN Đức có bao nhiêu ký tự khi không tính khoảng trắng và có tính mã quốc gia?",
+        "hint1": "Mã định danh thuế Đức có mười một chữ số; IBAN dài hơn.",
+        "hint2": "Mã ngân hàng tám chữ số nằm trong IBAN và chiếm chưa đến một nửa độ dài IBAN.",
+        "unit": "ký tự",
+        "answerExplanation": "IBAN Đức có 22 ký tự. Gồm các chữ DE, số kiểm tra, mã ngân hàng và phần tài khoản; tổng chiều dài không chỉ là số chữ số trong đó.",
+        "questionContext": null
+      }
+    },
+    "CUR-0042": {
+      "sourceRevision": 1,
+      "source": {
+        "question": "Welche Kantenlänge nennt 3M Deutschland für quadratische Post-it Super Sticky der Serie 654?",
+        "hint1": "Die lange Seite einer ID-1-Bankkarte misst 85,6 Millimeter; der Zettelrand ist kürzer.",
+        "hint2": "Die kurze Kartenseite misst rund 54 Millimeter; der Zettelrand ist länger.",
+        "unit": "Millimeter",
+        "questionContext": null,
+        "answerExplanation": "Die deutsche Produktangabe für das abgegrenzte Format beträgt 76 mal 76 Millimeter. Andere Formate und die in Zoll angegebene 3-Zoll-Variante werden nicht als exaktes metrisches Maß gleichgesetzt.",
+        "referenceDate": "Redaktionell geprüft 24.12.2026; historische Ereignisse, Stichtage und Varianten gemäß Frage.",
+        "answerValue": 76
+      },
+      "reviewStatus": "editorially_checked",
+      "reviewedOn": "2026-12-24",
+      "vi": {
+        "question": "3M Đức công bố cạnh của giấy ghi chú vuông Post-it Super Sticky dòng 654 dài bao nhiêu?",
+        "hint1": "Cạnh dài thẻ ngân hàng ID-1 là 85,6 milimét; cạnh giấy ngắn hơn.",
+        "hint2": "Cạnh ngắn của thẻ khoảng 54 milimét; cạnh giấy dài hơn.",
+        "unit": "milimét",
+        "answerExplanation": "Thông số tại Đức cho định dạng được xác định là 76 × 76 milimét. Không gộp các định dạng khác và loại ghi theo inch là 3 inch thành một kích thước hệ mét chính xác duy nhất.",
+        "questionContext": null
       }
     }
   }

@@ -1,0 +1,475 @@
+{
+  "date": "2026-12-24",
+  "count": 100,
+  "nonemptyFieldPairs": 500,
+  "optionalContextPairs": 100,
+  "reviewer": "Erstellender Assistent; keine unabhängige Muttersprachlerabnahme",
+  "checks": [
+    "Zahlen und Größenordnung",
+    "Einheiten ohne Umrechnung",
+    "größer/kleiner sowie Zeitrichtung",
+    "Minimum/Maximum/Mittelwert",
+    "Population, Datum, Modell und Gebiet",
+    "Frage/H1/H2 ohne vorzeitige Antwort",
+    "NFC und vollständige Diakritika"
+  ],
+  "numericLiteralReviews": [
+    {
+      "id": "GEO-0032",
+      "field": "question",
+      "de": [
+        "15",
+        "2026"
+      ],
+      "vi": [
+        "15",
+        "1",
+        "2026"
+      ],
+      "german": "Wie viele Stunden ist Tokio Berlin am 15. Januar 2026 zeitlich voraus?",
+      "vietnamese": "Ngày 15 tháng 1 năm 2026, Tokyo đi trước Berlin bao nhiêu giờ?",
+      "review": "Gegengelesen: deutsche Monatsnamen werden vietnamesische Monatszahlen; Schreibreihenfolge und Zahlenwörter erhalten. Keine ungeklärte numerische Abweichung."
+    },
+    {
+      "id": "GEO-0033",
+      "field": "question",
+      "de": [
+        "15",
+        "2026"
+      ],
+      "vi": [
+        "15",
+        "1",
+        "2026"
+      ],
+      "german": "Wie viele Stunden ist Sydney Berlin am 15. Januar 2026 zeitlich voraus?",
+      "vietnamese": "Ngày 15 tháng 1 năm 2026, Sydney đi trước Berlin bao nhiêu giờ?",
+      "review": "Gegengelesen: deutsche Monatsnamen werden vietnamesische Monatszahlen; Schreibreihenfolge und Zahlenwörter erhalten. Keine ungeklärte numerische Abweichung."
+    },
+    {
+      "id": "GEO-0033",
+      "field": "answerExplanation",
+      "de": [
+        "11",
+        "1"
+      ],
+      "vi": [
+        "1",
+        "11",
+        "1"
+      ],
+      "german": "Sydney nutzt im Januar UTC+11, Berlin UTC+1. Die australische Sommerzeit ist hier bereits berücksichtigt.",
+      "vietnamese": "Tháng 1, Sydney dùng UTC+11, còn Berlin dùng UTC+1. Giờ mùa hè của Australia đã được tính vào chênh lệch mười giờ này.",
+      "review": "Gegengelesen: deutsche Monatsnamen werden vietnamesische Monatszahlen; Schreibreihenfolge und Zahlenwörter erhalten. Keine ungeklärte numerische Abweichung."
+    },
+    {
+      "id": "HIS-0031",
+      "field": "answerExplanation",
+      "de": [
+        "20",
+        "1948"
+      ],
+      "vi": [
+        "20",
+        "6",
+        "1948"
+      ],
+      "german": "Die westdeutsche Währungsreform trat am 20. Juni 1948 in Kraft. Die ostdeutsche Währungsreform ist hier nicht gemeint.",
+      "vietnamese": "Cuộc cải cách tiền tệ ở miền Tây nước Đức có hiệu lực ngày 20 tháng 6 năm 1948. Câu hỏi không nói đến cuộc cải cách tiền tệ ở miền Đông.",
+      "review": "Gegengelesen: deutsche Monatsnamen werden vietnamesische Monatszahlen; Schreibreihenfolge und Zahlenwörter erhalten. Keine ungeklärte numerische Abweichung."
+    },
+    {
+      "id": "HIS-0032",
+      "field": "answerExplanation",
+      "de": [
+        "2",
+        "1991",
+        "1"
+      ],
+      "vi": [
+        "2",
+        "6",
+        "1991",
+        "1"
+      ],
+      "german": "Der reguläre ICE-Verkehr begann am 2. Juni 1991 mit dem ICE 1. Versuchsfahrten und Rekorde zuvor zählen nicht als Regelbetrieb.",
+      "vietnamese": "Dịch vụ ICE thường lệ bắt đầu ngày 2 tháng 6 năm 1991 với ICE 1. Các chuyến thử nghiệm và kỷ lục trước đó không được tính là vận hành thường lệ.",
+      "review": "Gegengelesen: deutsche Monatsnamen werden vietnamesische Monatszahlen; Schreibreihenfolge und Zahlenwörter erhalten. Keine ungeklärte numerische Abweichung."
+    },
+    {
+      "id": "HIS-0034",
+      "field": "answerExplanation",
+      "de": [
+        "7",
+        "1835"
+      ],
+      "vi": [
+        "7",
+        "12",
+        "1835"
+      ],
+      "german": "Die erste offizielle Adler-Fahrt fand am 7. Dezember 1835 statt. Gefragt ist die öffentliche Dampfeisenbahn, nicht eine frühere Grubenbahn.",
+      "vietnamese": "Chuyến chạy chính thức đầu tiên của đầu máy Adler diễn ra ngày 7 tháng 12 năm 1835. Câu hỏi nói đến đường sắt hơi nước công cộng, không phải đường sắt trong mỏ xuất hiện trước đó.",
+      "review": "Gegengelesen: deutsche Monatsnamen werden vietnamesische Monatszahlen; Schreibreihenfolge und Zahlenwörter erhalten. Keine ungeklärte numerische Abweichung."
+    },
+    {
+      "id": "HIS-0035",
+      "field": "answerExplanation",
+      "de": [
+        "1974"
+      ],
+      "vi": [
+        "3",
+        "1974",
+        "5"
+      ],
+      "german": "Volkswagen produzierte den Golf I ab März 1974; ab Mai stand er bei den Händlern. Der erste Golf GTI folgte erst später.",
+      "vietnamese": "Volkswagen bắt đầu sản xuất Golf I từ tháng 3 năm 1974; xe có mặt tại đại lý từ tháng 5. Golf GTI đầu tiên ra mắt muộn hơn.",
+      "review": "Gegengelesen: deutsche Monatsnamen werden vietnamesische Monatszahlen; Schreibreihenfolge und Zahlenwörter erhalten. Keine ungeklärte numerische Abweichung."
+    },
+    {
+      "id": "HIS-0037",
+      "field": "answerExplanation",
+      "de": [
+        "4",
+        "1776"
+      ],
+      "vi": [
+        "4",
+        "7",
+        "1776"
+      ],
+      "german": "Der Kontinentalkongress nahm die Erklärung am 4. Juli 1776 an. Die Unterzeichnung aller Exemplare ist kein eigener gesuchter Zeitpunkt.",
+      "vietnamese": "Quốc hội Lục địa thông qua bản tuyên ngôn ngày 4 tháng 7 năm 1776. Thời điểm ký tất cả các bản không phải điều đang được hỏi.",
+      "review": "Gegengelesen: deutsche Monatsnamen werden vietnamesische Monatszahlen; Schreibreihenfolge und Zahlenwörter erhalten. Keine ungeklärte numerische Abweichung."
+    },
+    {
+      "id": "HIS-0038",
+      "field": "answerExplanation",
+      "de": [
+        "14",
+        "1879",
+        "18",
+        "1955",
+        "1921",
+        "1922"
+      ],
+      "vi": [
+        "14",
+        "3",
+        "1879",
+        "18",
+        "4",
+        "1955",
+        "1921",
+        "1922"
+      ],
+      "german": "Einstein lebte vom 14. März 1879 bis zum 18. April 1955. Seinen Nobelpreis für 1921 erhielt er erst 1922 zuerkannt.",
+      "vietnamese": "Einstein sinh ngày 14 tháng 3 năm 1879 và mất ngày 18 tháng 4 năm 1955. Giải Nobel mang niên hiệu 1921 của ông thực tế được trao vào năm 1922.",
+      "review": "Gegengelesen: deutsche Monatsnamen werden vietnamesische Monatszahlen; Schreibreihenfolge und Zahlenwörter erhalten. Keine ungeklärte numerische Abweichung."
+    },
+    {
+      "id": "HIS-0039",
+      "field": "answerExplanation",
+      "de": [
+        "1945"
+      ],
+      "vi": [
+        "5",
+        "1945"
+      ],
+      "german": "In Europa endete der Krieg im Mai 1945. Das spätere Kriegsende im Pazifik fällt ebenfalls in dieses Jahr, ist hier aber nicht der gesuchte Bezug.",
+      "vietnamese": "Chiến tranh ở châu Âu kết thúc vào tháng 5 năm 1945. Chiến tranh ở Thái Bình Dương kết thúc muộn hơn trong cùng năm, nhưng không phải mốc được hỏi ở đây.",
+      "review": "Gegengelesen: deutsche Monatsnamen werden vietnamesische Monatszahlen; Schreibreihenfolge und Zahlenwörter erhalten. Keine ungeklärte numerische Abweichung."
+    },
+    {
+      "id": "TEC-0034",
+      "field": "answerExplanation",
+      "de": [
+        "9",
+        "2007"
+      ],
+      "vi": [
+        "9",
+        "1",
+        "2007"
+      ],
+      "german": "Steve Jobs stellte das erste iPhone am 9. Januar 2007 vor. Vorstellung und US-Verkaufsstart liegen hier im selben Jahr.",
+      "vietnamese": "Steve Jobs giới thiệu iPhone đầu tiên ngày 9 tháng 1 năm 2007. Lần giới thiệu và thời điểm bắt đầu bán tại Mỹ đều nằm trong năm này.",
+      "review": "Gegengelesen: deutsche Monatsnamen werden vietnamesische Monatszahlen; Schreibreihenfolge und Zahlenwörter erhalten. Keine ungeklärte numerische Abweichung."
+    },
+    {
+      "id": "TEC-0038",
+      "field": "question",
+      "de": [
+        "24",
+        "2026"
+      ],
+      "vi": [
+        "24",
+        "12",
+        "2026"
+      ],
+      "german": "Wie lang darf gewöhnliches Lufthansa-Handgepäck maximal sein, Stand 24. Dezember 2026?",
+      "vietnamese": "Theo quy định ngày 24 tháng 12 năm 2026, hành lý xách tay thông thường của Lufthansa được dài tối đa bao nhiêu?",
+      "review": "Gegengelesen: deutsche Monatsnamen werden vietnamesische Monatszahlen; Schreibreihenfolge und Zahlenwörter erhalten. Keine ungeklärte numerische Abweichung."
+    },
+    {
+      "id": "ECO-0033",
+      "field": "answerExplanation",
+      "de": [
+        "13",
+        "1920"
+      ],
+      "vi": [
+        "13",
+        "12",
+        "1920"
+      ],
+      "german": "Hans Riegel gründete HARIBO am 13. Dezember 1920 in Bonn. Der Name setzt sich aus Hans Riegel Bonn zusammen.",
+      "vietnamese": "Hans Riegel thành lập HARIBO ngày 13 tháng 12 năm 1920 tại Bonn. Tên thương hiệu được ghép từ Hans Riegel Bonn.",
+      "review": "Gegengelesen: deutsche Monatsnamen werden vietnamesische Monatszahlen; Schreibreihenfolge und Zahlenwörter erhalten. Keine ungeklärte numerische Abweichung."
+    },
+    {
+      "id": "ECO-0034",
+      "field": "question",
+      "de": [
+        "1",
+        "2025"
+      ],
+      "vi": [
+        "1",
+        "1",
+        "2025"
+      ],
+      "german": "Wie viele EU-Mitgliedstaaten gehörten am 1. Januar 2025 zum Euroraum?",
+      "vietnamese": "Ngày 1 tháng 1 năm 2025, có bao nhiêu nước thành viên EU thuộc khu vực đồng euro?",
+      "review": "Gegengelesen: deutsche Monatsnamen werden vietnamesische Monatszahlen; Schreibreihenfolge und Zahlenwörter erhalten. Keine ungeklärte numerische Abweichung."
+    },
+    {
+      "id": "ECO-0035",
+      "field": "question",
+      "de": [
+        "2021"
+      ],
+      "vi": [
+        "9",
+        "2021"
+      ],
+      "german": "Auf wie viele Unternehmen wurde der DAX im September 2021 erweitert?",
+      "vietnamese": "Trong tháng 9 năm 2021, DAX được mở rộng lên bao nhiêu công ty?",
+      "review": "Gegengelesen: deutsche Monatsnamen werden vietnamesische Monatszahlen; Schreibreihenfolge und Zahlenwörter erhalten. Keine ungeklärte numerische Abweichung."
+    },
+    {
+      "id": "ECO-0035",
+      "field": "answerExplanation",
+      "de": [
+        "2021",
+        "40"
+      ],
+      "vi": [
+        "40",
+        "9",
+        "2021"
+      ],
+      "german": "Der DAX wurde im September 2021 auf 40 Unternehmen erweitert. Die Namen der Mitglieder ändern sich, die Frage betrifft die Größe bei dieser Reform.",
+      "vietnamese": "DAX được mở rộng lên 40 công ty trong tháng 9 năm 2021. Tên các công ty thành viên thay đổi, nhưng câu hỏi hỏi quy mô khi cải cách này diễn ra.",
+      "review": "Gegengelesen: deutsche Monatsnamen werden vietnamesische Monatszahlen; Schreibreihenfolge und Zahlenwörter erhalten. Keine ungeklärte numerische Abweichung."
+    },
+    {
+      "id": "ECO-0039",
+      "field": "question",
+      "de": [
+        "24",
+        "2026"
+      ],
+      "vi": [
+        "24",
+        "12",
+        "2026"
+      ],
+      "german": "Wie schwer darf ein nationaler Standardbrief der Deutschen Post höchstens sein, Stand 24. Dezember 2026?",
+      "vietnamese": "Theo quy định ngày 24 tháng 12 năm 2026, thư Standardbrief nội địa Deutsche Post được nặng tối đa bao nhiêu?",
+      "review": "Gegengelesen: deutsche Monatsnamen werden vietnamesische Monatszahlen; Schreibreihenfolge und Zahlenwörter erhalten. Keine ungeklärte numerische Abweichung."
+    },
+    {
+      "id": "ECO-0040",
+      "field": "answerExplanation",
+      "de": [
+        "19",
+        "2004"
+      ],
+      "vi": [
+        "19",
+        "8",
+        "2004"
+      ],
+      "german": "Der Börsenhandel der Google-Aktie begann am 19. August 2004. Die spätere Alphabet-Struktur ist nicht der gesuchte Börsengang.",
+      "vietnamese": "Cổ phiếu Google bắt đầu được giao dịch ngày 19 tháng 8 năm 2004. Cơ cấu Alphabet xuất hiện sau này không phải lần lên sàn đang được hỏi.",
+      "review": "Gegengelesen: deutsche Monatsnamen werden vietnamesische Monatszahlen; Schreibreihenfolge und Zahlenwörter erhalten. Keine ungeklärte numerische Abweichung."
+    },
+    {
+      "id": "ENT-0031",
+      "field": "answerExplanation",
+      "de": [
+        "17",
+        "1989"
+      ],
+      "vi": [
+        "17",
+        "12",
+        "1989"
+      ],
+      "german": "Die halbstündige Serie startete am 17. Dezember 1989. Frühere Kurzfilme in der Tracey Ullman Show werden nicht als dieser Serienstart gezählt.",
+      "vietnamese": "Loạt phim dài nửa giờ mỗi tập bắt đầu ngày 17 tháng 12 năm 1989. Các phim ngắn trước đó trong The Tracey Ullman Show không được tính vào lần khởi chiếu này.",
+      "review": "Gegengelesen: deutsche Monatsnamen werden vietnamesische Monatszahlen; Schreibreihenfolge und Zahlenwörter erhalten. Keine ungeklärte numerische Abweichung."
+    },
+    {
+      "id": "ENT-0032",
+      "field": "answerExplanation",
+      "de": [
+        "2000"
+      ],
+      "vi": [
+        "1",
+        "2000"
+      ],
+      "german": "Malcolm in the Middle startete im Januar 2000. Gefragt ist die ursprüngliche Serie, nicht ein späteres Revival oder der deutsche Sendestart.",
+      "vietnamese": "Malcolm in the Middle bắt đầu vào tháng 1 năm 2000. Câu hỏi nói đến loạt gốc, không phải bản hồi sinh sau này hoặc lần phát đầu tại Đức.",
+      "review": "Gegengelesen: deutsche Monatsnamen werden vietnamesische Monatszahlen; Schreibreihenfolge und Zahlenwörter erhalten. Keine ungeklärte numerische Abweichung."
+    },
+    {
+      "id": "ENT-0033",
+      "field": "answerExplanation",
+      "de": [
+        "22",
+        "1986"
+      ],
+      "vi": [
+        "22",
+        "9",
+        "1986"
+      ],
+      "german": "Die erste US-Folge wurde am 22. September 1986 ausgestrahlt. Die spätere deutsche Fernsehpremiere ist ein anderer Zeitpunkt.",
+      "vietnamese": "Tập đầu tiên được phát ở Mỹ ngày 22 tháng 9 năm 1986. Lần ra mắt trên truyền hình Đức sau đó là một mốc khác.",
+      "review": "Gegengelesen: deutsche Monatsnamen werden vietnamesische Monatszahlen; Schreibreihenfolge und Zahlenwörter erhalten. Keine ungeklärte numerische Abweichung."
+    },
+    {
+      "id": "ENT-0034",
+      "field": "answerExplanation",
+      "de": [
+        "10",
+        "1990"
+      ],
+      "vi": [
+        "10",
+        "9",
+        "1990"
+      ],
+      "german": "The Fresh Prince of Bel-Air startete am 10. September 1990 auf NBC. Das spätere Drama Bel-Air ist eine andere Serie.",
+      "vietnamese": "The Fresh Prince of Bel-Air bắt đầu ngày 10 tháng 9 năm 1990 trên NBC. Loạt phim chính kịch Bel-Air ra mắt sau này là một loạt khác.",
+      "review": "Gegengelesen: deutsche Monatsnamen werden vietnamesische Monatszahlen; Schreibreihenfolge und Zahlenwörter erhalten. Keine ungeklärte numerische Abweichung."
+    },
+    {
+      "id": "ENT-0035",
+      "field": "answerExplanation",
+      "de": [
+        "3",
+        "2004"
+      ],
+      "vi": [
+        "3",
+        "10",
+        "2004"
+      ],
+      "german": "ABC zeigte die erste Folge am 3. Oktober 2004. Der deutsche Sendestart wird nicht mit der US-Premiere vermischt.",
+      "vietnamese": "ABC phát tập đầu tiên ngày 3 tháng 10 năm 2004. Không nhầm lần phát đầu tại Đức với lần khởi chiếu ở Mỹ.",
+      "review": "Gegengelesen: deutsche Monatsnamen werden vietnamesische Monatszahlen; Schreibreihenfolge und Zahlenwörter erhalten. Keine ungeklärte numerische Abweichung."
+    },
+    {
+      "id": "ENT-0036",
+      "field": "answerExplanation",
+      "de": [
+        "1",
+        "9",
+        "2005"
+      ],
+      "vi": [
+        "1",
+        "9",
+        "9",
+        "2005"
+      ],
+      "german": "Sat.1 kündigte den Serienstart für den 9. September 2005 an. Spätere Staffeln bei Amazon sind nicht die Premiere.",
+      "vietnamese": "Sat.1 thông báo loạt phim bắt đầu ngày 9 tháng 9 năm 2005. Các mùa về sau trên Amazon không phải lần khởi chiếu.",
+      "review": "Gegengelesen: deutsche Monatsnamen werden vietnamesische Monatszahlen; Schreibreihenfolge und Zahlenwörter erhalten. Keine ungeklärte numerische Abweichung."
+    },
+    {
+      "id": "ENT-0037",
+      "field": "answerExplanation",
+      "de": [
+        "7",
+        "2008",
+        "1"
+      ],
+      "vi": [
+        "7",
+        "2",
+        "2008",
+        "1"
+      ],
+      "german": "Die ZDF-Serie mit Hans Sigl startete am 7. Februar 2008. Die ältere Sat.1-Serie mit anderem Hauptdarsteller wird ausdrücklich nicht mitgezählt.",
+      "vietnamese": "Loạt phim ZDF với Hans Sigl bắt đầu ngày 7 tháng 2 năm 2008. Loạt Sat.1 cũ với diễn viên chính khác được loại trừ rõ ràng.",
+      "review": "Gegengelesen: deutsche Monatsnamen werden vietnamesische Monatszahlen; Schreibreihenfolge und Zahlenwörter erhalten. Keine ungeklärte numerische Abweichung."
+    },
+    {
+      "id": "ENT-0038",
+      "field": "answerExplanation",
+      "de": [
+        "3",
+        "1999"
+      ],
+      "vi": [
+        "3",
+        "9",
+        "1999"
+      ],
+      "german": "Die erste RTL-Ausgabe lief am 3. September 1999. Gefragt ist die deutsche Show mit Günther Jauch, nicht die britische Vorlage.",
+      "vietnamese": "Số đầu tiên trên RTL phát ngày 3 tháng 9 năm 1999. Câu hỏi nói đến chương trình Đức với Günther Jauch, không phải bản gốc của Anh.",
+      "review": "Gegengelesen: deutsche Monatsnamen werden vietnamesische Monatszahlen; Schreibreihenfolge und Zahlenwörter erhalten. Keine ungeklärte numerische Abweichung."
+    },
+    {
+      "id": "ENT-0039",
+      "field": "answerExplanation",
+      "de": [
+        "25",
+        "1977"
+      ],
+      "vi": [
+        "25",
+        "5",
+        "1977"
+      ],
+      "german": "Der ursprüngliche Star-Wars-Film startete am 25. Mai 1977. Er heißt heute Episode IV – Eine neue Hoffnung; Episode I war nicht der erste veröffentlichte Film.",
+      "vietnamese": "Phim Star Wars nguyên bản ra mắt ngày 25 tháng 5 năm 1977. Nay phim mang tên Episode IV – A New Hope; Episode I không phải phim được phát hành đầu tiên.",
+      "review": "Gegengelesen: deutsche Monatsnamen werden vietnamesische Monatszahlen; Schreibreihenfolge und Zahlenwörter erhalten. Keine ungeklärte numerische Abweichung."
+    },
+    {
+      "id": "CUR-0035",
+      "field": "answerExplanation",
+      "de": [
+        "9",
+        "1959"
+      ],
+      "vi": [
+        "9",
+        "3",
+        "1959"
+      ],
+      "german": "Mattel stellte Barbie am 9. März 1959 vor. Das Datum betrifft die ursprüngliche Puppe, nicht einen späteren Film oder eine spezielle Neuauflage.",
+      "vietnamese": "Mattel giới thiệu Barbie ngày 9 tháng 3 năm 1959. Mốc này nói đến búp bê nguyên bản, không phải phim về sau hay một bản tái phát hành đặc biệt.",
+      "review": "Gegengelesen: deutsche Monatsnamen werden vietnamesische Monatszahlen; Schreibreihenfolge und Zahlenwörter erhalten. Keine ungeklärte numerische Abweichung."
+    }
+  ],
+  "unresolved": []
+}
