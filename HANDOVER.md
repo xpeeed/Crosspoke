@@ -1,3 +1,9 @@
+## Kategorien 001 – Prompt erstellt, Freigabe offen · 25.12.2026
+
+Nutzer hat die gezeigte Designrichtung positiv bestätigt und Prompt/Notion-Eintrag beauftragt. Vollständige Fassung1: docs/konzept/Kategorien-001-Umsetzungsprompt.md; Designvorschau docs/konzept/Kategorien-001/Designvorschau.png. Vision mit eingebettetem Bild: https://app.notion.com/p/441f73ae951f81598a2dd58cd40cbd11 (Short-Term/Zu besprechen/Vorschlag). Idee: neue Offline-Partie standardmäßig alle Kategorien; kompakte Zusammenfassung, Auswahldialog, mindestens eine Kategorie, aktuelle Fragenzahlen, Auswahl pro Partie. Beispiel6Kategorien/236Fragen. Filter bei allen Ziehpfaden, Erschöpfung innerhalb der Auswahl, Wiederherstellung und sicherer Umgang mit Alt-Clients im Prompt beschrieben; keine neue Kategoriengewichtung oder Schwierigkeitseinstellung. Geplantes Zustandsschema2 für neue Partien, Altstände schema1 weiter mit allen Kategorien; noch nicht implementiert.
+
+Konkrete Promptfreigabe offen. Keine Spielcode-/Daten-/Schemaänderung oder Veröffentlichung; reine Planung, keine neuen Spieltests erforderlich. 390Fragen/20Bilder und bestehende öffentliche Testversion1.0 unverändert: https://crosspoke-test.do-peter.chatgpt.site . Change Log und Render unangetastet, work/ erhalten. Vor Umsetzung konkrete Fassung ausdrücklich freigeben lassen.
+
 ## Fragenausbau 002 übernommen und veröffentlicht · 24.12.2026
 
 Ausdrückliche Nutzerfreigabe umgesetzt: 100 neue Fragen (zehn je Kategorie, 80 leicht / 20 mittelschwer) in derselben Notion-Fragenbank und Testversion 1.0. Jetzt 402 Notion-Einträge, davon 390 spielbar; zwölf ausgeschlossene IDs und ihre unfreigegebenen Ersatzfassungen bleiben ausgeschlossen. Alle bisherigen 290 deutschen Fragen und deren vietnamesische Fassungen unverändert. Alle 100 neuen Fragen zusätzlich auf Vietnamesisch im Offline-Modus. Kein neues Bildasset; 20 bestehende Zuordnungen erhalten.
