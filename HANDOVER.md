@@ -1,3 +1,9 @@
+## Skip 001 – Prompt erstellt, Freigabe offen · 25.12.2026
+
+Neuer Vision-Eintrag https://app.notion.com/p/441f73ae951f81e09404da3c0eb22bf0 (Short-Term/Spiel/Zu besprechen/Vorschlag). Vollständiger Umsetzungsprompt Fassung1: docs/konzept/Skip-001-Umsetzungsprompt.md. Verbindliche jüngste Nutzerentscheidung: unmittelbares Offline-Überspringen ohne Bestätigung nur vor Hinweis1; nach dessen Aufdeckung weder Button noch Menü oder Core-Skip zulässig. Rechte frühere Designvorschau mit Skip in der Hinweisphase ausdrücklich überholt. Kategoriegefilterter Ersatz ohne neue Aufdeckung, gleiche Runde/Blinds, Sperre für die Partie; Mehrfachklick-/Mehrtab-/Speicherfehler- und Wiederherstellungsverträge im Prompt. Meldedialog phasengerecht, keine Skip-Ausnahme nach Hinweis1. Online/Bots und Fragenbestand unverändert vorgesehen.
+
+Konkrete Umsetzungsfreigabe offen; nur Planung/Dokumentation beauftragt. Keine Spielcode-/Daten-/Schemaänderung oder Veröffentlichung, daher keine neuen Spieltests. Bestehende öffentliche Testversion1.0 unverändert https://crosspoke-test.do-peter.chatgpt.site . Change Log und Render unangetastet, work/ erhalten. Vor Umsetzung Fassung1 ausdrücklich freigeben lassen.
+
 ## Kategorien 001 umgesetzt und veröffentlicht · 25.12.2026
 
 Fassung1 ausdrücklich mit „leg los“ freigegeben. Neue Offline-Partien starten mit allen zehn Kategorien/390Fragen; „Auswahl anpassen“ öffnet den Dialog, Auswahl und Fragenzahl werden proPartie gehalten. Sechs Beispielkategorien ergeben236Fragen. Abbruch/Escape erhalten die letzte übernommene Auswahl, mindestens eine Kategorie bleibt aktiv. Alle regulären/Ersatz-/Wiederholungsziehungen respektieren den Filter. NeuePartie wieder alle Kategorien; bestehende Altpartien bleiben fortsetzbar. Online-/Bot-Pool,390Fragen/390VI-Fassungen/20Bilder und zwölf Ausschlüsse unverändert.
