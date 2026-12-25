@@ -1,0 +1,23 @@
+PASS recover question
+PASS recover hint1
+PASS recover hint2
+PASS recover answer
+PASS pause/recover question
+PASS pause/recover hint1
+PASS pause/recover hint2
+PASS pause/recover answer
+PASS early fold false
+PASS early fold true
+PASS all-in recovery
+PASS blind boundary no double count
+PASS reports/blocked/history retained
+PASS finishGame persists
+PASS abandon persists
+PASS snapshot survives changed dataset
+PASS stale tab rejected
+PASS duplicate command idempotent
+PASS failed commit never returned as success
+PASS pool waiting repeat_confirmation
+PASS pool waiting empty
+PASS atomic simultaneous CAS + 4 corrupt-save preservation cases
+TOTAL 26 PASS – real IndexedDB

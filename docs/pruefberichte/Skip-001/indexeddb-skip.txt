@@ -1,0 +1,20 @@
+PASS Quick immediate skip keeps round, blinds, filter and history
+PASS Standard immediate skip keeps round, blinds, filter and history
+PASS Deep Stack immediate skip keeps round, blinds, filter and history
+PASS skip refused in hint1 even with obsolete confirmation flag
+PASS skip refused in hint2 even with obsolete confirmation flag
+PASS skip refused in answer even with obsolete confirmation flag
+PASS skip refused after pause
+PASS skip refused after fold
+PASS skip refused after allIn
+PASS skip refused after finished
+PASS skip refused after abandoned
+PASS report does not replace question or bypass hint gate
+PASS simultaneous skip / counterpart commits once
+PASS simultaneous advance / counterpart commits once
+PASS duplicate command id does not skip twice
+PASS failed skip commit preserves confirmed snapshot
+PASS skip reload preserves replacement and later hint gate
+PASS exhausted selected pool stays empty and never reveals old answer
+PASS legacy schema1 retains category semantics and late skip gate
+TOTAL 19 PASS – real IndexedDB

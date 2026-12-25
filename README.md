@@ -52,3 +52,7 @@ UI-Hilfen: offline/bilingual.cjs; Einbettung synchronisieren mit node scripts/sy
 Vor einer neuen Offline-Partie über „Kategorien / Auswahl anpassen“ einzelne Kategorien an- oder abwählen. Standard ist die gesamte Sammlung; mindestens eine Kategorie bleibt aktiv. Erst „Auswahl übernehmen“ bestätigt den Entwurf. Die Auswahl gilt für die gesamte Partie und bleibt nach Reload/Fortsetzen erhalten. Online-/Bot-Partien verwenden weiterhin alle Kategorien.
 
 Neue Offline-Spielstände verwenden Zustandsschema2. Bestehende schema1-Partien bleiben mit allen Kategorien fortsetzbar; ältere App-Versionen verweigern neue Spielstände sicher. Kein Rückgriff auf Sites23 als vollständig kompatiblen Rollback. Zusätzliche Prüfung: `node scripts/check-categories.cjs`; lokale Browserfixtures: `python3 scripts/create-categories-browser-qa.py`. [Prüfbericht](docs/PRUEFBERICHT-KATEGORIEN-001-2026-12-25.md).
+
+## Offline-Fragen überspringen
+
+Vor Hinweis1 direkt über „Frage überspringen“ unter der Aufdeckaktion oder im Aktionsmenü wechseln. Ohne Bestätigung, ohne Hinweis-/Lösungsaufdeckung; gewählte Kategorien, Runde und Blinds bleiben erhalten. Ab Hinweis1 ist Skip nicht mehr verfügbar. Bereits gesetzte physische Chips am Tisch für die Ersatzfrage zurücknehmen. Neue Regel nach Laden der aktuellen Appversion. Zusätzliche Prüfung: `node scripts/check-skip.cjs`; temporäre Browserfixtures: `python3 scripts/create-skip-browser-qa.py`. [Prüfbericht](docs/PRUEFBERICHT-SKIP-001-2026-12-25.md).

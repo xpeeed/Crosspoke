@@ -53,13 +53,14 @@ for(const q of data.questions){
   if(renderContext.languagePreference.enabled!==bilingual)renderContext.languagePreference.toggle();
   vm.runInContext('render()',renderContext);
   const out=main.innerHTML,t=vi.questions[q.id].vi;
+  assert.equal(out.includes('data-action="skip"'),phase==='question',q.id+' skip visibility '+phase);
   assert.ok(out.includes(esc(q.question)));
   assert.equal(out.includes('lang="vi"'),bilingual);
   if(bilingual){assert.ok(out.includes(esc(t.question)));for(const [field,open] of [['hint1',phase!=='question'],['hint2',['hint2','answer'].includes(phase)],['answerExplanation',phase==='answer']])assert.equal(out.includes(esc(t[field])),open,q.id+' rendered '+phase+' '+field);}
   assert.equal((out.match(/<img /g)||[]).length,images[q.id]?1:0);
   rendered++;
  }
- g.status='paused';vm.runInContext('render()',renderContext);assert.ok(!main.innerHTML.includes('lang="vi"'));assert.ok(!main.innerHTML.includes(esc(q.question)));
+ g.status='paused';vm.runInContext('render()',renderContext);assert.ok(!main.innerHTML.includes('lang="vi"'));assert.ok(!main.innerHTML.includes(esc(q.question)));assert.ok(!main.innerHTML.includes('data-action="skip"'));
  g.status='active';g.hand.phase='settled';g.hand.foldedAt='question';vm.runInContext('render()',renderContext);assert.ok(!main.innerHTML.includes(esc(vi.questions[q.id].vi.answerExplanation)));
  g.hand.earlyAnswerViewed=true;vm.runInContext('render()',renderContext);assert.ok(main.innerHTML.includes(esc(vi.questions[q.id].vi.answerExplanation)));
 }

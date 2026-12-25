@@ -1,0 +1,147 @@
+PASS: 402 Notion-Einträge, 390 Testfragen (290 unverändert + 100 neue mit 80/20), zwölf ausgeschlossene IDs; JSON, HTML und Sites-Artefakte konsistent.
+PASS: 20 nach Nutzerstandard ausgewählte Bildzuordnungen und lokale/Sites-Bilddateien konsistent.
+
+PASS: Standalone-Syntax/Import, 390 Fragen ohne Wiederholung, Phasenschutz für alle 1560 Projektionen, defekte Daten/Release-Sperre, Genauigkeit einschließlich drei Nachkommastellen.
+
+PASS: 390 complete Vietnamese entries, 1950 gated projections, 3120 actual HTML renderer cases plus pause/fold/optional answer, stale sources, precision, preference/reload/storage failures; embedded modules/data byte-consistent.
+
+PASS recover question
+PASS recover hint1
+PASS recover hint2
+PASS recover answer
+PASS pause/recover question
+PASS pause/recover hint1
+PASS pause/recover hint2
+PASS pause/recover answer
+PASS early fold false
+PASS early fold true
+PASS all-in recovery
+PASS blind boundary no double count
+PASS reports/blocked/history retained
+PASS finishGame persists
+PASS abandon persists
+PASS snapshot survives changed dataset
+PASS stale tab rejected
+PASS duplicate command idempotent
+PASS failed commit never returned as success
+PASS pool waiting repeat_confirmation
+PASS pool waiting empty
+21 current standalone persistence contracts passed (memory adapter; real IndexedDB needs browser).
+
+PASS counts 390 / subset 236 and canonical selection
+PASS exhaust actual category GEO
+PASS exhaust actual category HIS
+PASS exhaust actual category FOD
+PASS exhaust actual category SCI
+PASS exhaust actual category TEC
+PASS exhaust actual category SPO
+PASS exhaust actual category ECO
+PASS exhaust actual category ENT
+PASS exhaust actual category HUM
+PASS exhaust actual category CUR
+PASS all categories exactly retain previous algorithm
+PASS invalid start commands preserve state and history
+PASS Quick filtered full hand / blind boundary / pause / phase gates
+PASS Standard filtered full hand / blind boundary / pause / phase gates
+PASS Deep Stack filtered full hand / blind boundary / pause / phase gates
+PASS exhaustion and explicit repeat cannot escape selected pool
+PASS report, skip and blocked pool never fall back to another category
+PASS replacement follows selected subset and keeps blind count
+PASS legacy schema1 remains schema1 and snapshot unchanged on recovery
+PASS new filter / phase / snapshot survive reload and changed dataset
+PASS zero eligible selected questions abort without writes
+PASS legacy client refuses schema2 load and write
+23 category contracts passed (memory adapter).
+
+PASS Quick immediate skip keeps round, blinds, filter and history
+PASS Standard immediate skip keeps round, blinds, filter and history
+PASS Deep Stack immediate skip keeps round, blinds, filter and history
+PASS skip refused in hint1 even with obsolete confirmation flag
+PASS skip refused in hint2 even with obsolete confirmation flag
+PASS skip refused in answer even with obsolete confirmation flag
+PASS skip refused after pause
+PASS skip refused after fold
+PASS skip refused after allIn
+PASS skip refused after finished
+PASS skip refused after abandoned
+PASS report does not replace question or bypass hint gate
+PASS simultaneous skip / counterpart commits once
+PASS simultaneous advance / counterpart commits once
+PASS duplicate command id does not skip twice
+PASS failed skip commit preserves confirmed snapshot
+PASS skip reload preserves replacement and later hint gate
+PASS exhausted selected pool stays empty and never reveals old answer
+PASS legacy schema1 retains category semantics and late skip gate
+19 skip contracts plus shared rapid-action guard passed (memory adapter).
+
+PASS: 390 Online-Ziehpositionen aus echtem Pool, 1560 phasengeschützte Ansichten/Tischdarstellungen, Einheiten/Genauigkeit/Erklärungen und zwölf Ausschlüsse.
+
+✔ new rooms version 2 / unit 25; missing metadata stays exact legacy and unknown rules reject (30.143375ms)
+✔ raise validation rejects manipulated denomination, bounds and unsafe numbers without changing state (2.012833ms)
+✔ 25-unit pot split preserves 1000 as 350/325/325 in existing clockwise order (15.689458ms)
+✔ legacy pot split still preserves 1-unit odd chip, old lobby and rematch never switch rule (16.853708ms)
+✔ short all-in, full and cumulative reopening retain rights in unit 25 (18.161375ms)
+✔ side pots, unmatched refund, annul and entitlement remain value-exact (2.359375ms)
+✔ unit invariant rejects corrupted stacks, contributions and targets (5.079958ms)
+✔ bounded chip groups are exact across zero, legacy rest and large amounts (3.266208ms)
+✔ chip labels contrast with each color and values do not rely on color (5.515125ms)
+✔ E1 nominal mixes exactly match actual preset values without mutation (0.953041ms)
+✔ E1 actual first-hand blind deductions show only remaining stock and one booked bet (2.498625ms)
+✔ E1 balanced stock is exact and deterministic across every small value and legacy rest (314.543083ms)
+✔ E1 change is automatic, legacy exact; invalid display values safely fall back (1.256333ms)
+✔ E1 bets stay compact with 200 but no 50 or 1000 chip type (0.35875ms)
+✔ explicit solo schema protects old readers; counts, names, immutable ordinary rooms and public projection (4.506667ms)
+✔ generic estimates respect visible units, calendar versus duration, declared precision and reproducibility (104.181375ms)
+✔ policies use only their own projection; hidden answer, private estimates and locked hints cannot affect decisions (3.445208ms)
+✔ all style branches obey check, affordability, raise rights, short all-in and exact legacy units (2.912375ms)
+✔ one delayed action per tick, stable plan, pause/resume and obsolete task replacement (3.031416ms)
+✔ testhost observes after elimination and can advance, pause, rematch or stop without betting rights (3.057833ms)
+✔ 90 complete deterministic solo tournaments: 1/3/7 bots × three presets × ten seeds (3149.7435ms)
+✔ API authentication, CAS races, replay and private bot metadata survive SQLite reopen (59.225916ms)
+✔ annulment refunds through normal commands; rematch waits for human and restores bot lobby (1.727833ms)
+✔ tiny fractional estimates remain plain decimal input, never scientific notation (0.295167ms)
+✔ persistent room, origin, private views, stale commands and replay (302.263458ms)
+✔ expired rooms remove personal data and receipts (4.351ms)
+✔ concurrent joins contend on final seat without double assignment (11.83525ms)
+✔ storage batch failure rolls back state and command receipt (6.128292ms)
+✔ privacy projections remain redacted through all four rounds (43.751333ms)
+✔ room survives actual SQLite connection close and reopen (41.546375ms)
+✔ host administration transfers on authenticated read after host is absent (55.062166ms)
+✔ online precision uses declared rounded reference and rejects excessive decimals (130.503208ms)
+✔ API enforces 25-unit raises while persisted legacy lobby and 263-value round remain compatible (123.422708ms)
+✔ BB option, phases and filtered views (31.359083ms)
+✔ wrong turn, locked answers and invalid numbers (14.564083ms)
+✔ full raises, short all-in and reopening (2.125459ms)
+✔ side pots and no duplicate settlement (12.436208ms)
+✔ fold ends immediately and hides estimates (0.671042ms)
+✔ pause, resume and annul refund (16.648833ms)
+✔ complete 2 player tournament including invariant checks (2.85975ms)
+✔ complete 3 player tournament including invariant checks (1.662625ms)
+✔ complete 8 player tournament including invariant checks (5.964041ms)
+✔ 200 complete generated tournaments retain invariants, chip unit 1 (1068.724583ms)
+✔ 200 complete generated tournaments retain invariants, chip unit 25 (772.749166ms)
+✔ unmatched all-in surplus refunded and tied pots split exactly (0.424292ms)
+✔ cumulative short all-ins reopen rights only after full amount (0.521958ms)
+✔ exhausted pool needs fresh unanimous repeat consent (0.697334ms)
+✔ personal paging survives revisions and own actions, switches only on newly revealed content (1.435959ms)
+✔ two clients select independently without mutating server projection (0.230167ms)
+✔ rendered content contains exactly selected page and never hidden hint/answer (6.058208ms)
+✔ fold/result without published answer does not unlock solution even in phase 3 (2.021208ms)
+✔ seat rotation is stable for 2,4,8 players and respects server seat positions (1.038083ms)
+✔ heads-up shows dealer plus SB, public bets and escaped names (0.701084ms)
+✔ composed client parses and includes module/styles without runtime imports (4.946416ms)
+✔ ring slot map covers every participant count and stable relative seat order (153.158042ms)
+✔ round label follows existing completed counter and never increments on reveal or annulment (0.427125ms)
+✔ local panels stay exclusive, survive ordinary revisions, and close raises after actual context change (0.521833ms)
+✔ only selected public player detail appears; own private estimate is escaped and unique (0.732041ms)
+✔ mobile controls keep one accessible header menu and compact seat states without private data (1.850875ms)
+✔ content scroll belongs to the selected public page and clears on question replacement or room change (0.65025ms)
+✔ content presentation removes manual reading control and exposes a decorative conditional scroll cue (1.788ms)
+ℹ tests 61
+ℹ suites 0
+ℹ pass 61
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3636.297

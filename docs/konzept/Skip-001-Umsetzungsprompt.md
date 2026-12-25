@@ -1,3 +1,7 @@
+## Ausdrückliche Freigabe · 25.12.2026
+
+Der Nutzer hat Fassung1 mit „freigegeben“ zur Umsetzung, Prüfung und Aktualisierung derselben öffentlichen Testversion bestätigt. Frühere Hinweise auf offene Freigabe im erhaltenen Prompt sind historisch.
+
 # Skip 001 – Offline nur vor Hinweis 1
 
 Vision: https://app.notion.com/p/441f73ae951f81e09404da3c0eb22bf0 .
