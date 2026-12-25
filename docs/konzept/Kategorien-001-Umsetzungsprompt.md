@@ -1,3 +1,7 @@
+## Ausdrückliche Freigabe · 25.12.2026
+
+Der Nutzer hat Fassung1 mit „leg los“ zur Umsetzung, Prüfung und Aktualisierung der bestehenden Testversion freigegeben. Frühere Hinweise auf ausstehende Freigabe im unverändert erhaltenen Prompt sind historisch.
+
 # Kategorien 001 – Auswahl im Offline-Spiel
 
 Vision: https://app.notion.com/p/441f73ae951f81598a2dd58cd40cbd11 .

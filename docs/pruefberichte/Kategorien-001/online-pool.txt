@@ -1,0 +1,1 @@
+PASS: 390 Online-Ziehpositionen aus echtem Pool, 1560 phasengeschützte Ansichten/Tischdarstellungen, Einheiten/Genauigkeit/Erklärungen und zwölf Ausschlüsse.

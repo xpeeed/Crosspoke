@@ -1,0 +1,54 @@
+PASS: 402 Notion-Einträge, 390 Testfragen (290 unverändert + 100 neue mit 80/20), zwölf ausgeschlossene IDs; JSON, HTML und Sites-Artefakte konsistent.
+PASS: 20 nach Nutzerstandard ausgewählte Bildzuordnungen und lokale/Sites-Bilddateien konsistent.
+
+PASS: Standalone-Syntax/Import, 390 Fragen ohne Wiederholung, Phasenschutz für alle 1560 Projektionen, defekte Daten/Release-Sperre, Genauigkeit einschließlich drei Nachkommastellen.
+
+PASS: 390 complete Vietnamese entries, 1950 gated projections, 3120 actual HTML renderer cases plus pause/fold/optional answer, stale sources, precision, preference/reload/storage failures; embedded modules/data byte-consistent.
+
+PASS recover question
+PASS recover hint1
+PASS recover hint2
+PASS recover answer
+PASS pause/recover question
+PASS pause/recover hint1
+PASS pause/recover hint2
+PASS pause/recover answer
+PASS early fold false
+PASS early fold true
+PASS all-in recovery
+PASS blind boundary no double count
+PASS reports/blocked/history retained
+PASS finishGame persists
+PASS abandon persists
+PASS snapshot survives changed dataset
+PASS stale tab rejected
+PASS duplicate command idempotent
+PASS failed commit never returned as success
+PASS pool waiting repeat_confirmation
+PASS pool waiting empty
+21 current standalone persistence contracts passed (memory adapter; real IndexedDB needs browser).
+
+PASS counts 390 / subset 236 and canonical selection
+PASS exhaust actual category GEO
+PASS exhaust actual category HIS
+PASS exhaust actual category FOD
+PASS exhaust actual category SCI
+PASS exhaust actual category TEC
+PASS exhaust actual category SPO
+PASS exhaust actual category ECO
+PASS exhaust actual category ENT
+PASS exhaust actual category HUM
+PASS exhaust actual category CUR
+PASS all categories exactly retain previous algorithm
+PASS invalid start commands preserve state and history
+PASS Quick filtered full hand / blind boundary / pause / phase gates
+PASS Standard filtered full hand / blind boundary / pause / phase gates
+PASS Deep Stack filtered full hand / blind boundary / pause / phase gates
+PASS exhaustion and explicit repeat cannot escape selected pool
+PASS report, skip and blocked pool never fall back to another category
+PASS replacement follows selected subset and keeps blind count
+PASS legacy schema1 remains schema1 and snapshot unchanged on recovery
+PASS new filter / phase / snapshot survive reload and changed dataset
+PASS zero eligible selected questions abort without writes
+PASS legacy client refuses schema2 load and write
+23 category contracts passed (memory adapter).

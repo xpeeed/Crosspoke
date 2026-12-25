@@ -46,3 +46,9 @@ Notion-Projektzentrale mit [Vision Board](https://app.notion.com/p/429f73ae951f8
 Freigegebenes Sprachupdate:390 vorab redaktionell geprüfte vietnamesische Übersetzungen in data/questions-vi.json, gebunden an ID/Quellrevision/Original-Feldsatz. Offline-Knopf zeigt Vietnamesisch zusätzlich, proPartie gespeichert, neuePartie zunächst Deutsch. Keine Änderung deutscher Werte, Regeln oder Online-/Bot-Ansichten. Keine unabhängige Muttersprachler-/Gruppenabnahme behauptet.
 
 UI-Hilfen: offline/bilingual.cjs; Einbettung synchronisieren mit node scripts/sync-bilingual.cjs, anschließend bestehende Prüfungen und node scripts/check-bilingual.cjs. Keine Handbearbeitung des eingebetteten Übersetzungsabschnitts. Bei deutschen Inhaltsrevisionen Übersetzung in Notion/JSON mitprüfen; unpassende Quellstände werden nicht angezeigt. Veröffentlichungsevidenz im aktuellen Sprache001-Prüfbericht.
+
+## Kategorien im Offline-Spiel
+
+Vor einer neuen Offline-Partie über „Kategorien / Auswahl anpassen“ einzelne Kategorien an- oder abwählen. Standard ist die gesamte Sammlung; mindestens eine Kategorie bleibt aktiv. Erst „Auswahl übernehmen“ bestätigt den Entwurf. Die Auswahl gilt für die gesamte Partie und bleibt nach Reload/Fortsetzen erhalten. Online-/Bot-Partien verwenden weiterhin alle Kategorien.
+
+Neue Offline-Spielstände verwenden Zustandsschema2. Bestehende schema1-Partien bleiben mit allen Kategorien fortsetzbar; ältere App-Versionen verweigern neue Spielstände sicher. Kein Rückgriff auf Sites23 als vollständig kompatiblen Rollback. Zusätzliche Prüfung: `node scripts/check-categories.cjs`; lokale Browserfixtures: `python3 scripts/create-categories-browser-qa.py`. [Prüfbericht](docs/PRUEFBERICHT-KATEGORIEN-001-2026-12-25.md).

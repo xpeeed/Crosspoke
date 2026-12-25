@@ -1,0 +1,24 @@
+PASS counts 390 / subset 236 and canonical selection
+PASS exhaust actual category GEO
+PASS exhaust actual category HIS
+PASS exhaust actual category FOD
+PASS exhaust actual category SCI
+PASS exhaust actual category TEC
+PASS exhaust actual category SPO
+PASS exhaust actual category ECO
+PASS exhaust actual category ENT
+PASS exhaust actual category HUM
+PASS exhaust actual category CUR
+PASS all categories exactly retain previous algorithm
+PASS invalid start commands preserve state and history
+PASS Quick filtered full hand / blind boundary / pause / phase gates
+PASS Standard filtered full hand / blind boundary / pause / phase gates
+PASS Deep Stack filtered full hand / blind boundary / pause / phase gates
+PASS exhaustion and explicit repeat cannot escape selected pool
+PASS report, skip and blocked pool never fall back to another category
+PASS replacement follows selected subset and keeps blind count
+PASS legacy schema1 remains schema1 and snapshot unchanged on recovery
+PASS new filter / phase / snapshot survive reload and changed dataset
+PASS zero eligible selected questions abort without writes
+PASS legacy client refuses schema2 load and write
+23 category contracts passed (memory adapter).
